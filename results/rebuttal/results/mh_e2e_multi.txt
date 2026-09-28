@@ -1,0 +1,6 @@
+multi-8feat | ecorec | batch=8192 | e2e_step=24.59ms fwd=5.66ms emb_fwd=5.07ms emb_frac=89.5% | peak=143MB
+multi-8feat | elrec | batch=8192 | e2e_step=19.94ms fwd=6.67ms emb_fwd=5.90ms emb_frac=88.5% | peak=403MB
+multi-8feat | flowtt | batch=8192 | e2e_step=19.85ms fwd=5.72ms emb_fwd=4.78ms emb_frac=83.6% | peak=129MB
+multi-11feat | flowtt | batch=8192 | e2e_step=30.22ms fwd=8.40ms emb_fwd=7.44ms emb_frac=88.5% | peak=248MB
+multi-11feat | ecorec | batch=8192 | e2e_step=36.65ms fwd=10.06ms emb_fwd=9.01ms emb_frac=89.5% | peak=239MB
+multi-11feat | elrec | batch=8192 | e2e_step=54.55ms fwd=16.64ms emb_fwd=15.76ms emb_frac=94.8% | peak=2179MB

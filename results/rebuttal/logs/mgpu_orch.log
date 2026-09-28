@@ -1,0 +1,7 @@
+flowtt/wo exit=0 wall=457s :: Time per Iteration: 1494.7404ms
+ecorec/wo exit=0 wall=372s :: Time per Iteration: 1015.8041ms
+elrec/wo exit=0 wall=301s :: Time per Iteration: 1516.5471ms
+fbttrec/wo exit=0 wall=311s :: Time per Iteration: 2425.3335ms
+flowtt/bw exit=0 wall=318s :: Time per Iteration: 1310.7213ms
+flowtt/tw exit=1 wall=6s :: 
+MGPU COMM COMPLETE

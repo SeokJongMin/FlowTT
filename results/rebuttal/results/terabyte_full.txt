@@ -1,0 +1,3 @@
+day_0_reordered.npzx1days | pytorch | dim=32 tt=32,32 | nrows=195841983 | best_test_auc=0.7913 @ep0 | train_time=1846.7s | peak=17337.8MB
+day_0_reordered.npzx1days | ecorec | dim=32 tt=32,32 | nrows=195841983 | best_test_auc=0.7375 @ep2 | train_time=2635.0s | peak=169.1MB
+day_0_reordered.npzx1days | flowtt | dim=32 tt=32,32 | nrows=195841983 | best_test_auc=0.7379 @ep2 | train_time=2486.1s | peak=161.2MB

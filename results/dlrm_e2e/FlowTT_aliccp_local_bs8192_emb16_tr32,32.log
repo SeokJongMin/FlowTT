@@ -1,0 +1,62 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0615 23:25:50.859000 351912 site-packages/torch/distributed/run.py:774] 
+W0615 23:25:50.859000 351912 site-packages/torch/distributed/run.py:774] *****************************************
+W0615 23:25:50.859000 351912 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0615 23:25:50.859000 351912 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 3] L2 Persisting Limit set to 0.000488281 MB
+[Device 3] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 3] Backward Block Dim: 128, Backward Grid Dim: 672
+[Device 0] L2 Persisting Limit set to 0.000488281 MB
+[Device 0] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 0] Backward Block Dim: 128, Backward Grid Dim: 672
+[Device 2] L2 Persisting Limit set to 0.000488281 MB
+[Device 2] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 2] Backward Block Dim: 128, Backward Grid Dim: 672
+[Device 1] L2 Persisting Limit set to 0.000488281 MB
+[Device 1] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 1] Backward Block Dim: 128, Backward Grid Dim: 672
+Loading preprocessed data from /data/sjm/aliccp_processed.npz...
+GPUs available: 4
+Starting Training...
+Loading preprocessed data from /data/sjm/aliccp_processed.npz...
+Training (Epoch [1/1]):   0%|          | 0/3 [00:00<?, ?batch/s]Loading preprocessed data from /data/sjm/aliccp_processed.npz...
+Loading preprocessed data from /data/sjm/aliccp_processed.npz...
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  33%|███▎      | 1/3 [00:04<00:08,  4.08s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 3/3 [00:04<00:00,  1.41s/batch]
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-4a05.qdstrm'
+[1/1] [0%                          ] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-repProcessing events...
+[1/1] [0%                          ] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [10%                         ] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [==20%                       ] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [==21%                       ] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [===================79%      ] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [===================81%      ] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [========================100%] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [========================100%] FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep
+
+Epoch [1/1], Loss: 2.0611, AUC: 0.4994, Precision: 0.3348, Recall: 0.6667, F1: 0.4457
+Training complete.
+Rank: 0, Baseline Allocated Memory: 19.0474MB, Peak Allocated Memory: 133.5054MB, Peak Reserved Memory: 192.0000MB, Peak Delta From Baseline: 114.4580MB, Time per Iteration: 160.8116ms
+Rank: 2, Baseline Allocated Memory: 19.0913MB, Peak Allocated Memory: 133.5493MB, Peak Reserved Memory: 192.0000MB, Peak Delta From Baseline: 114.4580MB, Time per Iteration: 162.6550ms
+Rank: 3, Baseline Allocated Memory: 19.1274MB, Peak Allocated Memory: 133.5854MB, Peak Reserved Memory: 192.0000MB, Peak Delta From Baseline: 114.4580MB, Time per Iteration: 161.7207ms
+Rank: 1, Baseline Allocated Memory: 19.0220MB, Peak Allocated Memory: 133.4800MB, Peak Reserved Memory: 192.0000MB, Peak Delta From Baseline: 114.4580MB, Time per Iteration: 152.6094ms
+Generated:
+    /home/sjm/ttrec/custom_dlrm/nsys_report/FlowTT_aliccp_local_bs8192_emb16_tr32,32.nsys-rep

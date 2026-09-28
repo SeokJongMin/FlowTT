@@ -1,0 +1,10 @@
+=======================================================
+Dataset: Model-FBTT Meta-788 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 5054.6909MB, Average Peak Allocated Memory: 4894.9751MB, Total Peak Allocated Memory: 19579.9004MB, Worst-Rank Peak Reserved Memory: 6556.0000MB, Worst-Rank Peak Delta From Baseline: 4133.9526MB, Time per Iteration: 25548.5117ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 8401.5957MB, Average Peak Allocated Memory: 8249.6543MB, Total Peak Allocated Memory: 32998.6172MB, Worst-Rank Peak Reserved Memory: 11044.0000MB, Worst-Rank Peak Delta From Baseline: 7326.8857MB, Time per Iteration: 23639.6934ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 3067.8521MB, Average Peak Allocated Memory: 2914.7944MB, Total Peak Allocated Memory: 11659.1777MB, Worst-Rank Peak Reserved Memory: 3580.0000MB, Worst-Rank Peak Delta From Baseline: 2533.9028MB, Time per Iteration: 26553.6523ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 4569.1006MB, Average Peak Allocated Memory: 4418.0527MB, Total Peak Allocated Memory: 17672.2109MB, Worst-Rank Peak Reserved Memory: 6048.0000MB, Worst-Rank Peak Delta From Baseline: 4133.1064MB, Time per Iteration: 25889.2891ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 8192

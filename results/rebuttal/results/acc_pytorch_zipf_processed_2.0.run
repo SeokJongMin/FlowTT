@@ -1,0 +1,14 @@
+[teacher] pos_rate=0.498
+[pytorch] ep00 test_auc=0.7212 test_ll=0.6178 best=0.7212
+[pytorch] ep01 test_auc=0.7281 test_ll=0.6110 best=0.7281
+[pytorch] ep02 test_auc=0.7288 test_ll=0.6183 best=0.7288
+[pytorch] ep03 test_auc=0.7283 test_ll=0.6098 best=0.7288
+[pytorch] ep04 test_auc=0.7277 test_ll=0.6112 best=0.7288
+[pytorch] ep05 test_auc=0.7276 test_ll=0.6142 best=0.7288
+[pytorch] ep06 test_auc=0.7259 test_ll=0.6137 best=0.7288
+[pytorch] ep07 test_auc=0.7261 test_ll=0.6176 best=0.7288
+[pytorch] ep08 test_auc=0.7250 test_ll=0.6154 best=0.7288
+[pytorch] ep09 test_auc=0.7242 test_ll=0.6160 best=0.7288
+[pytorch] ep10 test_auc=0.7237 test_ll=0.6234 best=0.7288
+early stop at ep10
+zipf_processed_2.0.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.7288 @ep2 | train_time=4.7s | peak=238.3MB

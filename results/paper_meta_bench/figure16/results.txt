@@ -1,0 +1,60 @@
+==================================
+P2P Batch-wise Pipeline benchmark
+Dataset: Meta-240: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-180: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-120: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-60: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+==================================
+Merged P2P Batch-wise Pipeline benchmark
+Dataset: Meta-240: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-180: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-120: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-60: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+==================================
+Batch-wise Pipeline benchmark
+Dataset: Meta-240: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-180: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-120: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-60: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+==================================
+Table-wise pipeline benchmark
+Dataset: Meta-240: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-180: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-120: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-60: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+==================================
+Table-wise pipeline + Reordering benchmark
+Dataset: Meta-240: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-180: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-120: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-60: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+==================================
+Table-wise pipeline + Reordering + Slope features benchmark
+Dataset: Meta-240: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-180: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-120: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms
+Dataset: Meta-60: 
+peak memory: 7965.8955MB, time_per_iter: 527.8452ms

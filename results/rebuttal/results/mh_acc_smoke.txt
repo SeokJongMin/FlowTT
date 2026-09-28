@@ -1,0 +1,1 @@
+movielens | flowtt | dim=32 tt=32,32 | n_items=59047 users=120000 | best_auc=0.5533 @ep2 | time=1.1s | peak=51.8MB

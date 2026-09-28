@@ -1,0 +1,9 @@
+  feat 0 total_samples=2095979 t=5s
+  feat 100 total_samples=2080745 t=476s
+  feat 200 total_samples=525405 t=922s
+  feat 300 total_samples=2850528 t=1113s
+  feat 400 total_samples=2097152 t=1193s
+  feat 500 total_samples=2097152 t=1246s
+  feat 600 total_samples=6291456 t=1710s
+  feat 700 total_samples=10485760 t=1806s
+SAVED /data/sjm/meta788_full.npz N=2097152 feats=788 size=6.7GB t=2336s

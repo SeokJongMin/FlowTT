@@ -1,0 +1,2 @@
+[data] amazon701k-F64 F=64 n_items=701673 batch=8192 type=ecorec
+amazon701k-F64 | ecorec | F=64 n_items=701673 batch=8192 | e2e_step=649.85ms fwd=134.71ms emb_fwd=133.07ms emb_frac=98.8% | peak=837MB

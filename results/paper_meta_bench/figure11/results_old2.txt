@@ -1,0 +1,6 @@
+============Starting Profiling============
+============ Feature num: 240, Batch size: 32768 ================
+FlashTT: FWD time: 1350.705 ms, Total time: 1359.004 ms, Peak Memory: 3692.800 MB
+EcoRec: FWD time: 2571.196 ms, Total time: 2581.877 ms, Peak Memory: 2561.154 MB
+ELRec: FWD time: 4690.058 ms, Total time: 4700.248 ms, Peak Memory: 11169.375 MB
+============ Feature num: 480, Batch size: 32768 ================

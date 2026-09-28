@@ -1,0 +1,19 @@
+[teacher] pos_rate=0.498
+[ecorec] ep00 test_auc=0.6549 test_ll=0.6561 best=0.6549
+[ecorec] ep01 test_auc=0.6559 test_ll=0.6549 best=0.6559
+[ecorec] ep02 test_auc=0.6558 test_ll=0.6555 best=0.6559
+[ecorec] ep03 test_auc=0.6554 test_ll=0.6552 best=0.6559
+[ecorec] ep04 test_auc=0.6558 test_ll=0.6559 best=0.6559
+[ecorec] ep05 test_auc=0.6558 test_ll=0.6554 best=0.6559
+[ecorec] ep06 test_auc=0.6559 test_ll=0.6552 best=0.6559
+[ecorec] ep07 test_auc=0.6562 test_ll=0.6551 best=0.6562
+[ecorec] ep08 test_auc=0.6559 test_ll=0.6552 best=0.6562
+[ecorec] ep09 test_auc=0.6557 test_ll=0.6552 best=0.6562
+[ecorec] ep10 test_auc=0.6557 test_ll=0.6552 best=0.6562
+[ecorec] ep11 test_auc=0.6562 test_ll=0.6550 best=0.6562
+[ecorec] ep12 test_auc=0.6562 test_ll=0.6548 best=0.6562
+[ecorec] ep13 test_auc=0.6563 test_ll=0.6548 best=0.6562
+[ecorec] ep14 test_auc=0.6560 test_ll=0.6549 best=0.6562
+[ecorec] ep15 test_auc=0.6561 test_ll=0.6549 best=0.6562
+early stop at ep15
+zipf_processed_2.0.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.6562 @ep7 | train_time=13.1s | peak=99.8MB

@@ -1,0 +1,2 @@
+kaggleAdDisplayChallenge_processed.npz | pytorch | dim=32 tt=32,32 | nrows=45840617 | best_test_auc=0.8047 @ep0 | train_time=587.8s | peak=8355.8MB
+kaggleAdDisplayChallenge_processed.npz | flowtt | dim=32 tt=32,32 | nrows=45840617 | best_test_auc=0.7527 @ep4 | train_time=1402.3s | peak=156.6MB

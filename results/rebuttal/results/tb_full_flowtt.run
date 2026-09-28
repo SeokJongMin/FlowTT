@@ -1,0 +1,13 @@
+[data] loaded day_0_reordered.npz rows=195841983
+[data] total rows=195841983 pos_rate=0.0321
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[data] loaded day_0_reordered.npz rows=195841983
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 0] Backward Block Dim: 256, Backward Grid Dim: 336
+[data] total rows=195841983 pos_rate=0.0321
+[flowtt] ep00 test_auc=0.7348 test_ll=0.1306 best=0.7348
+[flowtt] ep01 test_auc=0.7365 test_ll=0.1296 best=0.7365
+[flowtt] ep02 test_auc=0.7379 test_ll=0.1299 best=0.7379
+day_0_reordered.npzx1days | flowtt | dim=32 tt=32,32 | nrows=195841983 | best_test_auc=0.7379 @ep2 | train_time=2486.1s | peak=161.2MB

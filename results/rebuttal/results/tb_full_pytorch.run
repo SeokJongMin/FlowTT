@@ -1,0 +1,7 @@
+[data] loaded day_0_reordered.npz rows=195841983
+[data] total rows=195841983 pos_rate=0.0321
+[pytorch] ep00 test_auc=0.7913 test_ll=0.1220 best=0.7913
+[pytorch] ep01 test_auc=0.7684 test_ll=0.1291 best=0.7913
+[pytorch] ep02 test_auc=0.7516 test_ll=0.1379 best=0.7913
+early stop at ep2
+day_0_reordered.npzx1days | pytorch | dim=32 tt=32,32 | nrows=195841983 | best_test_auc=0.7913 @ep0 | train_time=1846.7s | peak=17337.8MB

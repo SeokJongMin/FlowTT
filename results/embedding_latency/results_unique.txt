@@ -1,0 +1,11 @@
+============Starting Profiling============
+============ Feature num: 788, Batch size: 32768 ================
+flowtt_unique_only: Mode: inference, FWD time: 1099.852 ms, Peak Memory: 7173.057 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 1122.334 ms, Peak Memory: 7173.057 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 788, Batch size: 16384 ================
+flowtt_unique_only: Mode: inference, FWD time: 813.464 ms, Peak Memory: 4232.079 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 891.631 ms, Peak Memory: 4232.079 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 788, Batch size: 8192 ================
+flowtt_unique_only: Mode: inference, FWD time: 704.313 ms, Peak Memory: 2757.216 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 741.426 ms, Peak Memory: 2757.216 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 788, Batch size: 32768 ================

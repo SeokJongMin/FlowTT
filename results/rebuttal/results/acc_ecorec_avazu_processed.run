@@ -1,0 +1,23 @@
+[teacher] pos_rate=0.498
+[ecorec] ep00 test_auc=0.6921 test_ll=0.6354 best=0.6921
+[ecorec] ep01 test_auc=0.6996 test_ll=0.6419 best=0.6996
+[ecorec] ep02 test_auc=0.7015 test_ll=0.6283 best=0.7015
+[ecorec] ep03 test_auc=0.7025 test_ll=0.6274 best=0.7025
+[ecorec] ep04 test_auc=0.7035 test_ll=0.6287 best=0.7035
+[ecorec] ep05 test_auc=0.7035 test_ll=0.6273 best=0.7035
+[ecorec] ep06 test_auc=0.7036 test_ll=0.6265 best=0.7036
+[ecorec] ep07 test_auc=0.7040 test_ll=0.6274 best=0.7040
+[ecorec] ep08 test_auc=0.7040 test_ll=0.6265 best=0.7040
+[ecorec] ep09 test_auc=0.7044 test_ll=0.6261 best=0.7044
+[ecorec] ep10 test_auc=0.7043 test_ll=0.6262 best=0.7044
+[ecorec] ep11 test_auc=0.7049 test_ll=0.6259 best=0.7049
+[ecorec] ep12 test_auc=0.7050 test_ll=0.6308 best=0.7049
+[ecorec] ep13 test_auc=0.7044 test_ll=0.6287 best=0.7049
+[ecorec] ep14 test_auc=0.7045 test_ll=0.6262 best=0.7049
+[ecorec] ep15 test_auc=0.7045 test_ll=0.6264 best=0.7049
+[ecorec] ep16 test_auc=0.7050 test_ll=0.6308 best=0.7049
+[ecorec] ep17 test_auc=0.7049 test_ll=0.6267 best=0.7049
+[ecorec] ep18 test_auc=0.7039 test_ll=0.6263 best=0.7049
+[ecorec] ep19 test_auc=0.7044 test_ll=0.6264 best=0.7049
+early stop at ep19
+avazu_processed.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.7049 @ep11 | train_time=17.3s | peak=85.9MB

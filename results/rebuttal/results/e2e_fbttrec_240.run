@@ -1,0 +1,1 @@
+fbttrec | n_feat=240 bs=8192 d32 r32,32 | emb_only=40.366ms full_fwd=40.776ms emb_frac=99.0% train_step=364.579ms peak=1362.8MB

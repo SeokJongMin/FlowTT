@@ -1,0 +1,32 @@
+W0622 21:36:11.702000 413967 site-packages/torch/distributed/run.py:774] 
+W0622 21:36:11.702000 413967 site-packages/torch/distributed/run.py:774] *****************************************
+W0622 21:36:11.702000 413967 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0622 21:36:11.702000 413967 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Starting Training...
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Training (Epoch [1/1]):   0%|          | 0/8 [00:00<?, ?batch/s]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  12%|█▎        | 1/8 [03:21<23:27, 201.13s/batch]Training (Epoch [1/1]):  25%|██▌       | 2/8 [03:23<08:25, 84.22s/batch] Training (Epoch [1/1]):  38%|███▊      | 3/8 [03:25<03:54, 46.86s/batch]Training (Epoch [1/1]):  50%|█████     | 4/8 [03:28<01:57, 29.32s/batch]Training (Epoch [1/1]):  62%|██████▎   | 5/8 [03:30<00:58, 19.64s/batch]Training (Epoch [1/1]):  75%|███████▌  | 6/8 [03:33<00:27, 13.80s/batch]Training (Epoch [1/1]):  88%|████████▊ | 7/8 [03:35<00:10, 10.09s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 8/8 [03:38<00:00,  7.65s/batch]Training (Epoch [1/1]): 100%|██████████| 8/8 [03:38<00:00, 27.27s/batch]
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+
+Epoch [1/1], Loss: 43.9948, AUC: 0.5002, Precision: 0.0620, Recall: 0.1168, F1: 0.0810
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training complete.
+Rank: 0, Baseline Allocated Memory: 920.7383MB, Peak Allocated Memory: 4657.4453MB, Peak Reserved Memory: 7130.0000MB, Peak Delta From Baseline: 3736.7070MB, Time per Iteration: 2453.2395ms
+Rank: 3, Baseline Allocated Memory: 911.7349MB, Peak Allocated Memory: 4427.7646MB, Peak Reserved Memory: 5552.0000MB, Peak Delta From Baseline: 3516.0298MB, Time per Iteration: 2449.3708ms
+Rank: 1, Baseline Allocated Memory: 877.8364MB, Peak Allocated Memory: 4351.5337MB, Peak Reserved Memory: 5518.0000MB, Peak Delta From Baseline: 3473.6973MB, Time per Iteration: 2449.5137ms
+Rank: 2, Baseline Allocated Memory: 935.4688MB, Peak Allocated Memory: 4560.1426MB, Peak Reserved Memory: 5652.0000MB, Peak Delta From Baseline: 3624.6738MB, Time per Iteration: 2449.5154ms

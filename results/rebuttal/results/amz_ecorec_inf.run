@@ -1,0 +1,2 @@
+[data] n_movies=701673 batch_users=8192 total_idx=207321 avg_bag=25.3
+ecorec | inf | n_movies=701673 avg_bag=25 | time=9.473ms peak=31.7MB

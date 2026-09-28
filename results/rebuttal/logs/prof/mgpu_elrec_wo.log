@@ -1,0 +1,45 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0619 14:01:42.990000 117759 site-packages/torch/distributed/run.py:774] 
+W0619 14:01:42.990000 117759 site-packages/torch/distributed/run.py:774] *****************************************
+W0619 14:01:42.990000 117759 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0619 14:01:42.990000 117759 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Starting Training...
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Training (Epoch [1/1]):   0%|          | 0/8 [00:00<?, ?batch/s]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  12%|█▎        | 1/8 [03:24<23:49, 204.23s/batch]Training (Epoch [1/1]):  25%|██▌       | 2/8 [03:26<08:30, 85.14s/batch] Training (Epoch [1/1]):  38%|███▊      | 3/8 [03:27<03:54, 46.97s/batch]Training (Epoch [1/1]):  50%|█████     | 4/8 [03:28<01:55, 28.99s/batch]Training (Epoch [1/1]):  62%|██████▎   | 5/8 [03:30<00:57, 19.06s/batch]Training (Epoch [1/1]):  75%|███████▌  | 6/8 [03:31<00:26, 13.06s/batch]Training (Epoch [1/1]):  88%|████████▊ | 7/8 [03:33<00:09,  9.27s/batch]Training (Epoch [1/1]): 100%|██████████| 8/8 [03:34<00:00,  6.77s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 8/8 [03:34<00:00, 26.84s/batch]
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+
+Epoch [1/1], Loss: 44.0854, AUC: 0.4999, Precision: 0.5122, Recall: 0.8751, F1: 0.5832
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Rank: 3, Baseline Allocated Memory: 912.0903MB, Peak Allocated Memory: 4820.6035MB, Peak Reserved Memory: 5968.0000MB, Peak Delta From Baseline: 3908.5132MB, Time per Iteration: 1515.7518ms
+Training complete.
+Rank: 0, Baseline Allocated Memory: 921.1074MB, Peak Allocated Memory: 5058.9287MB, Peak Reserved Memory: 6696.0000MB, Peak Delta From Baseline: 4137.8213MB, Time per Iteration: 1519.9398ms
+Rank: 1, Baseline Allocated Memory: 878.2036MB, Peak Allocated Memory: 4750.0723MB, Peak Reserved Memory: 5894.0000MB, Peak Delta From Baseline: 3871.8687MB, Time per Iteration: 1515.2806ms
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-55b7.qdstrm'
+[1/1] [0%                          ] mgpu_elrec_wo.nsys-repProcessing events...
+[1/1] [0%                          ] mgpu_elrec_wo.nsys-rep[1/1] [0%                          ] mgpu_elrec_wo.nsys-rep[1/1] [8%                          ] mgpu_elrec_wo.nsys-rep[1/1] [7%                          ] mgpu_elrec_wo.nsys-rep[1/1] [6%                          ] mgpu_elrec_wo.nsys-rep[1/1] [5%                          ] mgpu_elrec_wo.nsys-rep[1/1] [6%                          ] mgpu_elrec_wo.nsys-rep[1/1] [8%                          ] mgpu_elrec_wo.nsys-rep[1/1] [10%                         ] mgpu_elrec_wo.nsys-rep[1/1] [12%                         ] mgpu_elrec_wo.nsys-rep[1/1] [14%                         ] mgpu_elrec_wo.nsys-rep[1/1] [=16%                        ] mgpu_elrec_wo.nsys-rep[1/1] [==18%                       ] mgpu_elrec_wo.nsys-rep[1/1] [==19%                       ] mgpu_elrec_wo.nsys-rep[1/1] [==21%                       ] mgpu_elrec_wo.nsys-rep[1/1] [===23%                      ] mgpu_elrec_wo.nsys-rep[1/1] [====25%                     ] mgpu_elrec_wo.nsys-rep[1/1] [====27%                     ] mgpu_elrec_wo.nsys-rep[1/1] [=====29%                    ] mgpu_elrec_wo.nsys-rep[1/1] [=====31%                    ] mgpu_elrec_wo.nsys-rep[1/1] [======33%                   ] mgpu_elrec_wo.nsys-rep[1/1] [======35%                   ] mgpu_elrec_wo.nsys-rep[1/1] [=======37%                  ] mgpu_elrec_wo.nsys-rep[1/1] [=======39%                  ] mgpu_elrec_wo.nsys-rep[1/1] [========41%                 ] mgpu_elrec_wo.nsys-rep[1/1] [=========43%                ] mgpu_elrec_wo.nsys-rep[1/1] [=========45%                ] mgpu_elrec_wo.nsys-rep[1/1] [=========46%                ] mgpu_elrec_wo.nsys-rep[1/1] [==========48%               ] mgpu_elrec_wo.nsys-rep[1/1] [===========50%              ] mgpu_elrec_wo.nsys-rep[1/1] [===========52%              ] mgpu_elrec_wo.nsys-rep[1/1] [============54%             ] mgpu_elrec_wo.nsys-rep[1/1] [============56%             ] mgpu_elrec_wo.nsys-rep[1/1] [=============58%            ] mgpu_elrec_wo.nsys-rep[1/1] [=============60%            ] mgpu_elrec_wo.nsys-rep[1/1] [==============62%           ] mgpu_elrec_wo.nsys-rep[1/1] [==============64%           ] mgpu_elrec_wo.nsys-rep[1/1] [===============66%          ] mgpu_elrec_wo.nsys-rep[1/1] [================68%         ] mgpu_elrec_wo.nsys-rep[1/1] [================70%         ] mgpu_elrec_wo.nsys-rep[1/1] [================71%         ] mgpu_elrec_wo.nsys-rep[1/1] [=================73%        ] mgpu_elrec_wo.nsys-rep[1/1] [==================75%       ] mgpu_elrec_wo.nsys-rep[1/1] [========================100%] mgpu_elrec_wo.nsys-rep[1/1] [========================100%] mgpu_elrec_wo.nsys-rep
+Rank: 2, Baseline Allocated Memory: 935.8340MB, Peak Allocated Memory: 4954.5132MB, Peak Reserved Memory: 5950.0000MB, Peak Delta From Baseline: 4018.6792MB, Time per Iteration: 1515.2158ms
+Generated:
+    /home/sjm/ttrec/custom_dlrm/slogs/rebuttal/prof/mgpu_elrec_wo.nsys-rep

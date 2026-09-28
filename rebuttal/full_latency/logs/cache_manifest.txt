@@ -1,0 +1,8 @@
+FULL multi-hot caches (all eligible users) built this session
+======================================================================
+ml25m        /data1/sjm/ml25m_multihot_FULL.npz
+  size=131.7MB  card=59047  users=162541  total_idx=17100394  avg_bag=105.2  batches@8192(drop_last)=19
+amazon_vg    /data1/sjm/amazon_vg_multihot_FULL.npz
+  size=3.8MB  card=137249  users=27017  total_idx=466154  avg_bag=17.3  batches@8192(drop_last)=3
+amazon_cds   /data1/sjm/amazon_cds_multihot_FULL.npz
+  size=13.5MB  card=701673  users=68243  total_idx=1706954  avg_bag=25.0  batches@8192(drop_last)=8

@@ -1,0 +1,109 @@
+=======================================================
+Dataset: Model-FlowTT Meta-788 Local Batch Size: 8192
+Peak Allocated Memory: 17721.1328MB, Peak Reserved Memory: 22192.0000MB, Time per Iteration: 844.8641ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 8192
+Peak Allocated Memory: 17751.7832MB, Peak Reserved Memory: 23764.0000MB, Time per Iteration: 899.9673ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 8192
+Peak Allocated Memory: 17726.9434MB, Peak Reserved Memory: 22210.0000MB, Time per Iteration: 1427.2144ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 8192
+Peak Allocated Memory: 17719.2754MB, Peak Reserved Memory: 22268.0000MB, Time per Iteration: 2330.3992ms
+=======================================================
+Dataset: Model-FlowTT Meta-788 Local Batch Size: 4096
+Peak Allocated Memory: 9786.7070MB, Peak Reserved Memory: 12110.0000MB, Time per Iteration: 567.7612ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 4096
+Peak Allocated Memory: 9814.5156MB, Peak Reserved Memory: 12506.0000MB, Time per Iteration: 991.1926ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 4096
+Peak Allocated Memory: 9791.8496MB, Peak Reserved Memory: 12408.0000MB, Time per Iteration: 1196.4010ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 4096
+Peak Allocated Memory: 9773.5332MB, Peak Reserved Memory: 12166.0000MB, Time per Iteration: 1585.3226ms
+=======================================================
+Dataset: Model-FlowTT Meta-788 Local Batch Size: 2048
+Peak Allocated Memory: 5752.3169MB, Peak Reserved Memory: 6060.0000MB, Time per Iteration: 869.0447ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 2048
+Peak Allocated Memory: 5749.5601MB, Peak Reserved Memory: 6086.0000MB, Time per Iteration: 692.5539ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 2048
+Peak Allocated Memory: 5748.4995MB, Peak Reserved Memory: 6170.0000MB, Time per Iteration: 956.2383ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 2048
+Peak Allocated Memory: 5752.3062MB, Peak Reserved Memory: 6106.0000MB, Time per Iteration: 1078.8848ms
+=======================================================
+Dataset: Model-FlowTT Meta-788 Local Batch Size: 1024
+Peak Allocated Memory: 3755.0557MB, Peak Reserved Memory: 4028.0000MB, Time per Iteration: 822.1937ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 1024
+Peak Allocated Memory: 3752.2988MB, Peak Reserved Memory: 4070.0000MB, Time per Iteration: 642.6652ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 1024
+Peak Allocated Memory: 3752.5181MB, Peak Reserved Memory: 4170.0000MB, Time per Iteration: 823.7585ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 1024
+Peak Allocated Memory: 3753.6274MB, Peak Reserved Memory: 4078.0000MB, Time per Iteration: 556.1171ms
+=======================================================
+Dataset: Model-FlowTT Meta-480 Local Batch Size: 8192
+Peak Allocated Memory: 10598.4941MB, Peak Reserved Memory: 13198.0000MB, Time per Iteration: 659.7540ms
+Dataset: Model-EcoRec Meta-480 Local Batch Size: 8192
+Peak Allocated Memory: 10621.3770MB, Peak Reserved Memory: 13196.0000MB, Time per Iteration: 689.2322ms
+Dataset: Model-ELRec Meta-480 Local Batch Size: 8192
+Peak Allocated Memory: 10603.0010MB, Peak Reserved Memory: 16732.0000MB, Time per Iteration: 789.6411ms
+Dataset: Model-FBTT Meta-480 Local Batch Size: 8192
+Peak Allocated Memory: 10598.2441MB, Peak Reserved Memory: 13256.0000MB, Time per Iteration: 1208.0134ms
+=======================================================
+Dataset: Model-FlowTT Meta-480 Local Batch Size: 4096
+Peak Allocated Memory: 5924.4839MB, Peak Reserved Memory: 7210.0000MB, Time per Iteration: 551.0383ms
+Dataset: Model-EcoRec Meta-480 Local Batch Size: 4096
+Peak Allocated Memory: 5951.7515MB, Peak Reserved Memory: 7216.0000MB, Time per Iteration: 606.7612ms
+Dataset: Model-ELRec Meta-480 Local Batch Size: 4096
+Peak Allocated Memory: 5937.6274MB, Peak Reserved Memory: 10124.0000MB, Time per Iteration: 623.6492ms
+Dataset: Model-FBTT Meta-480 Local Batch Size: 4096
+Peak Allocated Memory: 5919.2910MB, Peak Reserved Memory: 7334.0000MB, Time per Iteration: 768.3634ms
+=======================================================
+Dataset: Model-FlowTT Meta-480 Local Batch Size: 2048
+Peak Allocated Memory: 3537.8994MB, Peak Reserved Memory: 4312.0000MB, Time per Iteration: 531.2662ms
+Dataset: Model-EcoRec Meta-480 Local Batch Size: 2048
+Peak Allocated Memory: 3535.5820MB, Peak Reserved Memory: 4332.0000MB, Time per Iteration: 587.2941ms
+Dataset: Model-ELRec Meta-480 Local Batch Size: 2048
+Peak Allocated Memory: 3536.6602MB, Peak Reserved Memory: 5730.0000MB, Time per Iteration: 410.7680ms
+Dataset: Model-FBTT Meta-480 Local Batch Size: 2048
+Peak Allocated Memory: 3536.6973MB, Peak Reserved Memory: 4376.0000MB, Time per Iteration: 440.9802ms
+=======================================================
+Dataset: Model-FlowTT Meta-480 Local Batch Size: 1024
+Peak Allocated Memory: 2378.8242MB, Peak Reserved Memory: 2856.0000MB, Time per Iteration: 449.7371ms
+Dataset: Model-EcoRec Meta-480 Local Batch Size: 1024
+Peak Allocated Memory: 2376.5068MB, Peak Reserved Memory: 2884.0000MB, Time per Iteration: 430.1879ms
+Dataset: Model-ELRec Meta-480 Local Batch Size: 1024
+Peak Allocated Memory: 2367.1685MB, Peak Reserved Memory: 3008.0000MB, Time per Iteration: 407.6187ms
+Dataset: Model-FBTT Meta-480 Local Batch Size: 1024
+Peak Allocated Memory: 2372.0713MB, Peak Reserved Memory: 2866.0000MB, Time per Iteration: 336.5374ms
+=======================================================
+Dataset: Model-FlowTT Meta-240 Local Batch Size: 8192
+Peak Allocated Memory: 6003.3516MB, Peak Reserved Memory: 7780.0000MB, Time per Iteration: 397.0583ms
+Dataset: Model-EcoRec Meta-240 Local Batch Size: 8192
+Peak Allocated Memory: 6010.5859MB, Peak Reserved Memory: 7788.0000MB, Time per Iteration: 444.2929ms
+Dataset: Model-ELRec Meta-240 Local Batch Size: 8192
+Peak Allocated Memory: 5998.7158MB, Peak Reserved Memory: 12064.0000MB, Time per Iteration: 616.1929ms
+Dataset: Model-FBTT Meta-240 Local Batch Size: 8192
+Peak Allocated Memory: 5998.1230MB, Peak Reserved Memory: 7854.0000MB, Time per Iteration: 1072.3616ms
+=======================================================
+Dataset: Model-FlowTT Meta-240 Local Batch Size: 4096
+Peak Allocated Memory: 3425.5918MB, Peak Reserved Memory: 4356.0000MB, Time per Iteration: 274.6401ms
+Dataset: Model-EcoRec Meta-240 Local Batch Size: 4096
+Peak Allocated Memory: 3439.1318MB, Peak Reserved Memory: 4362.0000MB, Time per Iteration: 375.2079ms
+Dataset: Model-ELRec Meta-240 Local Batch Size: 4096
+Peak Allocated Memory: 3431.2612MB, Peak Reserved Memory: 6694.0000MB, Time per Iteration: 404.6945ms
+Dataset: Model-FBTT Meta-240 Local Batch Size: 4096
+Peak Allocated Memory: 3419.3101MB, Peak Reserved Memory: 4298.0000MB, Time per Iteration: 595.6063ms
+=======================================================
+Dataset: Model-FlowTT Meta-240 Local Batch Size: 2048
+Peak Allocated Memory: 2110.2104MB, Peak Reserved Memory: 2488.0000MB, Time per Iteration: 370.5491ms
+Dataset: Model-EcoRec Meta-240 Local Batch Size: 2048
+Peak Allocated Memory: 2108.2212MB, Peak Reserved Memory: 2508.0000MB, Time per Iteration: 213.8046ms
+Dataset: Model-ELRec Meta-240 Local Batch Size: 2048
+Peak Allocated Memory: 2203.3486MB, Peak Reserved Memory: 3822.0000MB, Time per Iteration: 266.4832ms
+Dataset: Model-FBTT Meta-240 Local Batch Size: 2048
+Peak Allocated Memory: 2108.5317MB, Peak Reserved Memory: 2484.0000MB, Time per Iteration: 349.1241ms
+=======================================================
+Dataset: Model-FlowTT Meta-240 Local Batch Size: 1024
+Peak Allocated Memory: 1462.5259MB, Peak Reserved Memory: 1710.0000MB, Time per Iteration: 185.7399ms
+Dataset: Model-EcoRec Meta-240 Local Batch Size: 1024
+Peak Allocated Memory: 1460.5366MB, Peak Reserved Memory: 1730.0000MB, Time per Iteration: 293.9261ms
+Dataset: Model-ELRec Meta-240 Local Batch Size: 1024
+Peak Allocated Memory: 1718.0664MB, Peak Reserved Memory: 2312.0000MB, Time per Iteration: 244.3535ms
+Dataset: Model-FBTT Meta-240 Local Batch Size: 1024
+Peak Allocated Memory: 1460.3198MB, Peak Reserved Memory: 1700.0000MB, Time per Iteration: 270.2449ms
+=======================================================

@@ -1,0 +1,1 @@
+fbttrec: Mode: training, Train step time: 8035.768 ms, Peak Memory: 2012.961 MB, Warmup Iter: 20, Measured Iter: 10

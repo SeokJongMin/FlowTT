@@ -1,0 +1,17 @@
+============Starting Profiling============
+============ Feature num: 788, Batch size: 32768 ================
+FlashTT: FWD time: 1014.903 ms, Total time: 1036.157 ms, Peak Memory: 4379.263 MB
+EcoRec: FWD time: 1332.834 ms, Total time: 1354.194 ms, Peak Memory: 4574.761 MB
+ELRec: FWD time: 3105.038 ms, Total time: 3125.565 ms, Peak Memory: 5258.082 MB
+FBTT: FWD time: 6106.854 ms, Total time: 6127.473 ms, Peak Memory: 4319.538 MB
+============ Feature num: 788, Batch size: 16384 ================
+FlashTT: FWD time: 750.449 ms, Total time: 770.188 ms, Peak Memory: 2830.869 MB
+EcoRec: FWD time: 1093.956 ms, Total time: 1118.233 ms, Peak Memory: 2948.717 MB
+ELRec: FWD time: 1709.541 ms, Total time: 1730.094 ms, Peak Memory: 3322.800 MB
+FBTT: FWD time: 3109.829 ms, Total time: 3130.720 ms, Peak Memory: 2818.510 MB
+============ Feature num: 788, Batch size: 8192 ================
+FlashTT: FWD time: 620.507 ms, Total time: 639.970 ms, Peak Memory: 2057.500 MB
+EcoRec: FWD time: 777.688 ms, Total time: 798.693 ms, Peak Memory: 2132.805 MB
+ELRec: FWD time: 1011.470 ms, Total time: 1032.461 ms, Peak Memory: 2359.184 MB
+FBTT: FWD time: 1630.069 ms, Total time: 1650.808 ms, Peak Memory: 2065.451 MB
+============ Feature num: 788, Batch size: 4096 ================

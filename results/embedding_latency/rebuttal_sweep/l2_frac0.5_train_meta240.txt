@@ -1,0 +1,1 @@
+flowtt: Mode: training, Train step time: 765.640 ms, Peak Memory: 2893.635 MB, Warmup Iter: 20, Measured Iter: 10

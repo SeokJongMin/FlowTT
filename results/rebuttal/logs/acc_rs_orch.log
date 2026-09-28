@@ -1,0 +1,7 @@
+ft_r8 exit=1
+ft_r16 exit=1
+dense exit=0
+ft_r32 exit=0
+slogs/rebuttal/run_acc_ranksweep.sh: line 7: 168406 Killed                  CUDA_VISIBLE_DEVICES=$1 python rebuttal_accuracy.py --npz $K --max-rows 0 --embedding-type $2 --tt-rank "$3" --epochs 10 --lr $4 --batch-size 8192 --patience 3 --log-file "$RES" > slogs/rebuttal/acc_rs_$5.run 2>&1
+ft_r64 exit=137
+ACC RANKSWEEP COMPLETE

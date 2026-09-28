@@ -1,0 +1,2 @@
+movielens | flowtt | n_items=59047 batch=8192 | e2e_step=10.640ms emb_fwd=1.583ms | peak=115.7MB
+movielens | flowtt | F=128 n_items=59047 batch=8192 | e2e_step=555.19ms fwd=199.42ms emb_fwd=196.69ms emb_frac=98.6% | peak=1521MB

@@ -1,0 +1,16 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+Test Dataset (TTRec) Ready
+Test Dataloader (TTRec) Ready
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-e8d0.qdstrm'
+[1/1] [0%                          ] ttperf_fbtt.nsys-repProcessing events...
+[1/1] [0%                          ] ttperf_fbtt.nsys-rep[1/1] [0%                          ] ttperf_fbtt.nsys-rep[1/1] [11%                         ] ttperf_fbtt.nsys-rep[1/1] [10%                         ] ttperf_fbtt.nsys-rep[1/1] [9%                          ] ttperf_fbtt.nsys-rep[1/1] [8%                          ] ttperf_fbtt.nsys-rep[1/1] [7%                          ] ttperf_fbtt.nsys-rep[1/1] [6%                          ] ttperf_fbtt.nsys-rep[1/1] [5%                          ] ttperf_fbtt.nsys-rep[1/1] [6%                          ] ttperf_fbtt.nsys-rep[1/1] [9%                          ] ttperf_fbtt.nsys-rep[1/1] [12%                         ] ttperf_fbtt.nsys-rep[1/1] [=15%                        ] ttperf_fbtt.nsys-rep[1/1] [==18%                       ] ttperf_fbtt.nsys-rep[1/1] [==21%                       ] ttperf_fbtt.nsys-rep[1/1] [===24%                      ] ttperf_fbtt.nsys-rep[1/1] [====27%                     ] ttperf_fbtt.nsys-rep[1/1] [=====30%                    ] ttperf_fbtt.nsys-rep[1/1] [======33%                   ] ttperf_fbtt.nsys-rep[1/1] [=======36%                  ] ttperf_fbtt.nsys-rep[1/1] [=======39%                  ] ttperf_fbtt.nsys-rep[1/1] [========41%                 ] ttperf_fbtt.nsys-rep[1/1] [=========44%                ] ttperf_fbtt.nsys-rep[1/1] [==========47%               ] ttperf_fbtt.nsys-rep[1/1] [===========50%              ] ttperf_fbtt.nsys-rep[1/1] [===========53%              ] ttperf_fbtt.nsys-rep[1/1] [============56%             ] ttperf_fbtt.nsys-rep[1/1] [=============59%            ] ttperf_fbtt.nsys-rep[1/1] [==============62%           ] ttperf_fbtt.nsys-rep[1/1] [===============65%          ] ttperf_fbtt.nsys-rep[1/1] [================68%         ] ttperf_fbtt.nsys-rep[1/1] [================71%         ] ttperf_fbtt.nsys-rep[1/1] [=================74%        ] ttperf_fbtt.nsys-rep[1/1] [==================75%       ] ttperf_fbtt.nsys-rep[1/1] [========================100%] ttperf_fbtt.nsys-rep[1/1] [========================100%] ttperf_fbtt.nsys-rep
+fbttrec: Mode: inference, FWD time: 1531.783 ms, Peak Memory: 2765.343 MB, Warmup Iter: 20, Measured Iter: 10
+Generated:
+    /home/sjm/ttrec/custom_dlrm/slogs/rebuttal/prof/ttperf_fbtt.nsys-rep

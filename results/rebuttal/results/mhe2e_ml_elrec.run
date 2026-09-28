@@ -1,0 +1,2 @@
+[data] movielens-F128 F=128 n_items=59047 batch=8192 type=elrec
+movielens-F128 | elrec | F=128 n_items=59047 batch=8192 | e2e_step=1390.67ms fwd=874.53ms emb_fwd=871.78ms emb_frac=99.7% | peak=3226MB

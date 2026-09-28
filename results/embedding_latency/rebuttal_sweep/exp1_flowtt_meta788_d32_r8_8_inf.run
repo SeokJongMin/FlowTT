@@ -1,0 +1,10 @@
+Test Dataset (TTRec) Ready
+Test Dataloader (TTRec) Ready
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 64, Forward Grid Dim: 1344
+[Device 0] Backward Block Dim: 64, Backward Grid Dim: 1344
+Test Dataset (TTRec) Ready
+Test Dataloader (TTRec) Ready
+flowtt: Mode: inference, FWD time: 588.341 ms, Peak Memory: 1559.637 MB, Warmup Iter: 20, Measured Iter: 10

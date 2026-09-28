@@ -1,0 +1,84 @@
+W0622 21:31:14.372000 413339 site-packages/torch/distributed/run.py:774] 
+W0622 21:31:14.372000 413339 site-packages/torch/distributed/run.py:774] *****************************************
+W0622 21:31:14.372000 413339 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0622 21:31:14.372000 413339 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Starting Training...
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Training (Epoch [1/1]):   0%|          | 0/8 [00:00<?, ?batch/s]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  12%|█▎        | 1/8 [03:23<23:45, 203.59s/batch]Training (Epoch [1/1]):  25%|██▌       | 2/8 [03:24<08:27, 84.58s/batch] Training (Epoch [1/1]):  38%|███▊      | 3/8 [03:26<03:52, 46.54s/batch]Training (Epoch [1/1]):  50%|█████     | 4/8 [03:27<01:54, 28.69s/batch]/pytorch/aten/src/ATen/native/cuda/Loss.cu:90: operator(): block: [3,0,0], thread: [124,0,0] Assertion `input_val >= zero && input_val <= one` failed.
+/pytorch/aten/src/ATen/native/cuda/Loss.cu:90: operator(): block: [3,0,0], thread: [125,0,0] Assertion `input_val >= zero && input_val <= one` failed.
+/pytorch/aten/src/ATen/native/cuda/Loss.cu:90: operator(): block: [3,0,0], thread: [126,0,0] Assertion `input_val >= zero && input_val <= one` failed.
+/pytorch/aten/src/ATen/native/cuda/Loss.cu:90: operator(): block: [3,0,0], thread: [127,0,0] Assertion `input_val >= zero && input_val <= one` failed.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 487, in <module>
+[rank3]:     measurement = dlrm_train(model, train_loader, args)
+[rank3]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 185, in dlrm_train
+[rank3]:     T_cpu = T.detach().cpu().numpy()
+[rank3]:             ^^^^^^^^^^^^^^^^
+[rank3]: torch.AcceleratorError: CUDA error: device-side assert triggered
+[rank3]: CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+[rank3]: For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+[rank3]: Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[rank3]:[E622 21:35:58.906085214 ProcessGroupNCCL.cpp:2068] [PG ID 0 PG GUID 0(default_pg) Rank 3] Process group watchdog thread terminated with exception: CUDA error: device-side assert triggered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Exception raised from c10_cuda_check_implementation at /pytorch/c10/cuda/CUDAException.cpp:42 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7fc40bf71eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x111c7 (0x7fc40c0041c7 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::WorkNCCL::finishedGPUExecutionInternal() const + 0x50 (0x7fc40cec8640 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::WorkNCCL::isCompleted() + 0x68 (0x7fc40ced7e28 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: c10d::ProcessGroupNCCL::Watchdog::runLoop() + 0x978 (0x7fc40cedaf48 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: c10d::ProcessGroupNCCL::Watchdog::run() + 0xd2 (0x7fc40cedcec2 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7fc3f071bbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7fc46ad67609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7fc46ab32353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+W0622 21:35:58.902000 413339 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 413349 closing signal SIGTERM
+W0622 21:35:58.905000 413339 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 413350 closing signal SIGTERM
+W0622 21:35:58.908000 413339 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 413351 closing signal SIGTERM
+E0622 21:35:59.390000 413339 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: -6) local_rank: 3 (pid: 413352) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+=======================================================
+dlrm_pytorch.py FAILED
+-------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+-------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-22_21:35:58
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 3 (local_rank: 3)
+  exitcode  : -6 (pid: 413352)
+  error_file: <N/A>
+  traceback : Signal 6 (SIGABRT) received by PID 413352
+=======================================================

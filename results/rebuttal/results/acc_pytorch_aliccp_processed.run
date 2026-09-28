@@ -1,0 +1,17 @@
+[teacher] pos_rate=0.496
+[pytorch] ep00 test_auc=0.6448 test_ll=0.6602 best=0.6448
+[pytorch] ep01 test_auc=0.6650 test_ll=0.6557 best=0.6650
+[pytorch] ep02 test_auc=0.6695 test_ll=0.6611 best=0.6695
+[pytorch] ep03 test_auc=0.6715 test_ll=0.6644 best=0.6715
+[pytorch] ep04 test_auc=0.6720 test_ll=0.6736 best=0.6720
+[pytorch] ep05 test_auc=0.6722 test_ll=0.6748 best=0.6722
+[pytorch] ep06 test_auc=0.6714 test_ll=0.6794 best=0.6722
+[pytorch] ep07 test_auc=0.6713 test_ll=0.6891 best=0.6722
+[pytorch] ep08 test_auc=0.6717 test_ll=0.6980 best=0.6722
+[pytorch] ep09 test_auc=0.6687 test_ll=0.7053 best=0.6722
+[pytorch] ep10 test_auc=0.6673 test_ll=0.7103 best=0.6722
+[pytorch] ep11 test_auc=0.6637 test_ll=0.7332 best=0.6722
+[pytorch] ep12 test_auc=0.6612 test_ll=0.7353 best=0.6722
+[pytorch] ep13 test_auc=0.6560 test_ll=0.7760 best=0.6722
+early stop at ep13
+aliccp_processed.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.6722 @ep5 | train_time=5.7s | peak=80.4MB

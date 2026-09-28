@@ -1,0 +1,1 @@
+elrec: Mode: inference, FWD time: 1377.944 ms, Peak Memory: 6485.629 MB, Warmup Iter: 20, Measured Iter: 10

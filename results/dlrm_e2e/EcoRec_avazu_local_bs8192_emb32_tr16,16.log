@@ -1,0 +1,47 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0615 22:35:00.834000 320353 site-packages/torch/distributed/run.py:774] 
+W0615 22:35:00.834000 320353 site-packages/torch/distributed/run.py:774] *****************************************
+W0615 22:35:00.834000 320353 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0615 22:35:00.834000 320353 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Starting Training...
+Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Loading preprocessed data from /data/sjm/avazu_processed.npz...Loading preprocessed data from /data/sjm/avazu_processed.npz...
+
+Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Training (Epoch [1/1]):   0%|          | 0/3 [00:00<?, ?batch/s]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  33%|███▎      | 1/3 [00:03<00:07,  3.97s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 3/3 [00:04<00:00,  1.38s/batch]
+
+Epoch [1/1], Loss: 34.3310, AUC: 0.4987, Precision: 0.1653, Recall: 0.3333, F1: 0.2210
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training complete.
+Rank: 0, Baseline Allocated Memory: 21.0112MB, Peak Allocated Memory: 164.1260MB, Peak Reserved Memory: 244.0000MB, Peak Delta From Baseline: 143.1147MB, Time per Iteration: 156.1965ms
+Rank: 2, Baseline Allocated Memory: 20.7100MB, Peak Allocated Memory: 164.0200MB, Peak Reserved Memory: 226.0000MB, Peak Delta From Baseline: 143.3101MB, Time per Iteration: 161.2726ms
+Rank: 3, Baseline Allocated Memory: 20.4834MB, Peak Allocated Memory: 163.7935MB, Peak Reserved Memory: 226.0000MB, Peak Delta From Baseline: 143.3101MB, Time per Iteration: 158.8742ms
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-2f8f.qdstrm'
+[1/1] [0%                          ] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-repProcessing events...
+[1/1] [0%                          ] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [8%                          ] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=17%                        ] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==18%                       ] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=================74%        ] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==================77%       ] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [===================80%      ] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [========================100%] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [========================100%] EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep
+Rank: 1, Baseline Allocated Memory: 21.1079MB, Peak Allocated Memory: 164.2227MB, Peak Reserved Memory: 244.0000MB, Peak Delta From Baseline: 143.1147MB, Time per Iteration: 150.0951ms
+Generated:
+    /home/sjm/ttrec/custom_dlrm/nsys_report/EcoRec_avazu_local_bs8192_emb32_tr16,16.nsys-rep

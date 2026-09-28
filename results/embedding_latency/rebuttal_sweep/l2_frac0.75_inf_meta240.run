@@ -1,0 +1,49 @@
+Test Dataset (TTRec) Ready
+Test Dataloader (TTRec) Ready
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+Test Dataset (TTRec) Ready
+Test Dataloader (TTRec) Ready
+Traceback (most recent call last):
+  File "/home/sjm/ttrec/custom_dlrm/embedding_test/tt_emb_perf.py", line 515, in <module>
+    main()
+  File "/home/sjm/ttrec/custom_dlrm/embedding_test/tt_emb_perf.py", line 436, in main
+    keyed_embs, _runtime_buffers = build_keyed_embeddings(
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/ttrec/custom_dlrm/embedding_test/tt_emb_perf.py", line 193, in build_keyed_embeddings
+    max_griddim, intermediate_result_size = sample_emb.cuda_kernel.set_l2_limit(device.index)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Failed to set cudaLimitPersistingL2CacheSize. Error: invalid argument
+E0617 19:52:48.891000 45711 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 45715) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tt_emb_perf.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-17_19:52:48
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 45715)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

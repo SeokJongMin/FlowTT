@@ -1,0 +1,19 @@
+[data] rows=2000000 feats=26 cache=True frac=0.05
+[cache] populated after ep0
+[fbtt_cache] ep00 test_auc=0.7346 cache_hit=0.735 best=0.7346
+[fbtt_cache] ep01 test_auc=0.7429 cache_hit=0.735 best=0.7429
+[fbtt_cache] ep02 test_auc=0.7500 cache_hit=0.735 best=0.7500
+[fbtt_cache] ep03 test_auc=0.7577 cache_hit=0.735 best=0.7577
+[fbtt_cache] ep04 test_auc=0.7631 cache_hit=0.735 best=0.7631
+[fbtt_cache] ep05 test_auc=0.7678 cache_hit=0.735 best=0.7678
+[fbtt_cache] ep06 test_auc=0.7703 cache_hit=0.735 best=0.7703
+[fbtt_cache] ep07 test_auc=0.7738 cache_hit=0.735 best=0.7738
+[fbtt_cache] ep08 test_auc=0.7764 cache_hit=0.735 best=0.7764
+[fbtt_cache] ep09 test_auc=0.7779 cache_hit=0.735 best=0.7779
+[fbtt_cache] ep10 test_auc=0.7797 cache_hit=0.735 best=0.7797
+[fbtt_cache] ep11 test_auc=0.7814 cache_hit=0.735 best=0.7814
+[fbtt_cache] ep12 test_auc=0.7824 cache_hit=0.735 best=0.7824
+[fbtt_cache] ep13 test_auc=0.7829 cache_hit=0.735 best=0.7829
+[fbtt_cache] ep14 test_auc=0.7843 cache_hit=0.735 best=0.7843
+[fbtt_cache] ep15 test_auc=0.7846 cache_hit=0.735 best=0.7846
+kaggleAdDisplayChallenge_processed.npz | fbtt_cache(frac0.05) | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7846 @ep15 | train_time=198.7s | peak=1518.2MB

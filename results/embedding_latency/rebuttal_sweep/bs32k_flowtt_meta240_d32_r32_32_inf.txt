@@ -1,0 +1,1 @@
+flowtt: Mode: inference, FWD time: 306.851 ms, Peak Memory: 3046.396 MB, Warmup Iter: 20, Measured Iter: 10

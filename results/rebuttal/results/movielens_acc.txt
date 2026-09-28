@@ -1,0 +1,3 @@
+movielens_loo | pytorch | dim=32 tt=32,32 | users=120000 | best_auc=0.5784 @ep3 | time=2.5s | peak=76.2MB
+movielens_loo | fbtt_cache | dim=32 tt=32,32 | users=120000 | best_auc=0.6109 @ep13 | time=7.0s | peak=386.8MB
+movielens_loo | fbtt | dim=32 tt=32,32 | users=120000 | best_auc=0.5526 @ep0 | time=8.7s | peak=382.6MB

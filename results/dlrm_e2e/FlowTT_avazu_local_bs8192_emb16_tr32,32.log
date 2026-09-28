@@ -1,0 +1,62 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0615 22:33:31.564000 318012 site-packages/torch/distributed/run.py:774] 
+W0615 22:33:31.564000 318012 site-packages/torch/distributed/run.py:774] *****************************************
+W0615 22:33:31.564000 318012 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0615 22:33:31.564000 318012 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 2] L2 Persisting Limit set to 0.000488281 MB
+[Device 2] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 2] Backward Block Dim: 128, Backward Grid Dim: 672
+[Device 0] L2 Persisting Limit set to 0.000488281 MB
+[Device 0] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 0] Backward Block Dim: 128, Backward Grid Dim: 672
+[Device 1] L2 Persisting Limit set to 0.000488281 MB
+[Device 1] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 1] Backward Block Dim: 128, Backward Grid Dim: 672
+[Device 3] L2 Persisting Limit set to 0.000488281 MB
+[Device 3] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 3] Backward Block Dim: 128, Backward Grid Dim: 672
+GPUs available: 4
+Starting Training...
+Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Training (Epoch [1/1]):   0%|          | 0/3 [00:00<?, ?batch/s]Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Loading preprocessed data from /data/sjm/avazu_processed.npz...
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  33%|███▎      | 1/3 [00:04<00:09,  4.62s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 3/3 [00:04<00:00,  1.60s/batch]
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-d07c.qdstrm'
+[1/1] [0%                          ] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-repProcessing events...
+[1/1] [0%                          ] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [9%                          ] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [==19%                       ] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [==20%                       ] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [===================79%      ] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [===================81%      ] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [========================100%] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep[1/1] [========================100%] FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep
+
+Epoch [1/1], Loss: 34.9738, AUC: 0.4993, Precision: 0.1679, Recall: 0.3333, F1: 0.2233
+Training complete.
+Rank: 0, Baseline Allocated Memory: 19.2280MB, Peak Allocated Memory: 136.9980MB, Peak Reserved Memory: 206.0000MB, Peak Delta From Baseline: 117.7700MB, Time per Iteration: 167.4498ms
+Rank: 2, Baseline Allocated Memory: 19.1299MB, Peak Allocated Memory: 136.3857MB, Peak Reserved Memory: 194.0000MB, Peak Delta From Baseline: 117.2559MB, Time per Iteration: 164.9635ms
+Rank: 3, Baseline Allocated Memory: 18.6748MB, Peak Allocated Memory: 135.9307MB, Peak Reserved Memory: 194.0000MB, Peak Delta From Baseline: 117.2559MB, Time per Iteration: 177.3886ms
+Rank: 1, Baseline Allocated Memory: 19.4224MB, Peak Allocated Memory: 137.1924MB, Peak Reserved Memory: 208.0000MB, Peak Delta From Baseline: 117.7700MB, Time per Iteration: 170.5040ms
+Generated:
+    /home/sjm/ttrec/custom_dlrm/nsys_report/FlowTT_avazu_local_bs8192_emb16_tr32,32.nsys-rep

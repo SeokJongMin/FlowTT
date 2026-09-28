@@ -1,0 +1,10 @@
+=======================================================
+Dataset: Model-FlowTT Terabyte-26 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 141.9697MB, Average Peak Allocated Memory: 136.0807MB, Total Peak Allocated Memory: 544.3228MB, Worst-Rank Peak Reserved Memory: 184.0000MB, Worst-Rank Peak Delta From Baseline: 113.0005MB, Time per Iteration: 37.0323ms
+Dataset: Model-EcoRec Terabyte-26 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 141.5469MB, Average Peak Allocated Memory: 136.3595MB, Total Peak Allocated Memory: 545.4380MB, Worst-Rank Peak Reserved Memory: 186.0000MB, Worst-Rank Peak Delta From Baseline: 114.0005MB, Time per Iteration: 36.6276ms
+Dataset: Model-ELRec Terabyte-26 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 141.5537MB, Average Peak Allocated Memory: 135.4147MB, Total Peak Allocated Memory: 541.6587MB, Worst-Rank Peak Reserved Memory: 196.0000MB, Worst-Rank Peak Delta From Baseline: 113.0005MB, Time per Iteration: 35.5169ms
+Dataset: Model-FBTT Terabyte-26 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 141.5400MB, Average Peak Allocated Memory: 135.6520MB, Total Peak Allocated Memory: 542.6079MB, Worst-Rank Peak Reserved Memory: 184.0000MB, Worst-Rank Peak Delta From Baseline: 113.0005MB, Time per Iteration: 33.8039ms
+=======================================================

@@ -1,0 +1,60 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0615 21:31:02.273000 287914 site-packages/torch/distributed/run.py:774] 
+W0615 21:31:02.273000 287914 site-packages/torch/distributed/run.py:774] *****************************************
+W0615 21:31:02.273000 287914 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0615 21:31:02.273000 287914 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 2] L2 Persisting Limit set to 0.000488281 MB
+[Device 2] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 2] Backward Block Dim: 128, Backward Grid Dim: 756
+[Device 0] L2 Persisting Limit set to 0.000488281 MB
+[Device 0] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 0] Backward Block Dim: 128, Backward Grid Dim: 756
+[Device 1] L2 Persisting Limit set to 0.000488281 MB
+[Device 1] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 1] Backward Block Dim: 128, Backward Grid Dim: 756
+[Device 3] L2 Persisting Limit set to 0.000488281 MB
+[Device 3] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 3] Backward Block Dim: 128, Backward Grid Dim: 756
+GPUs available: 4
+Starting Training...
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Training (Epoch [1/1]):   0%|          | 0/10 [00:00<?, ?batch/s]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  10%|█         | 1/10 [03:15<29:21, 195.67s/batch]Training (Epoch [1/1]):  20%|██        | 2/10 [03:16<10:50, 81.35s/batch] Training (Epoch [1/1]):  30%|███       | 3/10 [03:17<05:12, 44.65s/batch]Training (Epoch [1/1]):  40%|████      | 4/10 [03:18<02:44, 27.39s/batch]Training (Epoch [1/1]):  50%|█████     | 5/10 [04:59<04:28, 53.75s/batch]Training (Epoch [1/1]):  60%|██████    | 6/10 [05:00<02:23, 35.83s/batch]Training (Epoch [1/1]):  70%|███████   | 7/10 [05:01<01:13, 24.41s/batch]Training (Epoch [1/1]):  80%|████████  | 8/10 [05:02<00:33, 16.93s/batch]Training (Epoch [1/1]):  90%|█████████ | 9/10 [07:09<00:51, 51.47s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 10/10 [07:10<00:00, 35.84s/batch]Training (Epoch [1/1]): 100%|██████████| 10/10 [07:10<00:00, 43.05s/batch]
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-267f.qdstrm'
+[1/1] [0%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-repProcessing events...
+[1/1] [0%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [9%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [10%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [8%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [9%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [10%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [9%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [10%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [11%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [10%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [11%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [10%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [9%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [8%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [7%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [6%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [5%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [6%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [7%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [8%                          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [10%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [11%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [12%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [14%                         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=15%                        ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=17%                        ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==18%                       ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==19%                       ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==21%                       ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [===22%                      ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [===24%                      ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [====25%                     ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [====26%                     ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [====28%                     ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=====29%                    ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=====31%                    ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=====32%                    ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [======33%                   ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [======35%                   ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=======36%                  ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=======37%                  ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=======38%                  ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=======39%                  ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [========41%                 ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [========42%                 ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=========44%                ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=========45%                ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=========46%                ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==========48%               ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==========49%               ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [===========51%              ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [===========52%              ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [===========53%              ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [============55%             ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [============56%             ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=============58%            ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=============59%            ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==============61%           ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==============62%           ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==============63%           ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [===============65%          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [===============66%          ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [================68%         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [================69%         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [================70%         ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [=================72%        ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [==================75%       ] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [========================100%] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep[1/1] [========================100%] FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep
+Rank: 3, Baseline Allocated Memory: 434.1841MB, Peak Allocated Memory: 4349.2368MB, Peak Reserved Memory: 5232.0000MB, Peak Delta From Baseline: 3915.0527MB, Time per Iteration: 23640.9391ms
+Rank: 1, Baseline Allocated Memory: 426.5073MB, Peak Allocated Memory: 4294.3042MB, Peak Reserved Memory: 5230.0000MB, Peak Delta From Baseline: 3867.7969MB, Time per Iteration: 23639.9219ms
+Rank: 2, Baseline Allocated Memory: 441.3330MB, Peak Allocated Memory: 4465.3438MB, Peak Reserved Memory: 6046.0000MB, Peak Delta From Baseline: 4024.0107MB, Time per Iteration: 23639.0938ms
+
+Epoch [1/1], Loss: 45.1527, AUC: 0.4998, Precision: 0.0495, Recall: 0.1000, F1: 0.0662
+Training complete.
+Rank: 0, Baseline Allocated Memory: 436.7412MB, Peak Allocated Memory: 4568.9985MB, Peak Reserved Memory: 6028.0000MB, Peak Delta From Baseline: 4132.2573MB, Time per Iteration: 23643.0844ms
+Generated:
+    /home/sjm/ttrec/custom_dlrm/nsys_report/FlowTT_meta788_local_bs8192_emb32_tr16,16.nsys-rep

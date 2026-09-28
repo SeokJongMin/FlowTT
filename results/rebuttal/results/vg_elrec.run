@@ -1,0 +1,4 @@
+[data] n_movies=137249 batch_users=8192 total_idx=142435 avg_bag=17.4
+elrec | inf | n_movies=137249 avg_bag=17 | time=1.391ms peak=38.8MB
+[data] n_movies=137249 batch_users=8192 total_idx=142435 avg_bag=17.4
+elrec | train | n_movies=137249 avg_bag=17 | time=6.817ms peak=627.7MB

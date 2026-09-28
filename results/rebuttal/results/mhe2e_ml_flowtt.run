@@ -1,0 +1,8 @@
+[data] movielens-F128 F=128 n_items=59047 batch=8192 type=flowtt
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[data] movielens-F128 F=128 n_items=59047 batch=8192 type=flowtt
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 0] Backward Block Dim: 256, Backward Grid Dim: 336
+movielens-F128 | flowtt | F=128 n_items=59047 batch=8192 | e2e_step=555.70ms fwd=200.39ms emb_fwd=197.88ms emb_frac=98.7% | peak=1521MB

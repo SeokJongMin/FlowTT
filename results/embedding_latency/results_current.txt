@@ -1,0 +1,5 @@
+============Starting Profiling============
+============ Feature num: 788, Batch size: 32768 ================
+flowtt_no_optim: FWD time: 1164.507 ms, Peak Memory: 7172.974 MB, Warmup Iter: 100, Measured Iter: 10
+flowtt: FWD time: 1054.282 ms, Peak Memory: 7173.057 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 788, Batch size: 16384 ================

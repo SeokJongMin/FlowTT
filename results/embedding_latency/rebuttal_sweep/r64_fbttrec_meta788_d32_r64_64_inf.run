@@ -1,0 +1,3 @@
+Test Dataset (TTRec) Ready
+Test Dataloader (TTRec) Ready
+fbttrec: Mode: inference, FWD time: 4986.129 ms, Peak Memory: 6490.607 MB, Warmup Iter: 20, Measured Iter: 10

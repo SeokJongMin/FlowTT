@@ -1,0 +1,1 @@
+elrec | n_feat=240 bs=8192 d32 r32,32 | emb_only=88.269ms full_fwd=92.393ms emb_frac=95.5% train_step=375.312ms peak=1311.5MB

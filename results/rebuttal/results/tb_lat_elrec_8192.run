@@ -1,0 +1,1 @@
+[tb_bs8192] elrec | n_feat=26 bs=8192 d32 r32,32 | emb_only=8.774ms full_fwd=9.713ms emb_frac=90.3% train_step=28.029ms peak=175.7MB

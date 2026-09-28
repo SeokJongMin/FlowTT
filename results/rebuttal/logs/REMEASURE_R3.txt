@@ -1,0 +1,4 @@
+flowtt :: Time per Iteration: 976.6401ms
+ecorec :: Time per Iteration: 1165.9774ms
+elrec :: Time per Iteration: 1338.1924ms
+fbttrec :: Time per Iteration: 2007.9130ms

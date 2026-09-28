@@ -1,0 +1,6 @@
+movielens-F128 | ecorec | F=128 n_items=59047 batch=8192 | e2e_step=661.76ms fwd=176.31ms emb_fwd=173.78ms emb_frac=98.6% | peak=4008MB
+movielens-F128 | flowtt | F=128 n_items=59047 batch=8192 | e2e_step=555.70ms fwd=200.39ms emb_fwd=197.88ms emb_frac=98.7% | peak=1521MB
+movielens-F128 | elrec | F=128 n_items=59047 batch=8192 | e2e_step=1390.67ms fwd=874.53ms emb_fwd=871.78ms emb_frac=99.7% | peak=3226MB
+amazon701k-F64 | flowtt | F=64 n_items=701673 batch=8192 | e2e_step=195.28ms fwd=68.20ms emb_fwd=66.44ms emb_frac=97.4% | peak=681MB
+amazon701k-F64 | ecorec | F=64 n_items=701673 batch=8192 | e2e_step=649.85ms fwd=134.71ms emb_fwd=133.07ms emb_frac=98.8% | peak=837MB
+amazon701k-F64 | elrec | F=64 n_items=701673 batch=8192 | e2e_step=1286.19ms fwd=120.31ms emb_fwd=118.58ms emb_frac=98.6% | peak=2685MB

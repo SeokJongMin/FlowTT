@@ -1,0 +1,4 @@
+terabyte_subset.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.7394 @ep1 | train_time=45.4s | peak=18161.9MB
+terabyte_subset.npz | flowtt | dim=32 tt=32,32 | best_test_auc=0.7289 @ep11 | train_time=127.8s | peak=961.3MB
+terabyte_subset.npz | elrec | dim=32 tt=32,32 | best_test_auc=0.7282 @ep11 | train_time=142.6s | peak=963.3MB
+terabyte_subset.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.7280 @ep11 | train_time=177.0s | peak=965.6MB

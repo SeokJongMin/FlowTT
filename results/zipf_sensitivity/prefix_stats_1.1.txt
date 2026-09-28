@@ -1,0 +1,20 @@
+Analyzing /data/sjm/avazu_processed.npz with TT shapes [32, 32, 32]
+X_cat shape: (100000, 22)
+Total indices: 2200000, Unique indices: 19557
+Exact Deduplication Reuse Ratio: 0.9911
+Estimated TT core shapes for max index 19557: 27, 27, 27
+Unique Prefixes: 729
+Average Prefix Group Size: 26.83
+Max Prefix Group Size: 27
+Prefix-Based Reuse Ratio: 0.9997
+--------------------------------------------------
+Analyzing /data/sjm/aliccp_processed.npz with TT shapes [32, 32, 32]
+X_cat shape: (100000, 20)
+Total indices: 2000000, Unique indices: 804
+Exact Deduplication Reuse Ratio: 0.9996
+Estimated TT core shapes for max index 804: 10, 10, 9
+Unique Prefixes: 100
+Average Prefix Group Size: 8.04
+Max Prefix Group Size: 9
+Prefix-Based Reuse Ratio: 1.0000
+--------------------------------------------------

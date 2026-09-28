@@ -1,0 +1,3 @@
+cds_single | flowtt | F=1 n_items=701673 batch=8192 | e2e_step=11.06ms fwd=1.81ms emb_fwd=1.04ms emb_frac=57.7% | peak=218MB
+cds_single | ecorec | F=1 n_items=701673 batch=8192 | e2e_step=17.85ms fwd=2.86ms emb_fwd=2.06ms emb_frac=71.9% | peak=166MB
+cds_single | elrec | F=1 n_items=701673 batch=8192 | e2e_step=22.56ms fwd=2.61ms emb_fwd=1.89ms emb_frac=72.7% | peak=2120MB

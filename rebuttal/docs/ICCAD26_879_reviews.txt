@@ -1,0 +1,92 @@
+IEEE/ACM ICCAD 2026 Paper #879 Reviews and Comments
+===========================================================================
+Paper #879 FlowTT: Exploiting Computation Flow Reuse in Irregular
+Tensor-Train Embedding
+
+
+Review #879A
+===========================================================================
+
+Paper summary (3-4 sentences)
+-----------------------------
+This paper proposes FlowTT, a GPU execution framework for Tensor-Train embedding lookup in recommendation models. The key idea is to view TT gather as an irregular computation flow with shared mixed-radix prefixes, then group indices by shared prefixes so that intermediate TT-core contractions can be computed once and reused.On Meta synthetic recommendation benchmarks, the method reports lower latency than FBTT, EL-Rec, and EcoRec, with up to 42.2% inference latency reduction and 49.2% training latency reduction over EcoRec.
+
+Strengths
+---------
+The paper identifies a real inefficiency in TT embedding lookup: different indices may share high-order TT-core prefixes, leading to reusable intermediate contractions. The proposed execution strategy is well motivated and combines several practical GPU techniques.
+
+Weaknesses
+----------
+The evaluation is too limited to support the paper’s broad claims. All main experiments use Meta synthetic benchmarks, one GPU platform, fixed TT rank, fixed embedding dimension, and three TT cores.
+
+Rebuttal questions for authors
+------------------------------
+1. Does FlowTT work beyond the fixed setting of three TT cores, TT rank 32, and embedding dimension 32? 
+2. How sensitive is FlowTT to the amount of prefix sharing?
+
+
+
+Review #879B
+===========================================================================
+
+Paper summary (3-4 sentences)
+-----------------------------
+This paper proposes FlowTT to address the performance bottlenecks of TT gather in Tensor-Train embedding lookup. FlowTT explicitly models prefix computations shared by multiple inputs as reusable computation flows and groups inputs with common computation-path prefixes to exploit this reuse. It further incorporates work stealing and L2 checkpointing to alleviate load imbalance caused by irregular workloads while preserving intermediate reuse across blocks. Experimental results demonstrate that FlowTT significantly reduces both inference and training latency.
+
+Strengths
+---------
+1. Novel prefix-sharing insight for TT gather.
+
+2. Comprehensive GPU optimization pipeline.
+
+3. Significant latency improvements over prior methods.
+
+Weaknesses
+----------
+1. No end-to-end DLRM evaluation.
+
+2. Limited analysis of real-world prefix sharing.
+
+Comments for authors
+--------------------
+Thank you to the authors for submitting this work to ICCAD 2026. This paper targets the efficiency bottleneck of TT gather in Tensor-Train embedding lookup, a practically important problem in recommendation systems. The key insight is that TT gather is not merely a sequence of independent GEMMs, but an irregular computation flow with partially shared prefixes. For inputs sharing the same mixed-radix prefix, intermediate results from early TT-core contractions can be reused. This observation is clear, novel, and practically meaningful.
+
+A major strength of the paper is that FlowTT goes beyond simple kernel fusion and builds a complete GPU execution framework around prefix-shared computation. It combines prefix grouping, shared-memory reuse, persistent-thread scheduling, work stealing, and L2 checkpointing to jointly optimize task formation, on-chip reuse, and load balancing. The overall design is well illustrated in Figure 2.
+
+The experiments on Meta synthetic benchmarks show clear latency improvements over FBTT, EL-Rec, and EcoRec in both inference and training, especially at large batch sizes where prefix sharing becomes more beneficial. These results demonstrate FlowTT’s strong optimization potential under the evaluated settings.
+
+Overall, this paper presents a promising and well-motivated optimization for TT embedding lookup, with a comprehensive design and convincing benchmark results. However, two issues should be further addressed.
+
+First, the paper lacks full end-to-end DLRM evaluation. Although Meta synthetic embedding benchmarks enable fair comparison with EcoRec, real DLRM performance can be affected by dense MLPs, feature interaction, framework overhead, data loading, and communication. End-to-end training or inference results, or at least an analysis of expected system-level gains, would better demonstrate FlowTT’s practical impact.
+
+Second, the paper needs more analysis of prefix-sharing distributions in real workloads. Since FlowTT’s benefits depend heavily on shared prefixes, its gains may drop when input indices are more uniformly distributed or prefix reuse is limited. Statistics such as prefix group size distribution, prefix reuse ratio, or workload skewness would better support the claim that prefix sharing is common in industrial recommendation systems.
+
+Rebuttal questions for authors
+------------------------------
+1. Could the authors add end-to-end DLRM results, or estimate FlowTT’s expected system-level speedup?
+
+2. Could the authors report real-workload prefix-sharing statistics, such as group size or reuse ratio?
+
+3. How does FlowTT perform under low prefix sharing, and when does its overhead outweigh reuse benefits?
+
+
+
+Review #879C
+===========================================================================
+
+Paper summary (3-4 sentences)
+-----------------------------
+FlowTT is a GPU execution framework that reframes Tensor-Train embedding lookup as a prefix-shared irregular computation problem, enabling reuse of partially shared work across input indices. It combines prefix-based index grouping, fused on-chip TT contraction, and persistent-thread scheduling with work stealing and L2 checkpointing to cut redundant computation, memory traffic, and load imbalance.
+
+Strengths
+---------
+Clear scope framing. Authors correctly position their contribution as execution efficiency, not dataset/model design — justifying the fixed-benchmark choice.
+Multiple scales tested. Meta-240/480/788 (240/480/788 tables) span a meaningful range, giving evidence of scalability rather than a single operating point.
+
+Weaknesses
+----------
+Single hardware platform. Results come from one server configuration (Table 1). Sensitivity to GPU architecture — especially L2 cache size, which the method relies on for checkpointing/reuse — is not surfaced here.
+
+Rebuttal questions for authors
+------------------------------
+How does FlowTT perform on real recommendation traces, and is model accuracy fully preserved relative to dense embeddings?

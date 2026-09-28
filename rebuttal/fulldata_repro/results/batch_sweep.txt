@@ -1,0 +1,12 @@
+cds | flowtt | bs=8192 avg_bag=3.7 dup_reuse=0.231 avg_group=99.97 prefix_saving=0.990 | inf=0.368ms train=0.974ms
+cds | flowtt | bs=16384 avg_bag=3.6 dup_reuse=0.339 avg_group=99.82 prefix_saving=0.990 | inf=0.454ms train=nanms
+cds | flowtt | bs=32768 avg_bag=3.9 dup_reuse=0.440 avg_group=100.00 prefix_saving=0.990 | inf=0.549ms train=nanms
+cds | ecorec | bs=8192 avg_bag=3.7 dup_reuse=0.231 avg_group=99.97 prefix_saving=0.990 | inf=0.698ms train=2.630ms
+cds | ecorec | bs=16384 avg_bag=3.6 dup_reuse=0.339 avg_group=99.82 prefix_saving=0.990 | inf=0.764ms train=3.188ms
+cds | ecorec | bs=32768 avg_bag=3.9 dup_reuse=0.440 avg_group=100.00 prefix_saving=0.990 | inf=1.253ms train=5.038ms
+vg | flowtt | bs=8192 avg_bag=2.6 dup_reuse=0.493 avg_group=55.81 prefix_saving=0.982 | inf=0.349ms train=1.155ms
+vg | flowtt | bs=16384 avg_bag=2.5 dup_reuse=0.604 avg_group=55.88 prefix_saving=0.982 | inf=0.378ms train=1.281ms
+vg | flowtt | bs=32768 avg_bag=2.6 dup_reuse=0.705 avg_group=55.94 prefix_saving=0.982 | inf=0.467ms train=nanms
+vg | ecorec | bs=8192 avg_bag=2.6 dup_reuse=0.493 avg_group=55.81 prefix_saving=0.982 | inf=0.498ms train=1.627ms
+vg | ecorec | bs=16384 avg_bag=2.5 dup_reuse=0.604 avg_group=55.88 prefix_saving=0.982 | inf=0.499ms train=1.891ms
+vg | ecorec | bs=32768 avg_bag=2.6 dup_reuse=0.705 avg_group=55.94 prefix_saving=0.982 | inf=0.710ms train=2.730ms

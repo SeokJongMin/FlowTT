@@ -1,0 +1,11 @@
+=== flowtt (4-GPU model-parallel, full meta-788 via npz) ===
+exit=0 wall=135s :: Worst-Rank Peak Allocated Memory: 4283.8530MB, Average Peak Allocated Memory: 4259.8726MB, Total Peak Allocated Memory: 17039.4902MB, Worst-Rank Peak Reserved Memory: 5750.0000MB, Worst-Rank Peak Delta From Baseline: 3347.4751MB, Time per Iteration: 403.0967ms
+=== ecorec (4-GPU model-parallel, full meta-788 via npz) ===
+exit=0 wall=126s :: Worst-Rank Peak Allocated Memory: 4291.2554MB, Average Peak Allocated Memory: 4267.3550MB, Total Peak Allocated Memory: 17069.4199MB, Worst-Rank Peak Reserved Memory: 5748.0000MB, Worst-Rank Peak Delta From Baseline: 3357.6470MB, Time per Iteration: 407.8734ms
+=== elrec (4-GPU model-parallel, full meta-788 via npz) ===
+exit=0 wall=126s :: Worst-Rank Peak Allocated Memory: 4284.8657MB, Average Peak Allocated Memory: 4262.6230MB, Total Peak Allocated Memory: 17050.4922MB, Worst-Rank Peak Reserved Memory: 5968.0000MB, Worst-Rank Peak Delta From Baseline: 3352.6372MB, Time per Iteration: 358.7576ms
+=== fbttrec (4-GPU model-parallel, full meta-788 via npz) ===
+exit=0 wall=119s :: Worst-Rank Peak Allocated Memory: 4283.0522MB, Average Peak Allocated Memory: 4259.0718MB, Total Peak Allocated Memory: 17036.2871MB, Worst-Rank Peak Reserved Memory: 5768.0000MB, Worst-Rank Peak Delta From Baseline: 3347.4751MB, Time per Iteration: 344.4625ms
+=== pytorch (4-GPU model-parallel, full meta-788 via npz) ===
+exit=1 wall=95s :: 
+  FAIL tail:   error_file: <N/A>   traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html ============================================================ 

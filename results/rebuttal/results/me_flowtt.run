@@ -1,0 +1,8 @@
+[data] F=8 feats cards=[112565, 94319, 70511, 1137, 164728, 60274, 3391, 641] batch=8192 type=flowtt
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[data] F=8 feats cards=[112565, 94319, 70511, 1137, 164728, 60274, 3391, 641] batch=8192 type=flowtt
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 0] Backward Block Dim: 256, Backward Grid Dim: 336
+multi-8feat | flowtt | batch=8192 | e2e_step=19.85ms fwd=5.72ms emb_fwd=4.78ms emb_frac=83.6% | peak=129MB

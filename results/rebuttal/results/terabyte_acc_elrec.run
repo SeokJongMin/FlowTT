@@ -1,0 +1,13 @@
+[elrec] ep00 test_auc=0.7170 test_ll=0.1257 best=0.7170
+[elrec] ep01 test_auc=0.7210 test_ll=0.1252 best=0.7210
+[elrec] ep02 test_auc=0.7231 test_ll=0.1250 best=0.7231
+[elrec] ep03 test_auc=0.7230 test_ll=0.1250 best=0.7231
+[elrec] ep04 test_auc=0.7241 test_ll=0.1249 best=0.7241
+[elrec] ep05 test_auc=0.7256 test_ll=0.1247 best=0.7256
+[elrec] ep06 test_auc=0.7263 test_ll=0.1247 best=0.7263
+[elrec] ep07 test_auc=0.7270 test_ll=0.1245 best=0.7270
+[elrec] ep08 test_auc=0.7270 test_ll=0.1247 best=0.7270
+[elrec] ep09 test_auc=0.7274 test_ll=0.1247 best=0.7274
+[elrec] ep10 test_auc=0.7279 test_ll=0.1244 best=0.7279
+[elrec] ep11 test_auc=0.7282 test_ll=0.1244 best=0.7282
+terabyte_subset.npz | elrec | dim=32 tt=32,32 | best_test_auc=0.7282 @ep11 | train_time=142.6s | peak=963.3MB

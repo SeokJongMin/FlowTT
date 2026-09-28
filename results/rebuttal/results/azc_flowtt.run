@@ -1,0 +1,8 @@
+[data] amazon701k-F64 F=64 n_items=701673 batch=8192 type=flowtt
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[data] amazon701k-F64 F=64 n_items=701673 batch=8192 type=flowtt
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 0] Backward Block Dim: 256, Backward Grid Dim: 336
+amazon701k-F64 | flowtt | F=64 n_items=701673 batch=8192 | e2e_step=195.28ms fwd=68.20ms emb_fwd=66.44ms emb_frac=97.4% | peak=681MB

@@ -1,0 +1,1 @@
+ecorec | n_feat=240 bs=8192 d32 r32,32 | emb_only=181.291ms full_fwd=183.970ms emb_frac=98.5% train_step=441.471ms peak=1312.2MB

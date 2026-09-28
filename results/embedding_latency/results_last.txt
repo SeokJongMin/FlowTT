@@ -1,0 +1,46 @@
+============Starting Profiling============
+============ Feature num: 240, Batch size: 32768 ================
+flowtt: FWD time: 340.492 ms, Peak Memory: 3046.586 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 620.324 ms, Peak Memory: 3053.989 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 1361.178 ms, Peak Memory: 3040.278 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 2599.010 ms, Peak Memory: 3053.814 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 240, Batch size: 16384 ================
+flowtt: FWD time: 279.743 ms, Peak Memory: 1843.465 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 430.239 ms, Peak Memory: 1853.645 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 735.893 ms, Peak Memory: 1847.583 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 1299.814 ms, Peak Memory: 1852.224 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 240, Batch size: 8192 ================
+flowtt: FWD time: 221.568 ms, Peak Memory: 1242.033 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 354.096 ms, Peak Memory: 1249.704 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 426.406 ms, Peak Memory: 1245.221 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 648.284 ms, Peak Memory: 1247.237 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 480, Batch size: 32768 ================
+flowtt: FWD time: 818.668 ms, Peak Memory: 3825.478 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 936.930 ms, Peak Memory: 3831.896 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 1744.472 ms, Peak Memory: 3821.753 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 3069.381 ms, Peak Memory: 3831.393 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 480, Batch size: 16384 ================
+flowtt: FWD time: 466.925 ms, Peak Memory: 2365.808 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 707.771 ms, Peak Memory: 2375.919 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 977.942 ms, Peak Memory: 2364.981 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 1538.143 ms, Peak Memory: 2376.856 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 480, Batch size: 8192 ================
+flowtt: FWD time: 443.157 ms, Peak Memory: 1629.092 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 567.532 ms, Peak Memory: 1636.598 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 583.446 ms, Peak Memory: 1632.123 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 770.880 ms, Peak Memory: 1636.638 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 788, Batch size: 32768 ================
+flowtt: FWD time: 1479.995 ms, Peak Memory: 7173.503 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 1625.107 ms, Peak Memory: 7174.414 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 3377.560 ms, Peak Memory: 7127.112 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 6170.811 ms, Peak Memory: 7184.079 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 788, Batch size: 16384 ================
+flowtt: FWD time: 817.978 ms, Peak Memory: 4232.525 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 1252.661 ms, Peak Memory: 4244.409 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 1864.033 ms, Peak Memory: 4223.233 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 3070.608 ms, Peak Memory: 4236.749 MB, Warmup Iter: 100, Measured Iter: 10
+============ Feature num: 788, Batch size: 8192 ================
+flowtt: FWD time: 681.156 ms, Peak Memory: 2757.662 MB, Warmup Iter: 100, Measured Iter: 10
+ecorec: FWD time: 1008.740 ms, Peak Memory: 2768.803 MB, Warmup Iter: 100, Measured Iter: 10
+elrec: FWD time: 1077.472 ms, Peak Memory: 2758.834 MB, Warmup Iter: 100, Measured Iter: 10
+fbttrec: FWD time: 1535.033 ms, Peak Memory: 2765.343 MB, Warmup Iter: 100, Measured Iter: 10

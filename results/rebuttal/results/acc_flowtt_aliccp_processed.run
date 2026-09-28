@@ -1,0 +1,31 @@
+[teacher] pos_rate=0.496
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0.000976562 MB
+[Device 0] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 0] Backward Block Dim: 256, Backward Grid Dim: 336
+[teacher] pos_rate=0.496
+[flowtt] ep00 test_auc=0.5809 test_ll=0.6816 best=0.5809
+[flowtt] ep01 test_auc=0.5888 test_ll=0.6796 best=0.5888
+[flowtt] ep02 test_auc=0.5954 test_ll=0.6782 best=0.5954
+[flowtt] ep03 test_auc=0.5973 test_ll=0.6773 best=0.5973
+[flowtt] ep04 test_auc=0.5988 test_ll=0.6768 best=0.5988
+[flowtt] ep05 test_auc=0.5993 test_ll=0.6773 best=0.5993
+[flowtt] ep06 test_auc=0.6001 test_ll=0.6779 best=0.6001
+[flowtt] ep07 test_auc=0.6001 test_ll=0.6765 best=0.6001
+[flowtt] ep08 test_auc=0.6000 test_ll=0.6776 best=0.6001
+[flowtt] ep09 test_auc=0.6005 test_ll=0.6766 best=0.6005
+[flowtt] ep10 test_auc=0.6006 test_ll=0.6788 best=0.6005
+[flowtt] ep11 test_auc=0.6005 test_ll=0.6778 best=0.6005
+[flowtt] ep12 test_auc=0.5998 test_ll=0.6778 best=0.6005
+[flowtt] ep13 test_auc=0.6013 test_ll=0.6773 best=0.6013
+[flowtt] ep14 test_auc=0.6006 test_ll=0.6774 best=0.6013
+[flowtt] ep15 test_auc=0.6008 test_ll=0.6775 best=0.6013
+[flowtt] ep16 test_auc=0.6005 test_ll=0.6806 best=0.6013
+[flowtt] ep17 test_auc=0.6003 test_ll=0.6775 best=0.6013
+[flowtt] ep18 test_auc=0.6006 test_ll=0.6781 best=0.6013
+[flowtt] ep19 test_auc=0.5999 test_ll=0.6789 best=0.6013
+[flowtt] ep20 test_auc=0.5996 test_ll=0.6784 best=0.6013
+[flowtt] ep21 test_auc=0.6000 test_ll=0.6785 best=0.6013
+early stop at ep21
+aliccp_processed.npz | flowtt | dim=32 tt=32,32 | best_test_auc=0.6013 @ep13 | train_time=13.8s | peak=83.0MB

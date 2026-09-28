@@ -1,0 +1,99 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0619 14:17:13.653000 119157 site-packages/torch/distributed/run.py:774] 
+W0619 14:17:13.653000 119157 site-packages/torch/distributed/run.py:774] *****************************************
+W0619 14:17:13.653000 119157 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0619 14:17:13.653000 119157 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 434, in <module>
+[rank3]:     model = DLRM(
+[rank3]:             ^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 310, in __init__
+[rank3]:     self.module_dict['embedding_layers'] = EmbeddingBagLayer(embedding_init_parameters, nvtx_cond=nvtx_cond)
+[rank3]:                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 206, in __init__
+[rank3]:     self.config = dlrm_dist.TableWisePipelineConfig(
+[rank3]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]: TypeError: TableWisePipelineConfig.__init__() missing 2 required positional arguments: 'global_batch_size_split' and 'local_micro_batch_size_split'
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 434, in <module>
+[rank1]:     model = DLRM(
+[rank1]:             ^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 310, in __init__
+[rank1]:     self.module_dict['embedding_layers'] = EmbeddingBagLayer(embedding_init_parameters, nvtx_cond=nvtx_cond)
+[rank1]:                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 206, in __init__
+[rank1]:     self.config = dlrm_dist.TableWisePipelineConfig(
+[rank1]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: TypeError: TableWisePipelineConfig.__init__() missing 2 required positional arguments: 'global_batch_size_split' and 'local_micro_batch_size_split'
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 434, in <module>
+[rank2]:     model = DLRM(
+[rank2]:             ^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 310, in __init__
+[rank2]:     self.module_dict['embedding_layers'] = EmbeddingBagLayer(embedding_init_parameters, nvtx_cond=nvtx_cond)
+[rank2]:                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 206, in __init__
+[rank2]:     self.config = dlrm_dist.TableWisePipelineConfig(
+[rank2]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]: TypeError: TableWisePipelineConfig.__init__() missing 2 required positional arguments: 'global_batch_size_split' and 'local_micro_batch_size_split'
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 434, in <module>
+[rank0]:     model = DLRM(
+[rank0]:             ^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 310, in __init__
+[rank0]:     self.module_dict['embedding_layers'] = EmbeddingBagLayer(embedding_init_parameters, nvtx_cond=nvtx_cond)
+[rank0]:                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 206, in __init__
+[rank0]:     self.config = dlrm_dist.TableWisePipelineConfig(
+[rank0]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: TypeError: TableWisePipelineConfig.__init__() missing 2 required positional arguments: 'global_batch_size_split' and 'local_micro_batch_size_split'
+[rank0]:[W619 14:17:16.268801051 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0619 14:17:16.386000 119157 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 119164 closing signal SIGTERM
+W0619 14:17:16.387000 119157 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 119165 closing signal SIGTERM
+E0619 14:17:16.453000 119157 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 2 (pid: 119166) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-06-19_14:17:16
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 119167)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-19_14:17:16
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 119166)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:

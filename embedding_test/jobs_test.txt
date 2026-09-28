@@ -1,0 +1,2 @@
+flowtt|zipf|zipf_processed_1.1.npz|20|32|32,32|inf|exp2zipf1.1
+flowtt|zipf|zipf_processed_1.1.npz|20|32|32,32|train|exp2zipf1.1

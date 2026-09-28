@@ -1,0 +1,247 @@
+=======================================================
+Dataset: Model-FlowTT Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 165.2378MB, Average Peak Allocated Memory: 164.8740MB, Total Peak Allocated Memory: 659.4961MB, Worst-Rank Peak Reserved Memory: 244.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 157.2449ms
+Dataset: Model-EcoRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 164.8169MB, Average Peak Allocated Memory: 164.4525MB, Total Peak Allocated Memory: 657.8101MB, Worst-Rank Peak Reserved Memory: 244.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 164.4186ms
+Dataset: Model-ELRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 164.8218MB, Average Peak Allocated Memory: 164.4578MB, Total Peak Allocated Memory: 657.8311MB, Worst-Rank Peak Reserved Memory: 248.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 161.1897ms
+Dataset: Model-FBTT Avazu-22 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_avazu_local_bs8192_emb32_tr32,32.log
+exit code: 1
+
+[rank0]:[W615 22:32:21.043232530 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 22:32:22.257000 315945 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 315971 closing signal SIGTERM
+W0615 22:32:22.259000 315945 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 315972 closing signal SIGTERM
+W0615 22:32:22.260000 315945 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 315974 closing signal SIGTERM
+E0615 22:32:22.722000 315945 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 315970) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_22:32:22
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 315970)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+Dataset: Model-FlowTT Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 261.0161MB, Average Peak Allocated Memory: 252.8469MB, Total Peak Allocated Memory: 1011.3877MB, Worst-Rank Peak Reserved Memory: 322.0000MB, Worst-Rank Peak Delta From Baseline: 234.6318MB, Time per Iteration: 258.4095ms
+Dataset: Model-EcoRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 260.6792MB, Average Peak Allocated Memory: 252.5105MB, Total Peak Allocated Memory: 1010.0420MB, Worst-Rank Peak Reserved Memory: 322.0000MB, Worst-Rank Peak Delta From Baseline: 234.6318MB, Time per Iteration: 251.1501ms
+Dataset: Model-ELRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 260.6851MB, Average Peak Allocated Memory: 252.7034MB, Total Peak Allocated Memory: 1010.8135MB, Worst-Rank Peak Reserved Memory: 366.0000MB, Worst-Rank Peak Delta From Baseline: 234.6318MB, Time per Iteration: 158.9463ms
+Dataset: Model-FBTT Avazu-22 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_avazu_local_bs8192_emb64_tr32,32.log
+exit code: 1
+
+[rank0]:[W615 22:33:27.694133301 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 22:33:28.848000 317733 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 317756 closing signal SIGTERM
+W0615 22:33:28.849000 317733 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 317757 closing signal SIGTERM
+W0615 22:33:28.851000 317733 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 317758 closing signal SIGTERM
+E0615 22:33:28.998000 317733 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 317755) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_22:33:28
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 317755)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+Dataset: Model-FlowTT Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 137.1924MB, Average Peak Allocated Memory: 136.6267MB, Total Peak Allocated Memory: 546.5068MB, Worst-Rank Peak Reserved Memory: 208.0000MB, Worst-Rank Peak Delta From Baseline: 117.7700MB, Time per Iteration: 170.0765ms
+Dataset: Model-EcoRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 136.8496MB, Average Peak Allocated Memory: 136.2844MB, Total Peak Allocated Memory: 545.1377MB, Worst-Rank Peak Reserved Memory: 206.0000MB, Worst-Rank Peak Delta From Baseline: 117.7700MB, Time per Iteration: 158.3097ms
+Dataset: Model-ELRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 136.3560MB, Average Peak Allocated Memory: 135.6099MB, Total Peak Allocated Memory: 542.4395MB, Worst-Rank Peak Reserved Memory: 214.0000MB, Worst-Rank Peak Delta From Baseline: 117.2705MB, Time per Iteration: 153.2387ms
+Dataset: Model-FBTT Avazu-22 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_avazu_local_bs8192_emb16_tr32,32.log
+exit code: 1
+[rank0]: Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[rank0]:[W615 22:34:36.213500236 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 22:34:37.177000 319519 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 319536 closing signal SIGTERM
+W0615 22:34:37.179000 319519 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 319539 closing signal SIGTERM
+E0615 22:34:37.395000 319519 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 2 (pid: 319538) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_22:34:37
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 319538)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+Dataset: Model-FlowTT Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 164.6060MB, Average Peak Allocated Memory: 164.4236MB, Total Peak Allocated Memory: 657.6943MB, Worst-Rank Peak Reserved Memory: 244.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 169.4224ms
+Dataset: Model-EcoRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 164.2227MB, Average Peak Allocated Memory: 164.0405MB, Total Peak Allocated Memory: 656.1621MB, Worst-Rank Peak Reserved Memory: 244.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 156.6096ms
+Dataset: Model-ELRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 164.2280MB, Average Peak Allocated Memory: 164.0457MB, Total Peak Allocated Memory: 656.1826MB, Worst-Rank Peak Reserved Memory: 248.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 150.1207ms
+Dataset: Model-FBTT Avazu-22 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_avazu_local_bs8192_emb32_tr16,16.log
+exit code: 1
+
+[rank0]:[W615 22:35:41.044120779 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 22:35:42.246000 321291 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 321302 closing signal SIGTERM
+W0615 22:35:42.248000 321291 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 321303 closing signal SIGTERM
+W0615 22:35:42.249000 321291 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 321304 closing signal SIGTERM
+E0615 22:35:42.479000 321291 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 321301) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_22:35:42
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 321301)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+Dataset: Model-FlowTT Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 164.4463MB, Average Peak Allocated Memory: 164.2844MB, Total Peak Allocated Memory: 657.1377MB, Worst-Rank Peak Reserved Memory: 244.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 169.0012ms
+Dataset: Model-EcoRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 164.0967MB, Average Peak Allocated Memory: 163.9351MB, Total Peak Allocated Memory: 655.7402MB, Worst-Rank Peak Reserved Memory: 244.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 160.4041ms
+Dataset: Model-ELRec Avazu-22 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 164.1021MB, Average Peak Allocated Memory: 163.9402MB, Total Peak Allocated Memory: 655.7607MB, Worst-Rank Peak Reserved Memory: 248.0000MB, Worst-Rank Peak Delta From Baseline: 143.3101MB, Time per Iteration: 155.7487ms
+Dataset: Model-FBTT Avazu-22 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_avazu_local_bs8192_emb32_tr8,8.log
+exit code: 1
+
+[rank0]:[W615 22:36:49.717212005 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 22:36:50.905000 323077 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 323093 closing signal SIGTERM
+W0615 22:36:50.907000 323077 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 323094 closing signal SIGTERM
+W0615 22:36:50.908000 323077 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 323095 closing signal SIGTERM
+E0615 22:36:51.125000 323077 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 323092) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_22:36:50
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 323092)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+=======================================================

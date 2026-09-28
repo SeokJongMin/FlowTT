@@ -1,0 +1,1 @@
+[tb_bs32768] ecorec | n_feat=26 bs=32768 d32 r32,32 | emb_only=17.837ms full_fwd=19.416ms emb_frac=91.9% train_step=41.604ms peak=495.6MB

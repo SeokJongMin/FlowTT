@@ -1,0 +1,8 @@
+[data] users=120000 n_movies=59047 pos_rate=0.593 avg_hist=94.7 type=fbtt
+[fbtt] ep00 test_auc=0.5526 cache_hit=0.000 best=0.5526
+[fbtt] ep01 test_auc=0.5523 cache_hit=0.000 best=0.5526
+[fbtt] ep02 test_auc=0.5521 cache_hit=0.000 best=0.5526
+[fbtt] ep03 test_auc=0.5520 cache_hit=0.000 best=0.5526
+[fbtt] ep04 test_auc=0.5519 cache_hit=0.000 best=0.5526
+early stop ep4
+movielens_loo | fbtt | dim=32 tt=32,32 | users=120000 | best_auc=0.5526 @ep0 | time=8.7s | peak=382.6MB

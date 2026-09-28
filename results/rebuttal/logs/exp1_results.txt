@@ -1,0 +1,3 @@
+=== flowtt (single-GPU, full meta-788) ===
+exit=0 wall=4357s :: Worst-Rank Peak Allocated Memory: 6824.6167MB, Average Peak Allocated Memory: 6824.6167MB, Total Peak Allocated Memory: 6824.6167MB, Worst-Rank Peak Reserved Memory: 7776.0000MB, Worst-Rank Peak Delta From Baseline: 3974.5732MB, Time per Iteration: 15141.2930ms
+=== ecorec (single-GPU, full meta-788) ===

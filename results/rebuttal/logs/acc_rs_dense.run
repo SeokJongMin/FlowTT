@@ -1,0 +1,6 @@
+[pytorch] ep00 test_auc=0.8047 test_ll=0.4467 best=0.8047
+[pytorch] ep01 test_auc=0.7872 test_ll=0.4694 best=0.8047
+[pytorch] ep02 test_auc=0.7676 test_ll=0.5228 best=0.8047
+[pytorch] ep03 test_auc=0.7578 test_ll=0.5737 best=0.8047
+early stop at ep3
+kaggleAdDisplayChallenge_processed.npz | pytorch | dim=32 tt=32,32 | nrows=45840617 | best_test_auc=0.8047 @ep0 | train_time=587.8s | peak=8355.8MB

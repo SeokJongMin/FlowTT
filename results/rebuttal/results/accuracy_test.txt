@@ -1,0 +1,2 @@
+aliccp_processed.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.5097 @ep0 | train_time=2.2s | peak=80.4MB
+aliccp_processed.npz | flowtt | dim=32 tt=32,32 | best_test_auc=0.5054 @ep2 | train_time=2.2s | peak=83.0MB

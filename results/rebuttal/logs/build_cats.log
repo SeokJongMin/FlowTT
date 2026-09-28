@@ -1,0 +1,8 @@
+[ok] All_Beauty n_items=112565 users=8192 avg_bag=9.1 t=131s
+[ok] Gift_Cards n_items=1137 users=8192 avg_bag=6.6 t=18s
+[ok] Magazine_Subscriptions n_items=3391 users=8192 avg_bag=7.0 t=13s
+[ok] Digital_Music n_items=70511 users=8192 avg_bag=10.7 t=41s
+[ok] Handmade_Products n_items=164728 users=8192 avg_bag=6.7 t=81s
+[ok] Subscription_Boxes n_items=641 users=8192 avg_bag=7.1 t=3s
+[ok] Health_and_Personal_Care n_items=60274 users=8192 avg_bag=9.9 t=58s
+[ok] Appliances n_items=94319 users=8192 avg_bag=6.4 t=350s

@@ -1,0 +1,1 @@
+zipf_processed_2.0.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.5000 @ep0 | train_time=3.7s | peak=238.3MB

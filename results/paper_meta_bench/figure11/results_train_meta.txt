@@ -1,0 +1,46 @@
+============Starting Profiling============
+============ Feature num: 240, Batch size: 32768 ================
+FlashTT: FWD time: 1402.509 ms, Total time: 1411.332 ms, Peak Memory: 3692.800 MB
+EcoRec: FWD time: 2592.090 ms, Total time: 2603.336 ms, Peak Memory: 2561.154 MB
+ELRec: FWD time: 4712.285 ms, Total time: 4723.958 ms, Peak Memory: 11169.375 MB
+FBTT: FWD time: 25511.327 ms, Total time: 25522.444 ms, Peak Memory: 5228.453 MB
+============ Feature num: 240, Batch size: 16384 ================
+FlashTT: FWD time: 1165.343 ms, Total time: 1176.339 ms, Peak Memory: 2772.518 MB
+EcoRec: FWD time: 1828.240 ms, Total time: 1840.716 ms, Peak Memory: 1784.780 MB
+ELRec: FWD time: 2710.387 ms, Total time: 2720.684 ms, Peak Memory: 7327.236 MB
+FBTT: FWD time: 12806.301 ms, Total time: 12816.574 ms, Peak Memory: 4600.011 MB
+============ Feature num: 240, Batch size: 8192 ================
+FlashTT: FWD time: 903.163 ms, Total time: 912.687 ms, Peak Memory: 2166.067 MB
+EcoRec: FWD time: 1117.312 ms, Total time: 1125.861 ms, Peak Memory: 1353.148 MB
+ELRec: FWD time: 1642.079 ms, Total time: 1652.399 ms, Peak Memory: 4631.038 MB
+FBTT: FWD time: 6461.734 ms, Total time: 6472.685 ms, Peak Memory: 4284.919 MB
+============ Feature num: 480, Batch size: 32768 ================
+FlashTT: FWD time: 2191.777 ms, Total time: 2210.222 ms, Peak Memory: 4210.192 MB
+EcoRec: FWD time: 3908.280 ms, Total time: 3942.111 ms, Peak Memory: 3079.370 MB
+ELRec: FWD time: 6160.309 ms, Total time: 6186.069 ms, Peak Memory: 18027.099 MB
+FBTT: FWD time: 30152.878 ms, Total time: 30175.828 ms, Peak Memory: 6404.931 MB
+============ Feature num: 480, Batch size: 16384 ================
+FlashTT: FWD time: 1769.072 ms, Total time: 1789.707 ms, Peak Memory: 3156.429 MB
+EcoRec: FWD time: 3293.525 ms, Total time: 3337.082 ms, Peak Memory: 2169.650 MB
+ELRec: FWD time: 3752.455 ms, Total time: 3782.770 ms, Peak Memory: 10256.067 MB
+FBTT: FWD time: 15290.647 ms, Total time: 15312.097 ms, Peak Memory: 5630.158 MB
+============ Feature num: 480, Batch size: 8192 ================
+FlashTT: FWD time: 1390.976 ms, Total time: 1412.332 ms, Peak Memory: 2485.029 MB
+EcoRec: FWD time: 2637.723 ms, Total time: 2680.572 ms, Peak Memory: 1674.006 MB
+ELRec: FWD time: 2553.954 ms, Total time: 2589.602 ms, Peak Memory: 6077.495 MB
+FBTT: FWD time: 8013.441 ms, Total time: 8044.824 ms, Peak Memory: 5247.396 MB
+============ Feature num: 788, Batch size: 32768 ================
+FlashTT: FWD time: 3893.403 ms, Total time: 3925.744 ms, Peak Memory: 6131.396 MB
+EcoRec: FWD time: 7227.479 ms, Total time: 7285.217 ms, Peak Memory: 5008.384 MB
+ELRec: FWD time: 11632.715 ms, Total time: 11679.016 ms, Peak Memory: 21967.182 MB
+FBTT: FWD time: 60668.152 ms, Total time: 60702.244 ms, Peak Memory: 10069.517 MB
+============ Feature num: 788, Batch size: 16384 ================
+FlashTT: FWD time: 3120.563 ms, Total time: 3157.596 ms, Peak Memory: 4428.638 MB
+EcoRec: FWD time: 5458.773 ms, Total time: 5523.100 ms, Peak Memory: 3369.305 MB
+ELRec: FWD time: 7017.807 ms, Total time: 7071.719 ms, Peak Memory: 12447.674 MB
+FBTT: FWD time: 30649.257 ms, Total time: 30690.388 ms, Peak Memory: 8576.136 MB
+============ Feature num: 788, Batch size: 8192 ================
+FlashTT: FWD time: 2765.748 ms, Total time: 2812.728 ms, Peak Memory: 3453.910 MB
+EcoRec: FWD time: 4476.227 ms, Total time: 4544.204 ms, Peak Memory: 2508.009 MB
+ELRec: FWD time: 4724.769 ms, Total time: 4787.823 ms, Peak Memory: 7120.850 MB
+FBTT: FWD time: 15699.309 ms, Total time: 15742.922 ms, Peak Memory: 7835.310 MB

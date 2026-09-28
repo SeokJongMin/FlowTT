@@ -1,0 +1,8 @@
+fbttrec | n_feat=240 bs=8192 d32 r32,32 | emb_only=40.366ms full_fwd=40.776ms emb_frac=99.0% train_step=364.579ms peak=1362.8MB
+flowtt | n_feat=240 bs=8192 d32 r32,32 | emb_only=140.763ms full_fwd=144.350ms emb_frac=97.5% train_step=412.196ms peak=1294.5MB
+fbttrec | n_feat=788 bs=8192 d32 r32,32 | emb_only=126.553ms full_fwd=129.364ms emb_frac=97.8% train_step=1225.986ms peak=3251.0MB
+flowtt | n_feat=788 bs=8192 d32 r32,32 | emb_only=425.309ms full_fwd=438.018ms emb_frac=97.1% train_step=1066.157ms peak=3213.5MB
+elrec | n_feat=240 bs=8192 d32 r32,32 | emb_only=88.269ms full_fwd=92.393ms emb_frac=95.5% train_step=375.312ms peak=1311.5MB
+ecorec | n_feat=240 bs=8192 d32 r32,32 | emb_only=181.291ms full_fwd=183.970ms emb_frac=98.5% train_step=441.471ms peak=1312.2MB
+elrec | n_feat=788 bs=8192 d32 r32,32 | emb_only=275.508ms full_fwd=287.316ms emb_frac=95.9% train_step=958.722ms peak=3301.6MB
+ecorec | n_feat=788 bs=8192 d32 r32,32 | emb_only=465.186ms full_fwd=478.463ms emb_frac=97.2% train_step=1073.614ms peak=3301.0MB

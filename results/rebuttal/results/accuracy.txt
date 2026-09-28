@@ -1,0 +1,9 @@
+zipf_processed_2.0.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.7288 @ep2 | train_time=4.7s | peak=238.3MB
+aliccp_processed.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.6722 @ep5 | train_time=5.7s | peak=80.4MB
+zipf_processed_2.0.npz | flowtt | dim=32 tt=32,32 | best_test_auc=0.6549 @ep10 | train_time=12.1s | peak=98.5MB
+avazu_processed.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.7187 @ep1 | train_time=4.4s | peak=87.5MB
+aliccp_processed.npz | flowtt | dim=32 tt=32,32 | best_test_auc=0.6013 @ep13 | train_time=13.8s | peak=83.0MB
+avazu_processed.npz | flowtt | dim=32 tt=32,32 | best_test_auc=0.7062 @ep18 | train_time=18.1s | peak=84.4MB
+zipf_processed_2.0.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.6562 @ep7 | train_time=13.1s | peak=99.8MB
+avazu_processed.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.7049 @ep11 | train_time=17.3s | peak=85.9MB
+aliccp_processed.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.5959 @ep18 | train_time=22.1s | peak=84.2MB

@@ -1,0 +1,1 @@
+[tb_bs8192] fbttrec | n_feat=26 bs=8192 d32 r32,32 | emb_only=6.642ms full_fwd=5.827ms emb_frac=114.0% train_step=40.752ms peak=454.4MB

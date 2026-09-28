@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+build_*/
+*.so
+
+# Experiment artifacts (kept out of git: see results/ for the text logs)
+*.nsys-rep
+*.sqlite
+*.qdstrm
+nsys_report/
+torchrun_log/
+model_pt/
+*.pt
+*.npz
+*.out
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store

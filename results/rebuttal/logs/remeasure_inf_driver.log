@@ -1,0 +1,3 @@
+=== Table 3 inference: single-GPU Meta-788 (inference-only, test-workers 32) ===
+flowtt :: Time per Iteration: 1003.8896ms
+ecorec :: Time per Iteration: 1118.0332ms

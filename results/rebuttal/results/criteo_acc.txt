@@ -1,0 +1,4 @@
+kaggleAdDisplayChallenge_processed.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.7687 @ep1 | train_time=32.9s | peak=8874.1MB
+kaggleAdDisplayChallenge_processed.npz | elrec | dim=32 tt=32,32 | best_test_auc=0.7497 @ep11 | train_time=90.3s | peak=703.3MB
+kaggleAdDisplayChallenge_processed.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.7501 @ep11 | train_time=102.7s | peak=670.8MB
+kaggleAdDisplayChallenge_processed.npz | flowtt | dim=32 tt=32,32 | best_test_auc=0.7496 @ep10 | train_time=81.5s | peak=667.1MB

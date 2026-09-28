@@ -1,0 +1,3 @@
+cds | flowtt | F=1 n_items=701673 batch=8192 real_bag=3.7 | e2e_step=10.09ms fwd=1.44ms emb_fwd=0.57ms emb_train=1.68ms emb_frac_fwd=39.4% emb_frac_step=16.7% | peak=107MB
+vg | flowtt | F=1 n_items=137249 batch=8192 real_bag=2.6 | e2e_step=10.91ms fwd=1.39ms emb_fwd=0.56ms emb_train=1.69ms emb_frac_fwd=40.4% emb_frac_step=15.5% | peak=105MB
+movielens | flowtt | F=1 n_items=59047 batch=8192 real_bag=148.1 | e2e_step=13.22ms fwd=3.77ms emb_fwd=3.00ms emb_train=9.31ms emb_frac_fwd=79.5% emb_frac_step=70.4% | peak=120MB

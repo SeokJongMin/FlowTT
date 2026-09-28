@@ -1,0 +1,5 @@
+  2000000 rows, 428615 items, 584443 users, t=20s
+  4000000 rows, 641056 items, 1315389 users, t=34s
+TOTAL rows=4827273 items=701673 users=1754118 t=40s
+users with >=10 items: 68243
+SAVED n_items=701673 batch_users=8192 total_idx=207321 avg_bag=25.3 t=40s

@@ -1,0 +1,13 @@
+[ecorec] ep00 test_auc=0.7170 test_ll=0.1257 best=0.7170
+[ecorec] ep01 test_auc=0.7210 test_ll=0.1252 best=0.7210
+[ecorec] ep02 test_auc=0.7232 test_ll=0.1250 best=0.7232
+[ecorec] ep03 test_auc=0.7230 test_ll=0.1250 best=0.7232
+[ecorec] ep04 test_auc=0.7240 test_ll=0.1249 best=0.7240
+[ecorec] ep05 test_auc=0.7257 test_ll=0.1247 best=0.7257
+[ecorec] ep06 test_auc=0.7264 test_ll=0.1247 best=0.7264
+[ecorec] ep07 test_auc=0.7270 test_ll=0.1245 best=0.7270
+[ecorec] ep08 test_auc=0.7269 test_ll=0.1247 best=0.7270
+[ecorec] ep09 test_auc=0.7274 test_ll=0.1247 best=0.7274
+[ecorec] ep10 test_auc=0.7277 test_ll=0.1245 best=0.7277
+[ecorec] ep11 test_auc=0.7280 test_ll=0.1244 best=0.7280
+terabyte_subset.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.7280 @ep11 | train_time=177.0s | peak=965.6MB

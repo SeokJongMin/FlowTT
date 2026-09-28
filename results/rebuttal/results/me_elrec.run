@@ -1,0 +1,2 @@
+[data] F=8 feats cards=[112565, 94319, 70511, 1137, 164728, 60274, 3391, 641] batch=8192 type=elrec
+multi-8feat | elrec | batch=8192 | e2e_step=19.94ms fwd=6.67ms emb_fwd=5.90ms emb_frac=88.5% | peak=403MB

@@ -1,0 +1,8 @@
+=== flowtt (single-GPU nproc=1, full meta-788 via npz) ===
+exit=0 wall=421s :: Worst-Rank Peak Allocated Memory: 6195.0435MB, Average Peak Allocated Memory: 6195.0435MB, Total Peak Allocated Memory: 6195.0435MB, Worst-Rank Peak Reserved Memory: 7648.0000MB, Worst-Rank Peak Delta From Baseline: 3343.5439MB, Time per Iteration: 509.1534ms
+=== ecorec (single-GPU nproc=1, full meta-788 via npz) ===
+exit=0 wall=424s :: Worst-Rank Peak Allocated Memory: 6193.8579MB, Average Peak Allocated Memory: 6193.8579MB, Total Peak Allocated Memory: 6193.8579MB, Worst-Rank Peak Reserved Memory: 7656.0000MB, Worst-Rank Peak Delta From Baseline: 3343.5439MB, Time per Iteration: 566.1258ms
+=== elrec (single-GPU nproc=1, full meta-788 via npz) ===
+exit=0 wall=373s :: Worst-Rank Peak Allocated Memory: 6194.6274MB, Average Peak Allocated Memory: 6194.6274MB, Total Peak Allocated Memory: 6194.6274MB, Worst-Rank Peak Reserved Memory: 7980.0000MB, Worst-Rank Peak Delta From Baseline: 3343.5439MB, Time per Iteration: 372.2140ms
+=== fbttrec (single-GPU nproc=1, full meta-788 via npz) ===
+exit=0 wall=320s :: Worst-Rank Peak Allocated Memory: 6193.0884MB, Average Peak Allocated Memory: 6193.0884MB, Total Peak Allocated Memory: 6193.0884MB, Worst-Rank Peak Reserved Memory: 7646.0000MB, Worst-Rank Peak Delta From Baseline: 3343.5439MB, Time per Iteration: 208.2874ms

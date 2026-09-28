@@ -1,0 +1,1 @@
+multi-8feat | flowtt | batch=8192 | e2e_step=24.02ms fwd=5.17ms emb_fwd=4.22ms emb_frac=81.6% | peak=129MB

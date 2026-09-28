@@ -1,0 +1,1 @@
+ecorec: Mode: inference, FWD time: 242.380 ms, Peak Memory: 774.815 MB, Warmup Iter: 20, Measured Iter: 10

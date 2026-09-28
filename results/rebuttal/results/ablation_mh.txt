@@ -1,0 +1,9 @@
+flowtt_no_optim | inf | n_movies=59047 avg_bag=105 | time=2.094ms peak=30.9MB
+flowtt_no_optim | train | n_movies=59047 avg_bag=105 | time=4.964ms peak=41.4MB
+flowtt_unique_only | inf | n_movies=59047 avg_bag=105 | time=1.884ms peak=31.0MB
+flowtt_unique_only | train | n_movies=59047 avg_bag=105 | time=5.148ms peak=285.3MB
+flowtt_no_dedup | inf | n_movies=59047 avg_bag=105 | time=2.520ms peak=39.7MB
+flowtt_pt_ws | inf | n_movies=59047 avg_bag=105 | time=1.815ms peak=31.0MB
+flowtt_pt_ws | train | n_movies=59047 avg_bag=105 | time=4.322ms peak=41.5MB
+flowtt | inf | n_movies=59047 avg_bag=105 | time=1.781ms peak=31.0MB
+flowtt | train | n_movies=59047 avg_bag=105 | time=4.305ms peak=41.5MB

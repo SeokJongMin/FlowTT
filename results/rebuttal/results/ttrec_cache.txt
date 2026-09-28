@@ -1,0 +1,5 @@
+kaggleAdDisplayChallenge_processed.npz | fbtt_cache(frac0.1) | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7862 @ep15 | train_time=196.7s | peak=1927.8MB
+kaggleAdDisplayChallenge_processed.npz | fbtt_cache(frac0.05) | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7846 @ep15 | train_time=198.7s | peak=1518.2MB
+kaggleAdDisplayChallenge_processed.npz | fbtt_cache(frac0.01) | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7795 @ep15 | train_time=206.4s | peak=1184.7MB
+kaggleAdDisplayChallenge_processed.npz | fbtt_nocache | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7510 @ep14 | train_time=222.0s | peak=453.1MB
+kaggleAdDisplayChallenge_processed.npz | pytorch | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7854 @ep0 | train_time=25.5s | peak=8355.6MB

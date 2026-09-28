@@ -1,0 +1,1 @@
+elrec | rows=200000 bs=8192 workers=8 | e2e_step=860.859ms compute_only=782.541ms data_overhead=9.1% epoch~=21s peak=4644.5MB

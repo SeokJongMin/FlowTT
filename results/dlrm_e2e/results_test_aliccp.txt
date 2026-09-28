@@ -1,0 +1,247 @@
+=======================================================
+Dataset: Model-FlowTT AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 160.3989MB, Average Peak Allocated Memory: 160.2927MB, Total Peak Allocated Memory: 641.1709MB, Worst-Rank Peak Reserved Memory: 238.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 160.1883ms
+Dataset: Model-EcoRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 159.9780MB, Average Peak Allocated Memory: 159.8718MB, Total Peak Allocated Memory: 639.4873MB, Worst-Rank Peak Reserved Memory: 238.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 161.0371ms
+Dataset: Model-ELRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 159.9829MB, Average Peak Allocated Memory: 159.8767MB, Total Peak Allocated Memory: 639.5068MB, Worst-Rank Peak Reserved Memory: 222.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 154.7748ms
+Dataset: Model-FBTT AliCCP-20 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_aliccp_local_bs8192_emb32_tr32,32.log
+exit code: 1
+
+[rank0]:[W615 23:24:42.381213941 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 23:24:43.414000 349881 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 349911 closing signal SIGTERM
+W0615 23:24:43.416000 349881 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 349912 closing signal SIGTERM
+W0615 23:24:43.418000 349881 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 349914 closing signal SIGTERM
+E0615 23:24:43.684000 349881 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 2 (pid: 349913) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_23:24:43
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 349913)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+Dataset: Model-FlowTT AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 236.5020MB, Average Peak Allocated Memory: 236.3933MB, Total Peak Allocated Memory: 945.5732MB, Worst-Rank Peak Reserved Memory: 294.0000MB, Worst-Rank Peak Delta From Baseline: 210.6313MB, Time per Iteration: 167.9674ms
+Dataset: Model-EcoRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 236.1660MB, Average Peak Allocated Memory: 236.0574MB, Total Peak Allocated Memory: 944.2295MB, Worst-Rank Peak Reserved Memory: 292.0000MB, Worst-Rank Peak Delta From Baseline: 210.6313MB, Time per Iteration: 167.5031ms
+Dataset: Model-ELRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 235.4214MB, Average Peak Allocated Memory: 235.3127MB, Total Peak Allocated Memory: 941.2510MB, Worst-Rank Peak Reserved Memory: 332.0000MB, Worst-Rank Peak Delta From Baseline: 209.8818MB, Time per Iteration: 148.9008ms
+Dataset: Model-FBTT AliCCP-20 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_aliccp_local_bs8192_emb64_tr32,32.log
+exit code: 1
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-06-15_23:25:48
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 351668)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-06-15_23:25:48
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 351670)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_23:25:48
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 351667)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+Dataset: Model-FlowTT AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 133.5854MB, Average Peak Allocated Memory: 133.5300MB, Total Peak Allocated Memory: 534.1201MB, Worst-Rank Peak Reserved Memory: 192.0000MB, Worst-Rank Peak Delta From Baseline: 114.4580MB, Time per Iteration: 159.4492ms
+Dataset: Model-EcoRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 133.2437MB, Average Peak Allocated Memory: 133.1882MB, Total Peak Allocated Memory: 532.7529MB, Worst-Rank Peak Reserved Memory: 192.0000MB, Worst-Rank Peak Delta From Baseline: 114.4580MB, Time per Iteration: 266.9196ms
+Dataset: Model-ELRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 133.2485MB, Average Peak Allocated Memory: 133.1931MB, Total Peak Allocated Memory: 532.7725MB, Worst-Rank Peak Reserved Memory: 192.0000MB, Worst-Rank Peak Delta From Baseline: 114.4580MB, Time per Iteration: 155.9376ms
+Dataset: Model-FBTT AliCCP-20 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_aliccp_local_bs8192_emb16_tr32,32.log
+exit code: 1
+
+[rank0]:[W615 23:26:49.354220632 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 23:26:50.135000 353392 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 353402 closing signal SIGTERM
+W0615 23:26:50.136000 353392 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 353403 closing signal SIGTERM
+W0615 23:26:50.138000 353392 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 353405 closing signal SIGTERM
+E0615 23:26:50.555000 353392 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 2 (pid: 353404) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_23:26:50
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 353404)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+Dataset: Model-FlowTT AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 159.2983MB, Average Peak Allocated Memory: 159.2712MB, Total Peak Allocated Memory: 637.0850MB, Worst-Rank Peak Reserved Memory: 236.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 172.5654ms
+Dataset: Model-EcoRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 158.9155MB, Average Peak Allocated Memory: 158.8884MB, Total Peak Allocated Memory: 635.5537MB, Worst-Rank Peak Reserved Memory: 236.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 161.5080ms
+Dataset: Model-ELRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 158.9204MB, Average Peak Allocated Memory: 158.8933MB, Total Peak Allocated Memory: 635.5732MB, Worst-Rank Peak Reserved Memory: 220.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 170.6872ms
+Dataset: Model-FBTT AliCCP-20 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_aliccp_local_bs8192_emb32_tr16,16.log
+exit code: 1
+
+[rank0]:[W615 23:27:52.919890759 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 23:27:52.588000 355120 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 355153 closing signal SIGTERM
+W0615 23:27:52.590000 355120 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 355154 closing signal SIGTERM
+W0615 23:27:52.591000 355120 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 355156 closing signal SIGTERM
+E0615 23:27:53.121000 355120 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 2 (pid: 355155) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_23:27:52
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 355155)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+Dataset: Model-FlowTT AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 158.9922MB, Average Peak Allocated Memory: 158.9851MB, Total Peak Allocated Memory: 635.9404MB, Worst-Rank Peak Reserved Memory: 236.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 164.3477ms
+Dataset: Model-EcoRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 158.6431MB, Average Peak Allocated Memory: 158.6360MB, Total Peak Allocated Memory: 634.5439MB, Worst-Rank Peak Reserved Memory: 236.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 161.4352ms
+Dataset: Model-ELRec AliCCP-20 Local Batch Size: 8192
+Worst-Rank Peak Allocated Memory: 158.6479MB, Average Peak Allocated Memory: 158.6409MB, Total Peak Allocated Memory: 634.5635MB, Worst-Rank Peak Reserved Memory: 220.0000MB, Worst-Rank Peak Delta From Baseline: 138.4893MB, Time per Iteration: 162.0901ms
+Dataset: Model-FBTT AliCCP-20 Local Batch Size: 8192
+log missing because run failed (exit_code=1); see /home/sjm/ttrec/custom_dlrm/slogs/FBTT_aliccp_local_bs8192_emb32_tr8,8.log
+exit code: 1
+
+[rank0]:[W615 23:28:57.872722931 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 23:28:58.100000 356885 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 356913 closing signal SIGTERM
+W0615 23:28:58.102000 356885 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 356914 closing signal SIGTERM
+W0615 23:28:58.104000 356885 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 356915 closing signal SIGTERM
+E0615 23:28:58.201000 356885 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 356912) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_23:28:58
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 356912)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:
+=======================================================

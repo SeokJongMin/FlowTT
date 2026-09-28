@@ -1,0 +1,1 @@
+ecorec | rows=45840617 bs=8192 workers=8 | e2e_step=108.588ms compute_only=41.532ms data_overhead=61.8% epoch~=608s peak=196.4MB

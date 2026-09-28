@@ -1,0 +1,1 @@
+[tb_bs32768] fbttrec | n_feat=26 bs=32768 d32 r32,32 | emb_only=12.464ms full_fwd=16.417ms emb_frac=75.9% train_step=151.028ms peak=607.9MB

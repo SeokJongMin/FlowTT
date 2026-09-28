@@ -1,0 +1,50 @@
+==================================
+P2P Batch-wise Pipeline benchmark
+Dataset: Meta-240: 
+peak memory: 4331.3340MB, time_per_iter: 618.7903ms
+Dataset: Meta-180: 
+peak memory: 3735.4988MB, time_per_iter: 531.9223ms
+Dataset: Meta-120: 
+peak memory: 2980.0149MB, time_per_iter: 376.7425ms
+Dataset: Meta-60: 
+peak memory: 2171.7036MB, time_per_iter: 197.1182ms
+==================================
+Batch-wise Pipeline benchmark
+Dataset: Meta-240: 
+peak memory: 4286.3462MB, time_per_iter: 610.3708ms
+Dataset: Meta-180: 
+peak memory: 3711.6553MB, time_per_iter: 530.6562ms
+Dataset: Meta-120: 
+peak memory: 2981.0859MB, time_per_iter: 361.0604ms
+Dataset: Meta-60: 
+peak memory: 2206.2266MB, time_per_iter: 194.3048ms
+==================================
+Table-wise pipeline benchmark
+Dataset: Meta-240: 
+peak memory: 3595.5796MB, time_per_iter: 390.9312ms
+Dataset: Meta-180: 
+peak memory: 3011.1411MB, time_per_iter: 332.4030ms
+Dataset: Meta-120: 
+peak memory: 2138.7988MB, time_per_iter: 227.6145ms
+Dataset: Meta-60: 
+peak memory: 1262.6447MB, time_per_iter: 115.9788ms
+==================================
+Table-wise pipeline + Reordering benchmark
+Dataset: Meta-240: 
+peak memory: 3597.3164MB, time_per_iter: 380.7592ms
+Dataset: Meta-180: 
+peak memory: 3013.8320MB, time_per_iter: 326.5876ms
+Dataset: Meta-120: 
+peak memory: 2179.2002MB, time_per_iter: 222.8040ms
+Dataset: Meta-60: 
+peak memory: 1281.9275MB, time_per_iter: 115.3564ms
+==================================
+Table-wise pipeline + Reordering + Slope features benchmark
+Dataset: Meta-240: 
+peak memory: 3780.5796MB, time_per_iter: 381.7949ms
+Dataset: Meta-180: 
+peak memory: 3139.7744MB, time_per_iter: 324.2794ms
+Dataset: Meta-120: 
+peak memory: 2282.3010MB, time_per_iter: 214.9873ms
+Dataset: Meta-60: 
+peak memory: 1302.8293MB, time_per_iter: 109.2182ms

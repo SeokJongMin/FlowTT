@@ -1,0 +1,7 @@
+kaggleAdDisplayChallenge_processed.npz | flowtt | dim=32 tt=16,16 | nrows=2000000 | best_test_auc=0.7499 @ep9 | train_time=81.3s | peak=118.4MB
+kaggleAdDisplayChallenge_processed.npz | flowtt | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7492 @ep9 | train_time=94.1s | peak=150.1MB
+kaggleAdDisplayChallenge_processed.npz | flowtt | dim=32 tt=8,8 | nrows=2000000 | best_test_auc=0.7500 @ep9 | train_time=108.7s | peak=110.4MB
+kaggleAdDisplayChallenge_processed.npz | ecorec | dim=32 tt=64,64 | nrows=2000000 | best_test_auc=0.7492 @ep8 | train_time=141.2s | peak=375.1MB
+kaggleAdDisplayChallenge_processed.npz | ecorec | dim=32 tt=16,16 | nrows=2000000 | best_test_auc=0.7498 @ep8 | train_time=144.8s | peak=122.1MB
+kaggleAdDisplayChallenge_processed.npz | ecorec | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7490 @ep8 | train_time=146.1s | peak=153.8MB
+kaggleAdDisplayChallenge_processed.npz | ecorec | dim=32 tt=8,8 | nrows=2000000 | best_test_auc=0.7489 @ep9 | train_time=147.2s | peak=114.2MB

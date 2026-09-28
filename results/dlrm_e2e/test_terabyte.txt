@@ -1,0 +1,1 @@
+Worst-Rank Peak Allocated Memory: 141.5400MB, Average Peak Allocated Memory: 135.6520MB, Total Peak Allocated Memory: 542.6079MB, Worst-Rank Peak Reserved Memory: 184.0000MB, Worst-Rank Peak Delta From Baseline: 113.0005MB, Time per Iteration: 33.8039ms

@@ -1,0 +1,47 @@
+W0620 01:44:26.458000 159350 site-packages/torch/distributed/run.py:774] 
+W0620 01:44:26.458000 159350 site-packages/torch/distributed/run.py:774] *****************************************
+W0620 01:44:26.458000 159350 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0620 01:44:26.458000 159350 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 0] Backward Block Dim: 256, Backward Grid Dim: 336
+[Device 3] L2 Persisting Limit set to 0 MB
+[Device 3] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 3] Backward Block Dim: 256, Backward Grid Dim: 336
+[Device 2] L2 Persisting Limit set to 0 MB
+[Device 2] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 2] Backward Block Dim: 256, Backward Grid Dim: 336
+[Device 1] L2 Persisting Limit set to 0 MB
+[Device 1] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 1] Backward Block Dim: 256, Backward Grid Dim: 336
+GPUs available: 4
+Starting Training...
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Training (Epoch [1/1]):   0%|          | 0/6 [00:00<?, ?batch/s]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  17%|█▋        | 1/6 [01:14<06:12, 74.48s/batch]Training (Epoch [1/1]):  33%|███▎      | 2/6 [01:14<02:03, 30.90s/batch]Training (Epoch [1/1]):  50%|█████     | 3/6 [01:15<00:50, 16.98s/batch]Training (Epoch [1/1]):  67%|██████▋   | 4/6 [01:15<00:20, 10.43s/batch]Training (Epoch [1/1]):  83%|████████▎ | 5/6 [01:16<00:06,  6.81s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 6/6 [01:16<00:00,  4.63s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 6/6 [01:16<00:00, 12.75s/batch]
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Rank: 1, Baseline Allocated Memory: 392.7148MB, Peak Allocated Memory: 1567.5630MB, Peak Reserved Memory: 2336.0000MB, Peak Delta From Baseline: 1174.8481MB, Time per Iteration: 476.2543ms
+Rank: 3, Baseline Allocated Memory: 418.8701MB, Peak Allocated Memory: 1602.9907MB, Peak Reserved Memory: 2348.0000MB, Peak Delta From Baseline: 1184.1206MB, Time per Iteration: 476.2143ms
+
+Epoch [1/1], Loss: 0.7901, AUC: 0.5029, Precision: 0.2499, Recall: 0.5000, F1: 0.3332
+Training complete.
+Rank: 0, Baseline Allocated Memory: 402.9648MB, Peak Allocated Memory: 1602.0264MB, Peak Reserved Memory: 2354.0000MB, Peak Delta From Baseline: 1199.0615MB, Time per Iteration: 478.4446ms
+Rank: 2, Baseline Allocated Memory: 424.8535MB, Peak Allocated Memory: 1675.0830MB, Peak Reserved Memory: 2370.0000MB, Peak Delta From Baseline: 1250.2295MB, Time per Iteration: 476.2826ms

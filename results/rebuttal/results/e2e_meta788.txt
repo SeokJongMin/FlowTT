@@ -1,0 +1,4 @@
+flowtt | rows=200000 bs=8192 workers=8 | e2e_step=1061.517ms compute_only=984.146ms data_overhead=7.3% epoch~=25s peak=4540.3MB
+ecorec | rows=200000 bs=8192 workers=8 | e2e_step=1009.768ms compute_only=923.034ms data_overhead=8.6% epoch~=24s peak=4644.5MB
+elrec | rows=200000 bs=8192 workers=8 | e2e_step=860.859ms compute_only=782.541ms data_overhead=9.1% epoch~=21s peak=4644.5MB
+fbttrec | rows=200000 bs=8192 workers=8 | e2e_step=1312.386ms compute_only=1214.368ms data_overhead=7.5% epoch~=31s peak=4595.2MB

@@ -1,0 +1,30 @@
+[data] using 2000000/45840617 rows
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0.00195312 MB
+[Device 0] Forward Block Dim: 0, Forward Grid Dim: 0
+[Device 0] Backward Block Dim: 0, Backward Grid Dim: 0
+[data] using 2000000/45840617 rows
+Traceback (most recent call last):
+  File "/home/sjm/ttrec/custom_dlrm/rebuttal_accuracy.py", line 218, in <module>
+    main()
+  File "/home/sjm/ttrec/custom_dlrm/rebuttal_accuracy.py", line 214, in main
+    return run_training(args, device, X_int, X_cat, y, cards)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/ttrec/custom_dlrm/rebuttal_accuracy.py", line 112, in run_training
+    out = model(Xi[ib].to(device), Xc[ib].to(device))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/ttrec/custom_dlrm/rebuttal_accuracy.py", line 67, in forward
+    col = x_cat[:, j].to(self.idx_dtype).contiguous()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: invalid configuration argument
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

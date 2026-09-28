@@ -1,0 +1,1 @@
+[criteo] ecorec | n_feat=26 bs=8192 d32 r32,32 | emb_only=15.664ms full_fwd=16.464ms emb_frac=95.1% train_step=41.670ms peak=171.7MB

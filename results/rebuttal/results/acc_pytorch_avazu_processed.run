@@ -1,0 +1,13 @@
+[teacher] pos_rate=0.498
+[pytorch] ep00 test_auc=0.7122 test_ll=0.6223 best=0.7122
+[pytorch] ep01 test_auc=0.7187 test_ll=0.6195 best=0.7187
+[pytorch] ep02 test_auc=0.7155 test_ll=0.6526 best=0.7187
+[pytorch] ep03 test_auc=0.7005 test_ll=0.6509 best=0.7187
+[pytorch] ep04 test_auc=0.6777 test_ll=0.6846 best=0.7187
+[pytorch] ep05 test_auc=0.6699 test_ll=0.7041 best=0.7187
+[pytorch] ep06 test_auc=0.6615 test_ll=0.7344 best=0.7187
+[pytorch] ep07 test_auc=0.6579 test_ll=0.7460 best=0.7187
+[pytorch] ep08 test_auc=0.6562 test_ll=0.7552 best=0.7187
+[pytorch] ep09 test_auc=0.6541 test_ll=0.7671 best=0.7187
+early stop at ep9
+avazu_processed.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.7187 @ep1 | train_time=4.4s | peak=87.5MB

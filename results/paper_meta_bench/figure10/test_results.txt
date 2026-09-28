@@ -1,0 +1,6 @@
+=======================================================
+Dataset: Model-FlashTT Meta-788 Local Batch Size: 8192
+peak memory: 7879.5664MB, time_per_iter: 1783.8276ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 8192
+peak memory: 7879.5664MB, time_per_iter: 1783.8276ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 8192

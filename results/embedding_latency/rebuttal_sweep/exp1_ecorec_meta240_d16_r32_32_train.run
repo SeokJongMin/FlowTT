@@ -1,0 +1,3 @@
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+ecorec: Mode: training, Train step time: 1065.258 ms, Peak Memory: 1279.309 MB, Warmup Iter: 20, Measured Iter: 10

@@ -1,0 +1,3 @@
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+fbttrec: Mode: training, Train step time: 18817.379 ms, Peak Memory: 3085.203 MB, Warmup Iter: 20, Measured Iter: 10

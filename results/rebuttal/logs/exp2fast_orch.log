@@ -1,0 +1,6 @@
+flowtt done exit=0 wall=135s
+ecorec done exit=0 wall=126s
+elrec done exit=0 wall=126s
+fbttrec done exit=0 wall=119s
+pytorch done exit=1 wall=95s
+EXP2FAST COMPLETE

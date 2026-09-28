@@ -1,0 +1,61 @@
+W0616 00:38:17.097000 394057 site-packages/torch/distributed/run.py:774] 
+W0616 00:38:17.097000 394057 site-packages/torch/distributed/run.py:774] *****************************************
+W0616 00:38:17.097000 394057 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0616 00:38:17.097000 394057 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank3]:[W616 00:38:23.285109462 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 3]  using GPU 3 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+GPUs available: 4
+'flowtt_32_8_8' 모듈을 찾는 데 실패했습니다. 빌드를 시도합니다.
+(원인: No module named 'flowtt_32_8_8')
+--- 1. 32_8_8 버전 빌드 시작 ---
+실행 명령어: /home/sjm/anaconda3/envs/ttrec/bin/python3.12 /home/sjm/ttrec/custom_dlrm/embedding_kernels/flowtt/setup.py build_ext --build-lib /home/sjm/ttrec/custom_dlrm/embedding_kernels/flowtt/build_32_8_8
+환경 변수: BUILD_VERSION=32_8_8
+작업 디렉토리(cwd): /home/sjm/ttrec/custom_dlrm/embedding_kernels/flowtt
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank1]:[W616 00:38:23.465897852 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 1]  using GPU 1 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank2]:[W616 00:38:23.506065444 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 2]  using GPU 2 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank0]:[W616 00:38:53.062055741 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+빌드 완료. 임포트 캐시를 무효화합니다.
+성공적으로 임포트 (빌드 후): <module 'flowtt_32_8_8' from '/home/sjm/ttrec/custom_dlrm/embedding_kernels/flowtt/build_32_8_8/flowtt_32_8_8.cpython-312-x86_64-linux-gnu.so'>
+[Device 3] L2 Persisting Limit set to 0 MB
+[Device 3] Forward Block Dim: 64, Forward Grid Dim: 1344
+[Device 3] Backward Block Dim: 64, Backward Grid Dim: 1344
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 64, Forward Grid Dim: 1344
+[Device 0] Backward Block Dim: 64, Backward Grid Dim: 1344
+[Device 1] L2 Persisting Limit set to 0 MB
+[Device 1] Forward Block Dim: 64, Forward Grid Dim: 1344
+[Device 1] Backward Block Dim: 64, Backward Grid Dim: 1344
+[Device 2] L2 Persisting Limit set to 0 MB
+[Device 2] Forward Block Dim: 64, Forward Grid Dim: 1344
+[Device 2] Backward Block Dim: 64, Backward Grid Dim: 1344
+Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Starting Training...
+Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Training (Epoch [1/1]):   0%|          | 0/3 [00:00<?, ?batch/s]Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Loading preprocessed data from /data/sjm/avazu_processed.npz...
+Training (Epoch [1/1]):  33%|███▎      | 1/3 [00:03<00:06,  3.50s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 3/3 [00:03<00:00,  1.21s/batch]
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Rank: 2, Baseline Allocated Memory: 20.8560MB, Peak Allocated Memory: 164.1660MB, Peak Reserved Memory: 226.0000MB, Peak Delta From Baseline: 143.3101MB, Time per Iteration: 135.6657ms
+Rank: 3, Baseline Allocated Memory: 20.7954MB, Peak Allocated Memory: 164.1055MB, Peak Reserved Memory: 226.0000MB, Peak Delta From Baseline: 143.3101MB, Time per Iteration: 137.0505ms
+
+Epoch [1/1], Loss: 33.9048, AUC: 0.5033, Precision: 0.1659, Recall: 0.3333, F1: 0.2215
+Training complete.
+Rank: 0, Baseline Allocated Memory: 21.3057MB, Peak Allocated Memory: 164.4204MB, Peak Reserved Memory: 244.0000MB, Peak Delta From Baseline: 143.1147MB, Time per Iteration: 136.8645ms
+Rank: 1, Baseline Allocated Memory: 21.3320MB, Peak Allocated Memory: 164.4468MB, Peak Reserved Memory: 244.0000MB, Peak Delta From Baseline: 143.1147MB, Time per Iteration: 130.3212ms

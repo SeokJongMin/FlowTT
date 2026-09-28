@@ -1,0 +1,9 @@
+cds | flowtt | F=1 n_items=701673 batch=8192 real_bag=3.7 | e2e_step=5.87ms fwd=1.10ms emb_fwd=0.50ms emb_frac=45.4% | peak=107MB
+cds | ecorec | F=1 n_items=701673 batch=8192 real_bag=3.7 | e2e_step=7.96ms fwd=1.56ms emb_fwd=1.14ms emb_frac=72.8% | peak=107MB
+cds | elrec | F=1 n_items=701673 batch=8192 real_bag=3.7 | e2e_step=5.45ms fwd=1.00ms emb_fwd=0.44ms emb_frac=44.1% | peak=459MB
+vg | flowtt | F=1 n_items=137249 batch=8192 real_bag=2.6 | e2e_step=6.19ms fwd=1.33ms emb_fwd=0.50ms emb_frac=37.6% | peak=106MB
+vg | ecorec | F=1 n_items=137249 batch=8192 real_bag=2.6 | e2e_step=6.90ms fwd=1.23ms emb_fwd=0.63ms emb_frac=51.4% | peak=106MB
+vg | elrec | F=1 n_items=137249 batch=8192 real_bag=2.6 | e2e_step=5.97ms fwd=1.56ms emb_fwd=0.46ms emb_frac=29.4% | peak=241MB
+movielens | flowtt | F=1 n_items=59047 batch=8192 real_bag=148.1 | e2e_step=9.02ms fwd=1.85ms emb_fwd=1.46ms emb_frac=78.6% | peak=121MB
+movielens | ecorec | F=1 n_items=59047 batch=8192 real_bag=148.1 | e2e_step=6.68ms fwd=1.60ms emb_fwd=1.21ms emb_frac=75.7% | peak=151MB
+movielens | elrec | F=1 n_items=59047 batch=8192 real_bag=148.1 | e2e_step=10.52ms fwd=5.96ms emb_fwd=5.62ms emb_frac=94.3% | peak=487MB

@@ -1,0 +1,1145 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0616 00:31:22.959000 389268 site-packages/torch/distributed/run.py:774] 
+W0616 00:31:22.959000 389268 site-packages/torch/distributed/run.py:774] *****************************************
+W0616 00:31:22.959000 389268 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0616 00:31:22.959000 389268 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+[rank2]:[W616 00:31:56.938738850 TCPStore.cpp:125] [c10d] recvValue failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:682 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d6a8cd (0x7f7c2c3f08cd in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b47a (0x7f7c2c3f147a in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x31e (0x7f7c2c3ec19e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:31:56.951581602 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+[rank0]:[W616 00:31:56.012614510 TCPStore.cpp:125] [c10d] recvValue failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:682 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d6a8cd (0x7f36ed6848cd in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b47a (0x7f36ed68547a in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x31e (0x7f36ed68019e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:31:56.012489557 TCPStore.cpp:125] [c10d] recvValue failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:682 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d6a8cd (0x7f2b496848cd in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b47a (0x7f2b4968547a in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x31e (0x7f2b4968019e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:31:56.027741653 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+[rank1]:[W616 00:31:56.027745126 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+The target application terminated. One or more process it created re-parented.
+Waiting for termination of re-parented processes.
+Use the `--wait` option to modify this behavior.
+[rank3]:[W616 00:31:57.832588628 TCPStore.cpp:125] [c10d] recvValue failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:682 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d6a8cd (0x7f82d96848cd in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b47a (0x7f82d968547a in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x31e (0x7f82d968019e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:31:57.847938668 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+[rank2]:[W616 00:31:57.951874063 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:31:57.966998067 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:31:57.028097782 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:31:57.028066877 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:31:57.043726925 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:31:57.043747780 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:31:58.848311897 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:31:58.863409861 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:31:58.967292956 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:31:58.982625421 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:31:58.044097202 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:31:58.044098992 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:31:58.059219147 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:31:58.059220239 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:31:59.863708212 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:31:59.879547418 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:31:59.982918943 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:31:59.999094383 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:31:59.059559795 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:31:59.059544897 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:31:59.075975424 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:31:59.076026827 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:00.879876150 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:00.896261066 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:00.999429250 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:00.015021667 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:00.076382198 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:00.076420755 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:00.092973577 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:00.092983207 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:01.896570785 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:01.912055296 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:01.015307418 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:01.031015209 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:01.093301779 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:01.093292651 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:01.109882173 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:01.109900323 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:02.912500974 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:02.928032241 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:02.031187711 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:02.037508861 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:02.110223663 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:02.110209255 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:02.125780124 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:02.125803648 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:03.928331436 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:03.944454171 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:03.037775046 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:03.053937829 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:03.126097610 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:03.126118238 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:03.142573157 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:03.142602450 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:04.944753333 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:04.960198138 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:04.054296598 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:04.068956613 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:04.142974157 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:04.142968193 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:04.159312894 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:04.159322981 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:05.960443528 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:05.976363855 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:05.069250690 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:05.085634427 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:05.159664389 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:05.159647453 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:05.174743332 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:05.174758106 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:06.976665252 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:06.992569863 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:06.085964184 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:06.102043109 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:06.175073897 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:06.175081670 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:06.190953871 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:06.190968039 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:07.992851654 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:07.008600470 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:07.102351518 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:07.117670320 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:07.191292908 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:07.191306414 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:07.207549632 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:07.207557208 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:08.008842366 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:08.025492995 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:08.117993003 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:08.134527007 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:08.208112448 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:08.208158808 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:08.223699415 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:08.223710700 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:09.025795462 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:09.041741208 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:09.134876430 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:09.150064809 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:09.224054221 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:09.224067743 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:09.239934101 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:09.239933662 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:10.042046115 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:10.057250371 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:10.150376621 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:10.166149918 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:10.240306246 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:10.240305146 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:10.256647807 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:10.256647896 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:11.057571199 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:11.073870674 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:11.166306796 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:11.172420327 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:11.256907680 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:11.256919596 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:11.272855159 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:11.272875181 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:12.074173432 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:12.090022411 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:12.172717208 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:12.188894067 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:12.273108741 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:12.283602054 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:12.273166191 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:12.287758399 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:13.090330282 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:13.105760012 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:13.189325552 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:13.205159694 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:13.283923868 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:13.299281154 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:13.288068906 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:13.303917240 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:14.106049998 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:14.121900486 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:14.205485011 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:14.221926447 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:14.299605332 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:14.315648183 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:14.304264468 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:14.320432123 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:15.122208995 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:15.138112215 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:15.222231389 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:15.237762858 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:15.315864557 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:15.322953519 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:15.320690039 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:15.336240650 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:16.138409456 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:16.154109420 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:16.238055479 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:16.254494631 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:16.323270775 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:16.338711168 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:16.336542458 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:16.352351128 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank3]:[W616 00:32:17.154398239 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47762, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f83015f7eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f82d96834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f82d9683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f82d968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f82d968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f8298b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f8300f11bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f830a9a4609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f830a76d353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W616 00:32:17.170930698 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 3] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank2]:[W616 00:32:17.254809969 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47772, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f7c54d15eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f7c2c3ef4d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f7c2c3efd62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f7c2c3f186e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f7c2c3ec18e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f7beb8d1b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f7c5462fbf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f7c58e2b609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f7c58bf4353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W616 00:32:17.271122270 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 2] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W616 00:32:17.339049818 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47782, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f2b70174eb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f2b496834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f2b49683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f2b4968586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f2b4968018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f2b08b65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f2aec563bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f2b7551e609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f2b752e7353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W616 00:32:17.355340544 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank0]:[W616 00:32:17.352611682 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=67, addr=[localhost]:47784, remote=[localhost]:29500): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x80 (0x7f37143ffeb0 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5d694d1 (0x7f36ed6834d1 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5d69d62 (0x7f36ed683d62 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5d6b86e (0x7f36ed68586e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x30e (0x7f36ed68018e in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x398 (0x7f36acb65b18 in /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdbbf4 (0x7f3690782bf4 in /home/sjm/anaconda3/envs/ttrec/bin/../lib/libstdc++.so.6)
+frame #7: <unknown function> + 0x8609 (0x7f37197a9609 in /lib/x86_64-linux-gnu/libpthread.so.0)
+frame #8: clone + 0x43 (0x7f3719572353 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank0]:[W616 00:32:17.368089898 ProcessGroupNCCL.cpp:1783] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe

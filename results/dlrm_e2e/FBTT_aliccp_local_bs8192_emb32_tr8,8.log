@@ -1,0 +1,320 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0615 23:28:50.955000 356885 site-packages/torch/distributed/run.py:774] 
+W0615 23:28:50.955000 356885 site-packages/torch/distributed/run.py:774] *****************************************
+W0615 23:28:50.955000 356885 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0615 23:28:50.955000 356885 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Loading preprocessed data from /data/sjm/aliccp_processed.npz...Starting Training...
+
+Loading preprocessed data from /data/sjm/aliccp_processed.npz...
+Loading preprocessed data from /data/sjm/aliccp_processed.npz...
+Loading preprocessed data from /data/sjm/aliccp_processed.npz...
+Training (Epoch [1/1]):   0%|          | 0/3 [00:00<?, ?batch/s]Training (Epoch [1/1]):   0%|          | 0/3 [00:01<?, ?batch/s]
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 487, in <module>
+[rank1]:     measurement = dlrm_train(model, train_loader, args)
+[rank1]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 166, in dlrm_train
+[rank1]:     _ = model(warmup_X_int, warmup_X_cat, lS_o=warmup_lS_o)
+[rank1]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 330, in forward
+[rank1]:     sparse_features = self.module_dict['embedding_layers'](lS_i, lS_o, lS_l)
+[rank1]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 268, in forward
+[rank1]:     output_tensor = self.pipeline_engine(self.module_dict, lS_i, lS_o, self.config, self.nvtx_cond)
+[rank1]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+[rank1]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_distributed.py", line 172, in forward
+[rank1]:     V_l.append(_apply_embedding_bag(EE, lS_i_i, lS_o_i, config.embedding_dim))
+[rank1]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_distributed.py", line 58, in _apply_embedding_bag
+[rank1]:     return embedding_module(indices, offsets)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/fbtembedding.py", line 82, in forward
+[rank1]:     return self.backend(
+[rank1]:            ^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 973, in forward
+[rank1]:     return super().forward(indices, offsets, warmup, **kwargs)[
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 889, in forward
+[rank1]:     output = TTLookupFunction.apply(
+[rank1]:              ^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+[rank1]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 189, in forward
+[rank1]:     output = tt_embeddings.tt_forward(
+[rank1]:              ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: torch.AcceleratorError: CUDA error: no kernel image is available for execution on the device
+[rank1]: CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+[rank1]: For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+[rank1]: Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 487, in <module>
+[rank0]:     measurement = dlrm_train(model, train_loader, args)
+[rank0]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 166, in dlrm_train
+[rank0]:     _ = model(warmup_X_int, warmup_X_cat, lS_o=warmup_lS_o)
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 330, in forward
+[rank0]:     sparse_features = self.module_dict['embedding_layers'](lS_i, lS_o, lS_l)
+[rank0]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 268, in forward
+[rank0]:     output_tensor = self.pipeline_engine(self.module_dict, lS_i, lS_o, self.config, self.nvtx_cond)
+[rank0]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+[rank0]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_distributed.py", line 172, in forward
+[rank0]:     V_l.append(_apply_embedding_bag(EE, lS_i_i, lS_o_i, config.embedding_dim))
+[rank0]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_distributed.py", line 58, in _apply_embedding_bag
+[rank0]:     return embedding_module(indices, offsets)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/fbtembedding.py", line 82, in forward
+[rank0]:     return self.backend(
+[rank0]:            ^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 973, in forward
+[rank0]:     return super().forward(indices, offsets, warmup, **kwargs)[
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 889, in forward
+[rank0]:     output = TTLookupFunction.apply(
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+[rank0]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 189, in forward
+[rank0]:     output = tt_embeddings.tt_forward(
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: torch.AcceleratorError: CUDA error: no kernel image is available for execution on the device
+[rank0]: CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+[rank0]: For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+[rank0]: Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 487, in <module>
+[rank3]:     measurement = dlrm_train(model, train_loader, args)
+[rank3]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 166, in dlrm_train
+[rank3]:     _ = model(warmup_X_int, warmup_X_cat, lS_o=warmup_lS_o)
+[rank3]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 330, in forward
+[rank3]:     sparse_features = self.module_dict['embedding_layers'](lS_i, lS_o, lS_l)
+[rank3]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 268, in forward
+[rank3]:     output_tensor = self.pipeline_engine(self.module_dict, lS_i, lS_o, self.config, self.nvtx_cond)
+[rank3]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+[rank3]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_distributed.py", line 172, in forward
+[rank3]:     V_l.append(_apply_embedding_bag(EE, lS_i_i, lS_o_i, config.embedding_dim))
+[rank3]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_distributed.py", line 58, in _apply_embedding_bag
+[rank3]:     return embedding_module(indices, offsets)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/fbtembedding.py", line 82, in forward
+[rank3]:     return self.backend(
+[rank3]:            ^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 973, in forward
+[rank3]:     return super().forward(indices, offsets, warmup, **kwargs)[
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 889, in forward
+[rank3]:     output = TTLookupFunction.apply(
+[rank3]:              ^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+[rank3]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 189, in forward
+[rank3]:     output = tt_embeddings.tt_forward(
+[rank3]:              ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]: torch.AcceleratorError: CUDA error: no kernel image is available for execution on the device
+[rank3]: CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+[rank3]: For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+[rank3]: Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 487, in <module>
+[rank2]:     measurement = dlrm_train(model, train_loader, args)
+[rank2]:                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py", line 166, in dlrm_train
+[rank2]:     _ = model(warmup_X_int, warmup_X_cat, lS_o=warmup_lS_o)
+[rank2]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 330, in forward
+[rank2]:     sparse_features = self.module_dict['embedding_layers'](lS_i, lS_o, lS_l)
+[rank2]:                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_models.py", line 268, in forward
+[rank2]:     output_tensor = self.pipeline_engine(self.module_dict, lS_i, lS_o, self.config, self.nvtx_cond)
+[rank2]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+[rank2]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_distributed.py", line 172, in forward
+[rank2]:     V_l.append(_apply_embedding_bag(EE, lS_i_i, lS_o_i, config.embedding_dim))
+[rank2]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/dlrm_distributed.py", line 58, in _apply_embedding_bag
+[rank2]:     return embedding_module(indices, offsets)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/fbtembedding.py", line 82, in forward
+[rank2]:     return self.backend(
+[rank2]:            ^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 973, in forward
+[rank2]:     return super().forward(indices, offsets, warmup, **kwargs)[
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 889, in forward
+[rank2]:     output = TTLookupFunction.apply(
+[rank2]:              ^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/autograd/function.py", line 576, in apply
+[rank2]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/sjm/ttrec/custom_dlrm/embedding_kernels/fbttrec/ttrec/tt_embeddings_ops.py", line 189, in forward
+[rank2]:     output = tt_embeddings.tt_forward(
+[rank2]:              ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]: torch.AcceleratorError: CUDA error: no kernel image is available for execution on the device
+[rank2]: CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+[rank2]: For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+[rank2]: Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[rank0]:[W615 23:28:57.872722931 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0615 23:28:58.100000 356885 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 356913 closing signal SIGTERM
+W0615 23:28:58.102000 356885 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 356914 closing signal SIGTERM
+W0615 23:28:58.104000 356885 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 356915 closing signal SIGTERM
+E0615 23:28:58.201000 356885 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 356912) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/home/sjm/ttrec/custom_dlrm/dlrm_pytorch.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-15_23:28:58
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 356912)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Processing events...
+Generated:

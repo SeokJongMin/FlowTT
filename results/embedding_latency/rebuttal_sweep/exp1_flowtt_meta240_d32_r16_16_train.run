@@ -1,0 +1,10 @@
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0.000488281 MB
+[Device 0] Forward Block Dim: 128, Forward Grid Dim: 672
+[Device 0] Backward Block Dim: 128, Backward Grid Dim: 756
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+flowtt: Mode: training, Train step time: 462.987 ms, Peak Memory: 999.589 MB, Warmup Iter: 20, Measured Iter: 10

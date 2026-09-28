@@ -1,0 +1,1 @@
+kaggleAdDisplayChallenge_processed.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.7687 @ep1 | train_time=21.1s | peak=8874.1MB

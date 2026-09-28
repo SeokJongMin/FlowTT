@@ -1,0 +1,17 @@
+[data] users=120000 n_movies=59047 pos_rate=0.593 avg_hist=94.7 type=fbtt_cache
+[fbtt_cache] ep00 test_auc=0.5526 cache_hit=0.832 best=0.5526
+[fbtt_cache] ep01 test_auc=0.5903 cache_hit=0.832 best=0.5903
+[fbtt_cache] ep02 test_auc=0.5970 cache_hit=0.832 best=0.5970
+[fbtt_cache] ep03 test_auc=0.5990 cache_hit=0.832 best=0.5990
+[fbtt_cache] ep04 test_auc=0.5970 cache_hit=0.832 best=0.5990
+[fbtt_cache] ep05 test_auc=0.5978 cache_hit=0.832 best=0.5990
+[fbtt_cache] ep06 test_auc=0.5968 cache_hit=0.832 best=0.5990
+[fbtt_cache] ep07 test_auc=0.6016 cache_hit=0.832 best=0.6016
+[fbtt_cache] ep08 test_auc=0.6001 cache_hit=0.832 best=0.6016
+[fbtt_cache] ep09 test_auc=0.6016 cache_hit=0.832 best=0.6016
+[fbtt_cache] ep10 test_auc=0.5988 cache_hit=0.832 best=0.6016
+[fbtt_cache] ep11 test_auc=0.6050 cache_hit=0.832 best=0.6050
+[fbtt_cache] ep12 test_auc=0.6082 cache_hit=0.832 best=0.6082
+[fbtt_cache] ep13 test_auc=0.6109 cache_hit=0.832 best=0.6109
+[fbtt_cache] ep14 test_auc=0.6080 cache_hit=0.832 best=0.6109
+movielens_loo | fbtt_cache | dim=32 tt=32,32 | users=120000 | best_auc=0.6109 @ep13 | time=7.0s | peak=386.8MB

@@ -1,0 +1,36 @@
+[teacher] pos_rate=0.498
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0.000976562 MB
+[Device 0] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 0] Backward Block Dim: 256, Backward Grid Dim: 336
+[teacher] pos_rate=0.498
+[flowtt] ep00 test_auc=0.6858 test_ll=0.6392 best=0.6858
+[flowtt] ep01 test_auc=0.6974 test_ll=0.6319 best=0.6974
+[flowtt] ep02 test_auc=0.7020 test_ll=0.6290 best=0.7020
+[flowtt] ep03 test_auc=0.7025 test_ll=0.6274 best=0.7025
+[flowtt] ep04 test_auc=0.7038 test_ll=0.6347 best=0.7038
+[flowtt] ep05 test_auc=0.7045 test_ll=0.6260 best=0.7045
+[flowtt] ep06 test_auc=0.7048 test_ll=0.6256 best=0.7048
+[flowtt] ep07 test_auc=0.7049 test_ll=0.6281 best=0.7049
+[flowtt] ep08 test_auc=0.7051 test_ll=0.6257 best=0.7051
+[flowtt] ep09 test_auc=0.7053 test_ll=0.6296 best=0.7053
+[flowtt] ep10 test_auc=0.7053 test_ll=0.6285 best=0.7053
+[flowtt] ep11 test_auc=0.7054 test_ll=0.6253 best=0.7053
+[flowtt] ep12 test_auc=0.7056 test_ll=0.6280 best=0.7056
+[flowtt] ep13 test_auc=0.7059 test_ll=0.6250 best=0.7059
+[flowtt] ep14 test_auc=0.7057 test_ll=0.6287 best=0.7059
+[flowtt] ep15 test_auc=0.7056 test_ll=0.6267 best=0.7059
+[flowtt] ep16 test_auc=0.7060 test_ll=0.6259 best=0.7060
+[flowtt] ep17 test_auc=0.7056 test_ll=0.6273 best=0.7060
+[flowtt] ep18 test_auc=0.7062 test_ll=0.6250 best=0.7062
+[flowtt] ep19 test_auc=0.7059 test_ll=0.6259 best=0.7062
+[flowtt] ep20 test_auc=0.7060 test_ll=0.6252 best=0.7062
+[flowtt] ep21 test_auc=0.7063 test_ll=0.6245 best=0.7062
+[flowtt] ep22 test_auc=0.7059 test_ll=0.6247 best=0.7062
+[flowtt] ep23 test_auc=0.7055 test_ll=0.6257 best=0.7062
+[flowtt] ep24 test_auc=0.7049 test_ll=0.6255 best=0.7062
+[flowtt] ep25 test_auc=0.7056 test_ll=0.6249 best=0.7062
+[flowtt] ep26 test_auc=0.7061 test_ll=0.6247 best=0.7062
+early stop at ep26
+avazu_processed.npz | flowtt | dim=32 tt=32,32 | best_test_auc=0.7062 @ep18 | train_time=18.1s | peak=84.4MB

@@ -1,0 +1,8 @@
+ecorec | inf | n_movies=59047 avg_bag=105 | time=1.415ms peak=66.5MB
+elrec | inf | n_movies=59047 avg_bag=105 | time=6.944ms peak=163.6MB
+fbttrec | inf | n_movies=59047 avg_bag=105 | time=15.371ms peak=56.2MB
+flowtt | inf | n_movies=59047 avg_bag=105 | time=1.732ms peak=31.0MB
+ecorec | train | n_movies=59047 avg_bag=105 | time=5.220ms peak=100.6MB
+elrec | train | n_movies=59047 avg_bag=105 | time=10.707ms peak=337.1MB
+flowtt | train | n_movies=59047 avg_bag=105 | time=4.396ms peak=41.5MB
+fbttrec | train | n_movies=59047 avg_bag=105 | time=138.832ms peak=394.7MB

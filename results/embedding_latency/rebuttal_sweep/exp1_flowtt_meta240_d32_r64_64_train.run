@@ -1,0 +1,60 @@
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0.00195312 MB
+[Device 0] Forward Block Dim: 0, Forward Grid Dim: 0
+[Device 0] Backward Block Dim: 0, Backward Grid Dim: 0
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Traceback (most recent call last):
+  File "/home/sjm/ttrec/custom_dlrm/embedding_test/tt_emb_perf.py", line 515, in <module>
+    main()
+  File "/home/sjm/ttrec/custom_dlrm/embedding_test/tt_emb_perf.py", line 464, in main
+    run_embedding_warmup(
+  File "/home/sjm/ttrec/custom_dlrm/embedding_test/tt_emb_perf.py", line 345, in run_embedding_warmup
+    run_embedding_train_step(
+  File "/home/sjm/ttrec/custom_dlrm/embedding_test/tt_emb_perf.py", line 314, in run_embedding_train_step
+    output.backward(_get_or_create_backward_grad(output, grad_cache))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/ttrec/custom_dlrm/embedding_test/tt_emb_perf.py", line 292, in _get_or_create_backward_grad
+    grad = torch.randn(output.shape, device=output.device, dtype=output.dtype) * 1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: invalid configuration argument
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+E0617 18:01:59.118000 36636 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 0 (pid: 36648) of binary: /home/sjm/anaconda3/envs/ttrec/bin/python3.12
+Traceback (most recent call last):
+  File "/home/sjm/anaconda3/envs/ttrec/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tt_emb_perf.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-06-17_18:01:59
+  host      : oem-WS-C621E-SAGE-Series
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 36648)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

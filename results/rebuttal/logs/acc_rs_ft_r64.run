@@ -1,0 +1,13 @@
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 512, Forward Grid Dim: 84
+[Device 0] Backward Block Dim: 320, Backward Grid Dim: 168
+[flowtt] ep00 test_auc=0.7471 test_ll=0.4919 best=0.7471
+[flowtt] ep01 test_auc=0.7499 test_ll=0.4893 best=0.7499
+[flowtt] ep02 test_auc=0.7514 test_ll=0.4882 best=0.7514
+[flowtt] ep03 test_auc=0.7522 test_ll=0.4878 best=0.7522
+[flowtt] ep04 test_auc=0.7525 test_ll=0.4881 best=0.7525
+[flowtt] ep05 test_auc=0.7539 test_ll=0.4868 best=0.7539
+[flowtt] ep06 test_auc=0.7544 test_ll=0.4875 best=0.7544
+[flowtt] ep07 test_auc=0.7550 test_ll=0.4859 best=0.7550

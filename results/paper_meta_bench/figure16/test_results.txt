@@ -1,0 +1,6 @@
+=======================================
+Dataset: Model-FBTT Meta-480: 
+peak memory: 11917.2227MB, time_per_iter: 327.7272ms
+Dataset: Model-ELRec Meta-480: 
+peak memory: 17796.2227MB, time_per_iter: 645.8135ms
+Dataset: Model-EcoRec Meta-480: 

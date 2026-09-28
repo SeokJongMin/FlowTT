@@ -1,0 +1,9 @@
+Running Prefix-sharing Sensitivity Analysis
+Alpha=1.1
+Rank: 1, Baseline Allocated Memory: 20.7686MB, Peak Allocated Memory: 159.2578MB, Peak Reserved Memory: 236.0000MB, Peak Delta From Baseline: 138.4893MB, Time per Iteration: 144.6682ms
+Alpha=1.5
+Rank: 1, Baseline Allocated Memory: 20.7686MB, Peak Allocated Memory: 159.2578MB, Peak Reserved Memory: 236.0000MB, Peak Delta From Baseline: 138.4893MB, Time per Iteration: 142.9473ms
+Alpha=2.0
+Rank: 1, Baseline Allocated Memory: 20.7686MB, Peak Allocated Memory: 159.2578MB, Peak Reserved Memory: 236.0000MB, Peak Delta From Baseline: 138.4893MB, Time per Iteration: 139.4165ms
+Alpha=3.0
+Rank: 2, Baseline Allocated Memory: 20.7686MB, Peak Allocated Memory: 159.2578MB, Peak Reserved Memory: 236.0000MB, Peak Delta From Baseline: 138.4893MB, Time per Iteration: 141.8701ms

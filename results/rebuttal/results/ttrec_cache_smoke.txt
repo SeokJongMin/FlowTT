@@ -1,0 +1,2 @@
+kaggleAdDisplayChallenge_processed.npz | fbttrec | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7442 @ep3 | train_time=36.9s | peak=453.1MB
+kaggleAdDisplayChallenge_processed.npz | fbtt_cache(frac0.05) | dim=32 tt=32,32 | nrows=2000000 | best_test_auc=0.7626 @ep4 | train_time=34.5s | peak=1518.2MB

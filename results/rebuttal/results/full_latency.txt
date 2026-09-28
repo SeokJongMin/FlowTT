@@ -1,0 +1,9 @@
+movielens | flowtt | vocab=59047 users=162541 batches=19 avg_bag=153.9 uniq_frac=0.020 | inf=3.979ms train=11.586ms
+movielens | ecorec | vocab=59047 users=162541 batches=19 avg_bag=153.9 uniq_frac=0.020 | inf=2.431ms train=8.897ms
+movielens | elrec | vocab=59047 users=162541 batches=19 avg_bag=153.9 uniq_frac=0.020 | inf=12.113ms train=17.274ms
+cds | flowtt | vocab=701673 users=1754118 batches=60 avg_bag=3.6 uniq_frac=0.777 | inf=0.636ms train=2.668ms
+cds | ecorec | vocab=701673 users=1754118 batches=60 avg_bag=3.6 uniq_frac=0.777 | inf=0.878ms train=5.377ms
+cds | elrec | vocab=701673 users=1754118 batches=60 avg_bag=3.6 uniq_frac=0.777 | inf=0.600ms train=4.401ms
+vg | flowtt | vocab=137249 users=2766656 batches=60 avg_bag=2.2 uniq_frac=0.520 | inf=0.567ms train=1.334ms
+vg | ecorec | vocab=137249 users=2766656 batches=60 avg_bag=2.2 uniq_frac=0.520 | inf=0.616ms train=3.858ms
+vg | elrec | vocab=137249 users=2766656 batches=60 avg_bag=2.2 uniq_frac=0.520 | inf=0.431ms train=2.845ms

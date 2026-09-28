@@ -1,0 +1,82 @@
+=======================================================
+Dataset: Model-FlashTT Meta-788 Local Batch Size: 8192
+peak memory: 5775.0542MB, time_per_iter: 366.1951ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 8192
+peak memory: 10082.9180MB, time_per_iter: 560.4991ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 8192
+peak memory: 8948.7988MB, time_per_iter: 966.8945ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 8192
+peak memory: 7879.5664MB, time_per_iter: 1776.7083ms
+=======================================================
+Dataset: Model-FlashTT Meta-788 Local Batch Size: 4096
+peak memory: 4516.7397MB, time_per_iter: 272.0285ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 4096
+peak memory: 6689.2051MB, time_per_iter: 365.2061ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 4096
+peak memory: 6106.1133MB, time_per_iter: 533.8185ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 4096
+peak memory: 5566.2871MB, time_per_iter: 884.4131ms
+=======================================================
+Dataset: Model-FlashTT Meta-788 Local Batch Size: 2048
+peak memory: 3885.6079MB, time_per_iter: 216.3844ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 2048
+peak memory: 4961.0259MB, time_per_iter: 323.8340ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 2048
+peak memory: 4673.5049MB, time_per_iter: 329.6241ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 2048
+peak memory: 4403.6255MB, time_per_iter: 442.9408ms
+=======================================================
+Dataset: Model-FlashTT Meta-480 Local Batch Size: 8192
+peak memory: 3103.5171MB, time_per_iter: 214.8531ms
+Dataset: Model-EcoRec Meta-480 Local Batch Size: 8192
+peak memory: 5103.7212MB, time_per_iter: 304.7202ms
+Dataset: Model-ELRec Meta-480 Local Batch Size: 8192
+peak memory: 4554.6445MB, time_per_iter: 480.7009ms
+Dataset: Model-FBTT Meta-480 Local Batch Size: 8192
+peak memory: 4054.6611MB, time_per_iter: 868.5487ms
+=======================================================
+Dataset: Model-FlashTT Meta-480 Local Batch Size: 4096
+peak memory: 2416.0071MB, time_per_iter: 146.3175ms
+Dataset: Model-EcoRec Meta-480 Local Batch Size: 4096
+peak memory: 3446.2256MB, time_per_iter: 223.6761ms
+Dataset: Model-ELRec Meta-480 Local Batch Size: 4096
+peak memory: 3156.3137MB, time_per_iter: 266.1617ms
+Dataset: Model-FBTT Meta-480 Local Batch Size: 4096
+peak memory: 2900.2324MB, time_per_iter: 432.9141ms
+=======================================================
+Dataset: Model-FlashTT Meta-480 Local Batch Size: 2048
+peak memory: 2073.3647MB, time_per_iter: 114.4614ms
+Dataset: Model-EcoRec Meta-480 Local Batch Size: 2048
+peak memory: 2573.0298MB, time_per_iter: 182.7487ms
+Dataset: Model-ELRec Meta-480 Local Batch Size: 2048
+peak memory: 2437.8914MB, time_per_iter: 166.3910ms
+Dataset: Model-FBTT Meta-480 Local Batch Size: 2048
+peak memory: 2312.2671MB, time_per_iter: 218.1102ms
+=======================================================
+Dataset: Model-FlashTT Meta-240 Local Batch Size: 8192
+peak memory: 2242.9009MB, time_per_iter: 122.7767ms
+Dataset: Model-EcoRec Meta-240 Local Batch Size: 8192
+peak memory: 3939.3857MB, time_per_iter: 182.3701ms
+Dataset: Model-ELRec Meta-240 Local Batch Size: 8192
+peak memory: 3555.7764MB, time_per_iter: 382.8804ms
+Dataset: Model-FBTT Meta-240 Local Batch Size: 8192
+peak memory: 3059.4092MB, time_per_iter: 721.2079ms
+=======================================================
+Dataset: Model-FlashTT Meta-240 Local Batch Size: 4096
+peak memory: 1814.3384MB, time_per_iter: 87.0167ms
+Dataset: Model-EcoRec Meta-240 Local Batch Size: 4096
+peak memory: 2693.0789MB, time_per_iter: 134.2420ms
+Dataset: Model-ELRec Meta-240 Local Batch Size: 4096
+peak memory: 2489.8149MB, time_per_iter: 203.5739ms
+Dataset: Model-FBTT Meta-240 Local Batch Size: 4096
+peak memory: 2229.4316MB, time_per_iter: 360.5108ms
+=======================================================
+Dataset: Model-FlashTT Meta-240 Local Batch Size: 2048
+peak memory: 1598.4095MB, time_per_iter: 65.6878ms
+Dataset: Model-EcoRec Meta-240 Local Batch Size: 2048
+peak memory: 2024.1088MB, time_per_iter: 93.2971ms
+Dataset: Model-ELRec Meta-240 Local Batch Size: 2048
+peak memory: 1940.7999MB, time_per_iter: 113.8500ms
+Dataset: Model-FBTT Meta-240 Local Batch Size: 2048
+peak memory: 1804.7693MB, time_per_iter: 180.0891ms
+=======================================================

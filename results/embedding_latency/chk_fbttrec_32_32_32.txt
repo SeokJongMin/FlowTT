@@ -1,0 +1,1 @@
+fbttrec: Mode: inference, FWD time: 634.260 ms, Peak Memory: 1247.237 MB, Warmup Iter: 20, Measured Iter: 10

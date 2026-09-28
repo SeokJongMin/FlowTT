@@ -1,0 +1,9 @@
+[pytorch] ep00 test_auc=0.7201 test_ll=0.1250 best=0.7201
+[pytorch] ep01 test_auc=0.7394 test_ll=0.1253 best=0.7394
+[pytorch] ep02 test_auc=0.7050 test_ll=0.1422 best=0.7394
+[pytorch] ep03 test_auc=0.6944 test_ll=0.1533 best=0.7394
+[pytorch] ep04 test_auc=0.6864 test_ll=0.1657 best=0.7394
+[pytorch] ep05 test_auc=0.6779 test_ll=0.1759 best=0.7394
+[pytorch] ep06 test_auc=0.6746 test_ll=0.1906 best=0.7394
+early stop at ep6
+terabyte_subset.npz | pytorch | dim=32 tt=32,32 | best_test_auc=0.7394 @ep1 | train_time=45.4s | peak=18161.9MB

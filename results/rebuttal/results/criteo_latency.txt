@@ -1,0 +1,4 @@
+[criteo] fbttrec | n_feat=26 bs=8192 d32 r32,32 | emb_only=4.236ms full_fwd=4.559ms emb_frac=92.9% train_step=40.953ms peak=447.8MB
+[criteo] elrec | n_feat=26 bs=8192 d32 r32,32 | emb_only=8.746ms full_fwd=9.397ms emb_frac=93.1% train_step=38.617ms peak=174.9MB
+[criteo] ecorec | n_feat=26 bs=8192 d32 r32,32 | emb_only=15.664ms full_fwd=16.464ms emb_frac=95.1% train_step=41.670ms peak=171.7MB
+[criteo] flowtt | n_feat=26 bs=8192 d32 r32,32 | emb_only=11.414ms full_fwd=11.997ms emb_frac=95.1% train_step=34.989ms peak=167.9MB

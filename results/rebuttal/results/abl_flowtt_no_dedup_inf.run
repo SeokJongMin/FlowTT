@@ -1,0 +1,14 @@
+[data] n_movies=59047 batch_users=8192 total_idx=860989 avg_bag=105.1
+Updated LD_LIBRARY_PATH for child processes: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+'flowtt_no_dedup_32_32_32' 모듈을 찾는 데 실패했습니다. 빌드를 시도합니다.
+(원인: No module named 'flowtt_no_dedup_32_32_32')
+--- 1. 32_32_32 버전 빌드 시작 ---
+실행 명령어: /home/sjm/anaconda3/envs/ttrec/bin/python /home/sjm/ttrec/custom_dlrm/embedding_kernels/flowtt_no_dedup/setup.py build_ext --build-lib /home/sjm/ttrec/custom_dlrm/embedding_kernels/flowtt_no_dedup/build_32_32_32
+환경 변수: BUILD_VERSION=32_32_32
+작업 디렉토리(cwd): /home/sjm/ttrec/custom_dlrm/embedding_kernels/flowtt_no_dedup
+빌드 완료. 임포트 캐시를 무효화합니다.
+성공적으로 임포트 (빌드 후): <module 'flowtt_no_dedup_32_32_32' from '/home/sjm/ttrec/custom_dlrm/embedding_kernels/flowtt_no_dedup/build_32_32_32/flowtt_no_dedup_32_32_32.cpython-312-x86_64-linux-gnu.so'>
+[Device 0] L2 Persisting Limit set to 0.000976562 MB
+[Device 0] Forward Block Dim: 224, Forward Grid Dim: 420
+[Device 0] Backward Block Dim: 256, Backward Grid Dim: 336
+flowtt_no_dedup | inf | n_movies=59047 avg_bag=105 | time=2.520ms peak=39.7MB

@@ -1,0 +1,1 @@
+ecorec: Mode: training, Train step time: 6004.063 ms, Peak Memory: 12438.971 MB, Warmup Iter: 20, Measured Iter: 10

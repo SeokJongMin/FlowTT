@@ -1,0 +1,1 @@
+[tb_bs8192] ecorec | n_feat=26 bs=8192 d32 r32,32 | emb_only=22.603ms full_fwd=22.988ms emb_frac=98.3% train_step=42.858ms peak=177.7MB

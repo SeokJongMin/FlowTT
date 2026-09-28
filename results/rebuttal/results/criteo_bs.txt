@@ -1,0 +1,8 @@
+[criteo_bs16384] fbttrec | n_feat=26 bs=16384 d32 r32,32 | emb_only=6.348ms full_fwd=8.528ms emb_frac=74.4% train_step=77.379ms peak=498.4MB
+[criteo_bs32768] fbttrec | n_feat=26 bs=32768 d32 r32,32 | emb_only=12.604ms full_fwd=16.672ms emb_frac=75.6% train_step=151.639ms peak=601.4MB
+[criteo_bs16384] flowtt | n_feat=26 bs=16384 d32 r32,32 | emb_only=14.427ms full_fwd=16.184ms emb_frac=89.1% train_step=36.099ms peak=289.5MB
+[criteo_bs32768] flowtt | n_feat=26 bs=32768 d32 r32,32 | emb_only=15.547ms full_fwd=19.175ms emb_frac=81.1% train_step=51.244ms peak=472.1MB
+[criteo_bs16384] elrec | n_feat=26 bs=16384 d32 r32,32 | emb_only=9.706ms full_fwd=11.195ms emb_frac=86.7% train_step=34.857ms peak=294.5MB
+[criteo_bs16384] ecorec | n_feat=26 bs=16384 d32 r32,32 | emb_only=15.700ms full_fwd=17.235ms emb_frac=91.1% train_step=40.320ms peak=297.6MB
+[criteo_bs32768] elrec | n_feat=26 bs=32768 d32 r32,32 | emb_only=12.397ms full_fwd=16.137ms emb_frac=76.8% train_step=49.865ms peak=521.9MB
+[criteo_bs32768] ecorec | n_feat=26 bs=32768 d32 r32,32 | emb_only=15.401ms full_fwd=18.821ms emb_frac=81.8% train_step=43.427ms peak=489.4MB

@@ -1,0 +1,37 @@
+============Starting Profiling============
+============ Feature num: 788, Batch size: 32768 ================
+flowtt_no_dedup: Mode: inference, FWD time: 1279.689 ms, Peak Memory: 10195.135 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 1122.279 ms, Peak Memory: 7173.057 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 1078.375 ms, Peak Memory: 7173.057 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 788, Batch size: 16384 ================
+flowtt_no_dedup: Mode: inference, FWD time: 835.370 ms, Peak Memory: 5768.161 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 785.355 ms, Peak Memory: 4232.079 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 820.043 ms, Peak Memory: 4232.079 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 788, Batch size: 8192 ================
+flowtt_no_dedup: Mode: inference, FWD time: 627.581 ms, Peak Memory: 3504.639 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 657.179 ms, Peak Memory: 2757.216 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 740.128 ms, Peak Memory: 2757.216 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 240, Batch size: 32768 ================
+flowtt_no_dedup: Mode: inference, FWD time: 530.798 ms, Peak Memory: 3945.172 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 340.543 ms, Peak Memory: 3046.396 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 353.096 ms, Peak Memory: 3046.396 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 240, Batch size: 16384 ================
+flowtt_no_dedup: Mode: inference, FWD time: 331.794 ms, Peak Memory: 2309.303 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 266.987 ms, Peak Memory: 1843.275 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 258.488 ms, Peak Memory: 1843.275 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 240, Batch size: 8192 ================
+flowtt_no_dedup: Mode: inference, FWD time: 221.223 ms, Peak Memory: 1463.842 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 216.076 ms, Peak Memory: 1241.842 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 240.854 ms, Peak Memory: 1241.842 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 480, Batch size: 32768 ================
+flowtt_no_dedup: Mode: inference, FWD time: 689.871 ms, Peak Memory: 5627.152 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 536.737 ms, Peak Memory: 3825.178 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 572.636 ms, Peak Memory: 3825.178 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 480, Batch size: 16384 ================
+flowtt_no_dedup: Mode: inference, FWD time: 476.345 ms, Peak Memory: 3280.535 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 412.544 ms, Peak Memory: 2365.508 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 494.089 ms, Peak Memory: 2365.508 MB, Warmup Iter: 10, Measured Iter: 10
+============ Feature num: 480, Batch size: 8192 ================
+flowtt_no_dedup: Mode: inference, FWD time: 339.186 ms, Peak Memory: 2073.126 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt_unique_only: Mode: inference, FWD time: 367.404 ms, Peak Memory: 1628.792 MB, Warmup Iter: 10, Measured Iter: 10
+flowtt: Mode: inference, FWD time: 419.551 ms, Peak Memory: 1628.792 MB, Warmup Iter: 10, Measured Iter: 10

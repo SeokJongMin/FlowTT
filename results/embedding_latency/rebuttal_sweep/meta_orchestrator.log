@@ -1,0 +1,4 @@
+Total jobs: 48  warmup=20
+[gpu0] exp1_flowtt_meta788_d16_r32_32_inf exit=0 :: flowtt: Mode: inference, FWD time: 596.939 ms, Peak Memory: 2143.713 MB, Warmup Iter: 20, Measured Iter: 10
+[gpu2] exp1_flowtt_meta788_d32_r8_8_inf exit=0 :: flowtt: Mode: inference, FWD time: 588.341 ms, Peak Memory: 1559.637 MB, Warmup Iter: 20, Measured Iter: 10
+[gpu3] exp1_flowtt_meta788_d32_r8_8_train exit=0 :: flowtt: Mode: training, Train step time: 1389.845 ms, Peak Memory: 1646.283 MB, Warmup Iter: 20, Measured Iter: 10

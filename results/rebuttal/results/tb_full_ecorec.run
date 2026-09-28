@@ -1,0 +1,6 @@
+[data] loaded day_0_reordered.npz rows=195841983
+[data] total rows=195841983 pos_rate=0.0321
+[ecorec] ep00 test_auc=0.7344 test_ll=0.1298 best=0.7344
+[ecorec] ep01 test_auc=0.7362 test_ll=0.1296 best=0.7362
+[ecorec] ep02 test_auc=0.7375 test_ll=0.1294 best=0.7375
+day_0_reordered.npzx1days | ecorec | dim=32 tt=32,32 | nrows=195841983 | best_test_auc=0.7375 @ep2 | train_time=2635.0s | peak=169.1MB

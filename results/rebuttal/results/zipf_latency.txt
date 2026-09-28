@@ -1,0 +1,4 @@
+zipf-1.1 | flowtt inf | nfeat=20 card=32768 batch=8192 | dup_reuse=0.791 avg_group=3.20 | total_fwd=10.799ms per_feat=0.5399ms
+zipf-1.5 | flowtt inf | nfeat=20 card=32768 batch=8192 | dup_reuse=0.934 avg_group=3.65 | total_fwd=9.095ms per_feat=0.4548ms
+zipf-2.0 | flowtt inf | nfeat=20 card=32768 batch=8192 | dup_reuse=0.985 avg_group=5.67 | total_fwd=8.540ms per_feat=0.4270ms
+zipf-3.0 | flowtt inf | nfeat=20 card=32768 batch=8192 | dup_reuse=0.997 avg_group=9.82 | total_fwd=9.045ms per_feat=0.4523ms

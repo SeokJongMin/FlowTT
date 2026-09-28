@@ -1,0 +1,13 @@
+=== Tab.R3: single-GPU Meta-788 e2e (num-workers=32, iters=24, warmup=15) ===
+flowtt :: Time per Iteration: 976.6401ms
+ecorec :: Time per Iteration: 1165.9774ms
+elrec :: Time per Iteration: 1338.1924ms
+fbttrec :: Time per Iteration: 2007.9130ms
+=== Tab.R4: 4-GPU tw pipeline Meta-788 (num-workers=16, iters=8, warmup=5, micro=4) ===
+flowtt/tw :: Time per Iteration: 1140.7635ms
+grep: slogs/rebuttal/remeasure/r4_ecorec.txt: No such file or directory
+ecorec/tw :: 
+elrec/tw :: Time per Iteration: 1673.7234ms
+grep: slogs/rebuttal/remeasure/r4_fbttrec.txt: No such file or directory
+fbttrec/tw :: 
+REMEASURE COMPLETE

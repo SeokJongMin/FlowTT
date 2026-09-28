@@ -1,0 +1,45 @@
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+W0620 03:21:17.868000 163819 site-packages/torch/distributed/run.py:774] 
+W0620 03:21:17.868000 163819 site-packages/torch/distributed/run.py:774] *****************************************
+W0620 03:21:17.868000 163819 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0620 03:21:17.868000 163819 site-packages/torch/distributed/run.py:774] *****************************************
+GPUs available: 4
+Starting Training...
+Train Dataset (TTRec) Ready
+Train Dataloader (TTRec) Ready
+Training (Epoch [1/1]):   0%|          | 0/8 [00:00<?, ?batch/s]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]):  12%|█▎        | 1/8 [03:25<23:55, 205.12s/batch]Training (Epoch [1/1]):  25%|██▌       | 2/8 [03:26<08:33, 85.50s/batch] Training (Epoch [1/1]):  38%|███▊      | 3/8 [03:28<03:55, 47.18s/batch]Training (Epoch [1/1]):  50%|█████     | 4/8 [03:30<01:57, 29.25s/batch]Training (Epoch [1/1]):  62%|██████▎   | 5/8 [03:31<00:57, 19.28s/batch]Training (Epoch [1/1]):  75%|███████▌  | 6/8 [03:33<00:26, 13.27s/batch]Training (Epoch [1/1]):  88%|████████▊ | 7/8 [03:35<00:09,  9.45s/batch]Training (Epoch [1/1]): 100%|██████████| 8/8 [03:36<00:00,  6.95s/batch]/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Training (Epoch [1/1]): 100%|██████████| 8/8 [03:36<00:00, 27.08s/batch]
+
+Epoch [1/1], Loss: 44.3035, AUC: 0.4997, Precision: 0.0613, Recall: 0.1250, F1: 0.0822
+/home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Rank: 2, Baseline Allocated Memory: 935.6514MB, Peak Allocated Memory: 4560.3252MB, Peak Reserved Memory: 5662.0000MB, Peak Delta From Baseline: 3624.6738MB, Time per Iteration: 1683.0883ms
+Rank: 3, Baseline Allocated Memory: 911.9126MB, Peak Allocated Memory: 4427.9424MB, Peak Reserved Memory: 5562.0000MB, Peak Delta From Baseline: 3516.0298MB, Time per Iteration: 1683.1107ms
+Rank: 1, Baseline Allocated Memory: 878.0200MB, Peak Allocated Memory: 4351.7173MB, Peak Reserved Memory: 5524.0000MB, Peak Delta From Baseline: 3473.6973MB, Time per Iteration: 1683.0865ms
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-0415.qdstrm'
+[1/1] [0%                          ] tw_ecorec_tw.nsys-repProcessing events...
+[1/1] [0%                          ] tw_ecorec_tw.nsys-rep[1/1] [0%                          ] tw_ecorec_tw.nsys-rep[1/1] [5%                          ] tw_ecorec_tw.nsys-rep[1/1] [6%                          ] tw_ecorec_tw.nsys-rep[1/1] [7%                          ] tw_ecorec_tw.nsys-rep[1/1] [8%                          ] tw_ecorec_tw.nsys-rep[1/1] [9%                          ] tw_ecorec_tw.nsys-rep[1/1] [10%                         ] tw_ecorec_tw.nsys-rep[1/1] [11%                         ] tw_ecorec_tw.nsys-rep[1/1] [12%                         ] tw_ecorec_tw.nsys-rep[1/1] [13%                         ] tw_ecorec_tw.nsys-rep[1/1] [14%                         ] tw_ecorec_tw.nsys-rep[1/1] [=15%                        ] tw_ecorec_tw.nsys-rep[1/1] [=16%                        ] tw_ecorec_tw.nsys-rep[1/1] [=17%                        ] tw_ecorec_tw.nsys-rep[1/1] [==18%                       ] tw_ecorec_tw.nsys-rep[1/1] [==19%                       ] tw_ecorec_tw.nsys-rep[1/1] [==20%                       ] tw_ecorec_tw.nsys-rep[1/1] [==21%                       ] tw_ecorec_tw.nsys-rep[1/1] [===22%                      ] tw_ecorec_tw.nsys-rep[1/1] [===23%                      ] tw_ecorec_tw.nsys-rep[1/1] [===24%                      ] tw_ecorec_tw.nsys-rep[1/1] [====25%                     ] tw_ecorec_tw.nsys-rep[1/1] [====26%                     ] tw_ecorec_tw.nsys-rep[1/1] [====27%                     ] tw_ecorec_tw.nsys-rep[1/1] [====28%                     ] tw_ecorec_tw.nsys-rep[1/1] [=====29%                    ] tw_ecorec_tw.nsys-rep[1/1] [=====30%                    ] tw_ecorec_tw.nsys-rep[1/1] [=====31%                    ] tw_ecorec_tw.nsys-rep[1/1] [=====32%                    ] tw_ecorec_tw.nsys-rep[1/1] [======33%                   ] tw_ecorec_tw.nsys-rep[1/1] [======34%                   ] tw_ecorec_tw.nsys-rep[1/1] [======35%                   ] tw_ecorec_tw.nsys-rep[1/1] [=======36%                  ] tw_ecorec_tw.nsys-rep[1/1] [=======37%                  ] tw_ecorec_tw.nsys-rep[1/1] [=======38%                  ] tw_ecorec_tw.nsys-rep[1/1] [=======39%                  ] tw_ecorec_tw.nsys-rep[1/1] [========40%                 ] tw_ecorec_tw.nsys-rep[1/1] [========41%                 ] tw_ecorec_tw.nsys-rep[1/1] [========42%                 ] tw_ecorec_tw.nsys-rep[1/1] [=========43%                ] tw_ecorec_tw.nsys-rep[1/1] [=========44%                ] tw_ecorec_tw.nsys-rep[1/1] [=========45%                ] tw_ecorec_tw.nsys-rep[1/1] [=========46%                ] tw_ecorec_tw.nsys-rep[1/1] [==========47%               ] tw_ecorec_tw.nsys-rep[1/1] [==========48%               ] tw_ecorec_tw.nsys-rep[1/1] [==========49%               ] tw_ecorec_tw.nsys-rep[1/1] [===========50%              ] tw_ecorec_tw.nsys-rep[1/1] [===========51%              ] tw_ecorec_tw.nsys-rep[1/1] [===========52%              ] tw_ecorec_tw.nsys-rep[1/1] [===========53%              ] tw_ecorec_tw.nsys-rep[1/1] [============54%             ] tw_ecorec_tw.nsys-rep[1/1] [============55%             ] tw_ecorec_tw.nsys-rep[1/1] [============56%             ] tw_ecorec_tw.nsys-rep[1/1] [============57%             ] tw_ecorec_tw.nsys-rep[1/1] [=============58%            ] tw_ecorec_tw.nsys-rep[1/1] [=============59%            ] tw_ecorec_tw.nsys-rep[1/1] [=============60%            ] tw_ecorec_tw.nsys-rep[1/1] [==============61%           ] tw_ecorec_tw.nsys-rep[1/1] [==============62%           ] tw_ecorec_tw.nsys-rep[1/1] [==============63%           ] tw_ecorec_tw.nsys-rep[1/1] [==============64%           ] tw_ecorec_tw.nsys-rep[1/1] [===============65%          ] tw_ecorec_tw.nsys-rep[1/1] [===============66%          ] tw_ecorec_tw.nsys-rep[1/1] [===============67%          ] tw_ecorec_tw.nsys-rep[1/1] [================68%         ] tw_ecorec_tw.nsys-rep[1/1] [================69%         ] tw_ecorec_tw.nsys-rep[1/1] [================70%         ] tw_ecorec_tw.nsys-rep[1/1] [================71%         ] tw_ecorec_tw.nsys-rep[1/1] [==================75%       ] tw_ecorec_tw.nsys-rep[1/1] [========================100%] tw_ecorec_tw.nsys-rep[1/1] [========================100%] tw_ecorec_tw.nsys-rep
+Training complete.
+Rank: 0, Baseline Allocated Memory: 920.9229MB, Peak Allocated Memory: 4657.6299MB, Peak Reserved Memory: 7140.0000MB, Peak Delta From Baseline: 3736.7070MB, Time per Iteration: 1687.8083ms
+Generated:
+    /home/sjm/ttrec/custom_dlrm/slogs/rebuttal/prof/tw_ecorec_tw.nsys-rep

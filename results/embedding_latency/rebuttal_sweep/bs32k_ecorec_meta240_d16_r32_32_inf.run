@@ -1,0 +1,3 @@
+Test Dataset (TTRec) Ready
+Test Dataloader (TTRec) Ready
+ecorec: Mode: inference, FWD time: 422.868 ms, Peak Memory: 2747.174 MB, Warmup Iter: 20, Measured Iter: 10

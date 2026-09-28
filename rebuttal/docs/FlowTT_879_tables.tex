@@ -1,0 +1,118 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{array}
+\renewcommand{\arraystretch}{1.25}
+\begin{document}
+\section*{FlowTT (\#879) --- Author Response: Supplementary Tables}
+\noindent\textit{RTX A6000, dim 32, rank 32, batch 8192 unless noted (Table 8 = RTX 4090).}
+
+\begin{table}[h!]\centering\small
+\caption{\textbf{Table 1.} FlowTT speedup over the best baseline ($\times$) across embedding dim $\times$ TT-rank, Meta-240.}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{} & \textbf{d16,r32} & \textbf{d32,r8} & \textbf{d32,r16} & \textbf{d32,r32} & \textbf{d32,r64} & \textbf{d64,r32} \\
+\midrule
+inference & 1.06$\times$ & 1.16$\times$ & 1.25$\times$ & 1.37$\times$ & 0.60$\times$ & 1.56$\times$ \\
+training & 1.86$\times$ & 2.46$\times$ & 2.16$\times$ & 1.58$\times$ & 0.65$\times$ & 1.82$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]\centering\small
+\caption{\textbf{Table 2.} Prefix-sharing statistics on full datasets (batch 8192).}
+\begin{tabular}{lccc}
+\toprule
+\textbf{dataset (vocab)} & \textbf{reuse ratio (1-U/N)} & \textbf{avg prefix-group} & \textbf{prefix-saving} \\
+\midrule
+Meta-240 (synthetic) & 0.51 & 1.17 & 0.58 \\
+Meta-480 (synthetic) & 0.65 & 1.19 & 0.71 \\
+Meta-788 (synthetic) & 0.68 & 1.24 & 0.74 \\
+MovieLens (59k) & 0.98 & 28.0 & 0.96 \\
+Video\_Games (137k) & 0.48 & 11.1 & 0.89 \\
+Amazon CDs (702k) & 0.22 & 13.6 & 0.89 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]\centering\small
+\caption{\textbf{Table 3.} Single-GPU end-to-end DLRM training latency per iteration, Meta-788.}
+\begin{tabular}{lcc}
+\toprule
+\textbf{method} & \textbf{end-to-end / iter} & \textbf{vs FlowTT} \\
+\midrule
+FlowTT & \textbf{977 ms} & - \\
+EcoRec & 1166 ms & 1.19$\times$ \\
+EL-Rec & 1338 ms & 1.37$\times$ \\
+FBTT & 2008 ms & 2.06$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]\centering\small
+\caption{\textbf{Table 4.} 4-GPU end-to-end DLRM training latency per iteration, table-wise overlap pipeline.}
+\begin{tabular}{lcc}
+\toprule
+\textbf{method} & \textbf{tw-pipeline iter wall} & \textbf{vs FlowTT} \\
+\midrule
+FlowTT & \textbf{1141 ms} & - \\
+EcoRec & 1392 ms & 1.22$\times$ \\
+EL-Rec & 1674 ms & 1.47$\times$ \\
+FBTT & 2450 ms & 2.15$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]\centering\small
+\caption{\textbf{Table 5.} Embedding inference / training latency (ms) on full real traces.}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{dataset (vocab, bag)} & \textbf{FlowTT inf/train} & \textbf{EcoRec inf/train} & \textbf{EL-Rec inf/train} & \textbf{FT/Eco inf$\cdot$train} \\
+\midrule
+Amazon CDs (702k, 3.6) & 0.64 / 2.67 & 0.88 / 5.38 & 0.60 / 4.40 & 1.38$\times$ / 2.02$\times$ \\
+Video\_Games (137k, 2.2) & 0.57 / 1.33 & 0.62 / 3.86 & 0.43 / 2.85 & 1.09$\times$ / 2.89$\times$ \\
+MovieLens (59k, 154) & 3.98 / 11.59 & 2.43 / 8.90 & 12.11 / 17.27 & 0.61$\times$ / 0.77$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]\centering\small
+\caption{\textbf{Table 6.} Test AUC on real Criteo: dense vs TT, and FlowTT vs reference TT, with embedding-parameter memory.}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{setting} & \textbf{FlowTT} & \textbf{ref. TT} & \textbf{dense} & \textbf{dense-TT} & \textbf{emb params TT / dense} \\
+\midrule
+Criteo Kaggle (10.1M) & 0.7496 & 0.7501 & 0.7687 & 0.019 & 21.8 MB / 4.32 GB (198$\times$) \\
+Criteo Terabyte (20.6M, full) & 0.7379 & 0.7375 & 0.7913 & 0.053 & 28.1 MB / 9.03 GB (321$\times$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]\centering\small
+\caption{\textbf{Table 7.} End-to-end DLRM training latency per iteration on three full real traces.}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{dataset (vocab, bag)} & \textbf{FlowTT e2e} & \textbf{EcoRec} & \textbf{EL-Rec} & \textbf{emb\% step} & \textbf{FT/Eco} \\
+\midrule
+Amazon CDs (702k, 3.7) & 10.6 ms & 13.1 ms & 10.4 ms & 17\% & 1.23$\times$ \\
+Video\_Games (137k, 2.6) & 10.4 ms & 11.3 ms & 10.1 ms & 16\% & 1.09$\times$ \\
+MovieLens (59k, 148) & 11.8 ms & 11.9 ms & 17.6 ms & 70\% & 1.00$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]\centering\small
+\caption{\textbf{Table 8.} Cross-architecture embedding inference / training latency (ms), RTX 4090.}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{dataset (vocab, bag)} & \textbf{FlowTT inf/train} & \textbf{EcoRec inf/train} & \textbf{EL-Rec inf/train} & \textbf{FT/Eco inf$\cdot$train} \\
+\midrule
+Amazon CDs (702k, 3.6) & 0.48 / 1.62 & 0.67 / 2.71 & 0.41 / 2.78 & 1.39$\times$ / 1.67$\times$ \\
+Video\_Games (137k, 2.2) & 0.45 / 1.40 & 0.50 / 2.30 & 0.31 / 1.79 & 1.12$\times$ / 1.64$\times$ \\
+MovieLens (59k, 154) & 1.55 / 5.04 & 1.32 / 5.15 & 6.42 / 10.27 & 0.85$\times$ / 1.02$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}

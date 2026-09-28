@@ -1,0 +1,12 @@
+[data] using 2000000/45840617 rows
+[ecorec] ep00 test_auc=0.7369 test_ll=0.4941 best=0.7369
+[ecorec] ep01 test_auc=0.7410 test_ll=0.4915 best=0.7410
+[ecorec] ep02 test_auc=0.7422 test_ll=0.4907 best=0.7422
+[ecorec] ep03 test_auc=0.7439 test_ll=0.4895 best=0.7439
+[ecorec] ep04 test_auc=0.7447 test_ll=0.4906 best=0.7447
+[ecorec] ep05 test_auc=0.7461 test_ll=0.4882 best=0.7461
+[ecorec] ep06 test_auc=0.7464 test_ll=0.4875 best=0.7464
+[ecorec] ep07 test_auc=0.7477 test_ll=0.4867 best=0.7477
+[ecorec] ep08 test_auc=0.7485 test_ll=0.4873 best=0.7485
+[ecorec] ep09 test_auc=0.7489 test_ll=0.4857 best=0.7489
+kaggleAdDisplayChallenge_processed.npz | ecorec | dim=32 tt=8,8 | nrows=2000000 | best_test_auc=0.7489 @ep9 | train_time=147.2s | peak=114.2MB

@@ -1,0 +1,8 @@
+fbttrec | inf | n_movies=137249 avg_bag=17 | time=2.629ms peak=37.2MB
+elrec | inf | n_movies=137249 avg_bag=17 | time=1.391ms peak=38.8MB
+ecorec | inf | n_movies=137249 avg_bag=17 | time=1.230ms peak=23.4MB
+flowtt | inf | n_movies=137249 avg_bag=17 | time=0.795ms peak=6.2MB
+ecorec | train | n_movies=137249 avg_bag=17 | time=4.170ms peak=85.1MB
+elrec | train | n_movies=137249 avg_bag=17 | time=6.817ms peak=627.7MB
+fbttrec | train | n_movies=137249 avg_bag=17 | time=22.906ms peak=375.2MB
+flowtt | train | n_movies=137249 avg_bag=17 | time=1.856ms peak=59.3MB

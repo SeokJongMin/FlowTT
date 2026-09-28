@@ -1,0 +1,1 @@
+[criteo] elrec | n_feat=26 bs=8192 d32 r32,32 | emb_only=8.746ms full_fwd=9.397ms emb_frac=93.1% train_step=38.617ms peak=174.9MB

@@ -1,0 +1,7 @@
+[data] using 2000000/45840617 rows
+[ecorec] ep00 test_auc=0.7356 test_ll=0.4952 best=0.7356
+[ecorec] ep01 test_auc=0.7398 test_ll=0.4920 best=0.7398
+[ecorec] ep02 test_auc=0.7425 test_ll=0.4902 best=0.7425
+[ecorec] ep03 test_auc=0.7445 test_ll=0.4890 best=0.7445
+[ecorec] ep04 test_auc=0.7454 test_ll=0.4900 best=0.7454
+kaggleAdDisplayChallenge_processed.npz | ecorec | dim=32 tt=32,32 | best_test_auc=0.7454 @ep4 | train_time=49.5s | peak=670.8MB

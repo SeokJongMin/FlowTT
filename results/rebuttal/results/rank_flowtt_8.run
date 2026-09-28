@@ -1,0 +1,18 @@
+[data] using 2000000/45840617 rows
+Updated LD_LIBRARY_PATH to include: /home/sjm/anaconda3/envs/ttrec/lib/python3.12/site-packages/torch/lib
+Re-executing script with updated environment...
+[Device 0] L2 Persisting Limit set to 0 MB
+[Device 0] Forward Block Dim: 64, Forward Grid Dim: 1344
+[Device 0] Backward Block Dim: 64, Backward Grid Dim: 1344
+[data] using 2000000/45840617 rows
+[flowtt] ep00 test_auc=0.7365 test_ll=0.4952 best=0.7365
+[flowtt] ep01 test_auc=0.7400 test_ll=0.4925 best=0.7400
+[flowtt] ep02 test_auc=0.7443 test_ll=0.4909 best=0.7443
+[flowtt] ep03 test_auc=0.7459 test_ll=0.4880 best=0.7459
+[flowtt] ep04 test_auc=0.7467 test_ll=0.4875 best=0.7467
+[flowtt] ep05 test_auc=0.7474 test_ll=0.4877 best=0.7474
+[flowtt] ep06 test_auc=0.7475 test_ll=0.4898 best=0.7474
+[flowtt] ep07 test_auc=0.7483 test_ll=0.4884 best=0.7483
+[flowtt] ep08 test_auc=0.7490 test_ll=0.4900 best=0.7490
+[flowtt] ep09 test_auc=0.7500 test_ll=0.4853 best=0.7500
+kaggleAdDisplayChallenge_processed.npz | flowtt | dim=32 tt=8,8 | nrows=2000000 | best_test_auc=0.7500 @ep9 | train_time=108.7s | peak=110.4MB

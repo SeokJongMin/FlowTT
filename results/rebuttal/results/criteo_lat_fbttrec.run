@@ -1,0 +1,1 @@
+[criteo] fbttrec | n_feat=26 bs=8192 d32 r32,32 | emb_only=4.236ms full_fwd=4.559ms emb_frac=92.9% train_step=40.953ms peak=447.8MB

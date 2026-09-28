@@ -1,0 +1,37 @@
+=======================================================
+Dataset: Model-FlashTT Meta-788 Local Batch Size: 8192
+peak memory: 5775.8652MB, time_per_iter: 431.7518ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 8192
+peak memory: 10082.9180MB, time_per_iter: 545.8668ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 8192
+peak memory: 8948.8887MB, time_per_iter: 974.9923ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 8192
+peak memory: 7879.5664MB, time_per_iter: 1777.7632ms
+=======================================================
+Dataset: Model-FlashTT Meta-788 Local Batch Size: 4096
+peak memory: 4517.1821MB, time_per_iter: 333.9448ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 4096
+peak memory: 6689.2051MB, time_per_iter: 411.1542ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 4096
+peak memory: 6106.3315MB, time_per_iter: 525.8080ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 4096
+peak memory: 5566.2871MB, time_per_iter: 884.1611ms
+=======================================================
+Dataset: Model-FlashTT Meta-788 Local Batch Size: 2048
+peak memory: 3885.6079MB, time_per_iter: 246.4310ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 2048
+peak memory: 4961.0259MB, time_per_iter: 308.5359ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 2048
+peak memory: 4673.5049MB, time_per_iter: 324.1730ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 2048
+peak memory: 4403.6255MB, time_per_iter: 443.2802ms
+=======================================================
+Dataset: Model-FlashTT Meta-788 Local Batch Size: 1024
+peak memory: 3570.3174MB, time_per_iter: 244.6870ms
+Dataset: Model-EcoRec Meta-788 Local Batch Size: 1024
+peak memory: 4107.2007MB, time_per_iter: 291.3642ms
+Dataset: Model-ELRec Meta-788 Local Batch Size: 1024
+peak memory: 3966.6797MB, time_per_iter: 223.2922ms
+Dataset: Model-FBTT Meta-788 Local Batch Size: 1024
+peak memory: 3831.9297MB, time_per_iter: 223.7080ms
+=======================================================

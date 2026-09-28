@@ -1,0 +1,2 @@
+[data] n_movies=59047 batch_users=8192 total_idx=860989 avg_bag=105.1
+fbttrec | inf | n_movies=59047 avg_bag=105 | time=15.371ms peak=56.2MB

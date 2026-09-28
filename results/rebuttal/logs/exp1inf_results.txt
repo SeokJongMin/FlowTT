@@ -1,0 +1,4 @@
+flowtt exit=0 wall=415s :: Time per Iteration: 481.9778ms
+ecorec exit=0 wall=440s :: Time per Iteration: 614.3500ms
+elrec exit=0 wall=364s :: Time per Iteration: 372.7846ms
+fbttrec exit=0 wall=331s :: Time per Iteration: 208.6640ms

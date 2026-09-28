@@ -1,0 +1,1 @@
+fbttrec | rows=45840617 bs=8192 workers=8 | e2e_step=108.730ms compute_only=41.260ms data_overhead=62.1% epoch~=608s peak=472.5MB

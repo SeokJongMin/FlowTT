@@ -1,0 +1,1 @@
+[tb_bs32768] elrec | n_feat=26 bs=32768 d32 r32,32 | emb_only=13.489ms full_fwd=16.097ms emb_frac=83.8% train_step=48.448ms peak=495.7MB

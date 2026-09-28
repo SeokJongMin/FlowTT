@@ -1,0 +1,8 @@
+[tb_bs8192] fbttrec | n_feat=26 bs=8192 d32 r32,32 | emb_only=6.642ms full_fwd=5.827ms emb_frac=114.0% train_step=40.752ms peak=454.4MB
+[tb_bs8192] elrec | n_feat=26 bs=8192 d32 r32,32 | emb_only=8.774ms full_fwd=9.713ms emb_frac=90.3% train_step=28.029ms peak=175.7MB
+[tb_bs8192] ecorec | n_feat=26 bs=8192 d32 r32,32 | emb_only=22.603ms full_fwd=22.988ms emb_frac=98.3% train_step=42.858ms peak=177.7MB
+[tb_bs8192] flowtt | n_feat=26 bs=8192 d32 r32,32 | emb_only=11.086ms full_fwd=11.946ms emb_frac=92.8% train_step=32.838ms peak=173.8MB
+[tb_bs32768] elrec | n_feat=26 bs=32768 d32 r32,32 | emb_only=13.489ms full_fwd=16.097ms emb_frac=83.8% train_step=48.448ms peak=495.7MB
+[tb_bs32768] ecorec | n_feat=26 bs=32768 d32 r32,32 | emb_only=17.837ms full_fwd=19.416ms emb_frac=91.9% train_step=41.604ms peak=495.6MB
+[tb_bs32768] fbttrec | n_feat=26 bs=32768 d32 r32,32 | emb_only=12.464ms full_fwd=16.417ms emb_frac=75.9% train_step=151.028ms peak=607.9MB
+[tb_bs32768] flowtt | n_feat=26 bs=32768 d32 r32,32 | emb_only=16.473ms full_fwd=20.222ms emb_frac=81.5% train_step=54.320ms peak=478.3MB

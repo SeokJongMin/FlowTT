@@ -1,0 +1,1 @@
+elrec: Mode: training, Train step time: 1568.912 ms, Peak Memory: 5356.469 MB, Warmup Iter: 20, Measured Iter: 10
