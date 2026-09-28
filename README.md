@@ -163,6 +163,34 @@ kept out of the repository; they exist only in the offline backup of the origina
 
 ---
 
+## Bug fixes (2026-09-29)
+
+The FlowTT backward pass shipped with the ICCAD '26 submission did **not** compute correct
+gradients; `test_backward.py` failed on every core gradient while the forward pass matched the
+reference. Five defects were found and fixed in `embedding_kernels/flowtt/` (and in the four ablation
+variants and `paper_bench/ecorec/flashtt/`, which share the same backward code):
+
+1. `cublasdx::copy` copies by *logical* index, so the transposed shared-memory views used as copy
+   destinations (`ping_pong_sB_T`, `tiled_sA_T`/`sA_T`, `sD_T`) scrambled the B/A/D operands of every
+   backward GEMM. The copies now target same-shape row-major views of the same memory.
+2. The gradient-aggregation bound was wrong when a prefix ended exactly at a sub-chunk boundary
+   (work chunk larger than the on-chip E buffer), dropping the whole next sub-chunk.
+3. The inter-block L2 checkpoint (`lock` / `save_unique_I12` / `intermediate_buffer`) had no
+   `__threadfence()` acquire/release pair.
+4. The work-stealing loops (forward and backward) rewrote the shared `s_unique_count` without a
+   barrier after the previous read, which corrupted long multi-chunk prefixes under GPU contention.
+5. `model.py` passed a non-contiguous `grad_output` (a `torch.cat`/`stack` view from the DLRM feature
+   interaction) to the kernel, which assumes a row stride of `embedding_dim`; it is now made contiguous.
+
+After the fixes `test_backward.py` passes (relative error ~1e-6 up to batch 65,536), the fused SGD update
+matches an autograd reference step for step, and FlowTT trains on Criteo Kaggle at the same accuracy as
+EcoRec (test AUC 0.762 vs 0.765 at TT lr 1.0, dense 0.791). Latency is unchanged: on the same GPU the
+patched kernel measures 1.38 / 1.18 / 1.31 ms (inference) and 5.63 / 4.26 / 4.62 ms (training) per table on
+Meta-240/480/788 at batch 32,768 versus 1.39 / 1.18 / 1.33 and 5.49 / 4.15 / 4.52 ms before the fix, i.e. the
+numbers reported in Table 2 still hold. Note that the accuracy experiments in `rebuttal/` were run before
+these fixes: in those runs the TT cores received a negligible update, so the reported AUCs reflect the
+MLPs only. Prebuilt `build_*/` directories from before the fix must be deleted so the kernel is rebuilt.
+
 ## Notes and known limitations
 
 - Kernel hard-wired to **3 TT cores**; 4+ cores need a kernel rewrite.

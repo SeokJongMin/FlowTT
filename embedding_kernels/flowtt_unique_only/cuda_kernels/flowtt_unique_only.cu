@@ -346,6 +346,7 @@ __global__ void tt_lookup_3d_forward_kernel(
     int32_t pp_D_flag = 0;
     auto ping_pong_sD_i = ping_pong_sD(0, cute::_, cute::_);
     while(true){
+      __syncthreads(); // [FIX-5] all threads must have consumed s_unique_count (and broken out) before thread 0 overwrites it for the next chunk/group
       if(threadIdx.x == 0){
         s_unique_count = atomicAdd(&atomic_counter_ptr[prefix_group_idx], bounded_prefix_chunk_size);
       }
@@ -635,6 +636,13 @@ tt_lookup_3d_backward_kernel(
   auto tiled_sA_T = cublasdx::make_tensor(cute::make_smem_ptr(a_smem_ptr), tiled_A_T_layout);
   auto sB_grad = cublasdx::make_tensor(cute::make_smem_ptr(b_smem_ptr), B_grad_layout);
   auto ping_pong_sB_T = cublasdx::make_tensor(cute::make_smem_ptr(b_smem_ptr), ping_pong_B_T_layout);
+  // [FIX-1] same-shape (row-major) views of the B / D smem buffers, used only as cublasdx::copy destinations.
+  // cublasdx::copy (cute::cooperative_copy) copies by *logical* index, so src/dst must share the same shape;
+  // the transposed (col-major) views above are then used by the GEMMs on the identical memory.
+  constexpr auto ping_pong_B_rm_layout = cute::make_layout(
+    cute::make_shape(cute::Int<2>{}, cute::Int<r1_p>{}, cute::Int<q2*r2>{}),
+    cute::LayoutRight{});
+  auto ping_pong_sB_rm = cublasdx::make_tensor(cute::make_smem_ptr(b_smem_ptr), ping_pong_B_rm_layout);
   
   auto sC_grad_1 = cublasdx::make_tensor(cute::make_smem_ptr(c_grad_smem_ptr), C_grad_1_layout);
   auto sC_grad_2 = cublasdx::make_tensor(cute::make_smem_ptr(c_grad_smem_ptr), C_grad_2_layout);
@@ -644,6 +652,7 @@ tt_lookup_3d_backward_kernel(
   
   auto sD_grad = cublasdx::make_tensor(cute::make_smem_ptr(d_grad_smem_ptr), D_grad_layout);
   auto sD_T = cublasdx::make_tensor(cute::make_smem_ptr(d_T_smem_ptr), D_T_layout);
+  auto sD_T_rm = cublasdx::make_tensor(cute::make_smem_ptr(d_T_smem_ptr), D_grad_layout); // [FIX-1] copy destination view
   
   auto sE_grad = cublasdx::make_tensor(cute::make_smem_ptr(e_grad_smem_ptr), sE_grad_layout);
 
@@ -685,6 +694,7 @@ tt_lookup_3d_backward_kernel(
     auto c_grad_frag = partitioner_4.make_accumulator_fragment();
     cublasdx::clear(c_grad_frag);
     while(true){
+      __syncthreads(); // [FIX-5] all threads must have consumed s_unique_count (and broken out) before thread 0 overwrites it for the next chunk/group
       if(threadIdx.x == 0){
         s_unique_count = atomicAdd(&atomic_counter_ptr[prefix_group_idx], bounded_prefix_chunk_size);
       }
@@ -710,6 +720,7 @@ tt_lookup_3d_backward_kernel(
         __syncthreads();
         int32_t lock = s_lock;
         if(lock==0){ //(load_unique_I12>0)
+          __threadfence(); // [FIX-3] acquire: order the checkpoint reads after the lock/flag reads
           int32_t load_unique_I12 = s_load_unique_I12;
           int32_t unique_I12_curr = __ldg(&unique_I12_ptr[unique_start_idx]);
           //s_load_unique_I12 = __ldcg(&save_unique_I12_ptr[prefix_group_idx]);
@@ -721,6 +732,8 @@ tt_lookup_3d_backward_kernel(
             auto gC_T = make_gC_T(intermediate_buffer_ptr, prefix_group_idx);
             cublasdx::copy<BLAS3, alignment_blas3::c>(sC_T_2, gC_T);
             cublasdx::copy_wait();
+            __threadfence(); // [FIX-3] release: checkpoint data visible device-wide before the flag
+            __syncthreads();
             if(threadIdx.x == 0){ 
               __stcg(&save_unique_I12_ptr[prefix_group_idx], unique_I12_prev);
             }
@@ -735,6 +748,8 @@ tt_lookup_3d_backward_kernel(
             cublasdx::copy<BLAS3, alignment_blas3::c>(gC_T, sC_T_2);
             cublasdx::copy_wait();
           }
+          __threadfence(); // [FIX-3] release before unlocking
+          __syncthreads();
           if(threadIdx.x == 0){ 
             __stcg(&lock_ptr[prefix_group_idx], 0);
           }
@@ -742,8 +757,6 @@ tt_lookup_3d_backward_kernel(
         }
       }
       
-      int32_t prefix_idx = __ldg(prefix_inverse_ptr + unique_start_idx) + 1;
-      int32_t unique_bound = unique_offsets_ptr[prefix_idx];
       for(int32_t unique_chunk_idx = unique_start_idx; unique_chunk_idx < unique_end_idx; unique_chunk_idx+=bw_e_smem_vec_num) {
         int32_t e_gmem_idx = unique_chunk_idx;
         int32_t e_gmem_start_offset = unique_chunk_idx;
@@ -765,11 +778,11 @@ tt_lookup_3d_backward_kernel(
               int pp_B_flag = 1;
               auto tiled_sA_grad_i = tiled_sA_grad(0,cute::_, cute::_);
               auto ping_pong_sB_T_i = ping_pong_sB_T(cute::_, cute::_,0);
-              cublasdx::copy<BLAS3, alignment_blas3::a>(gB(0, cute::_, cute::_), ping_pong_sB_T_i);
+              cublasdx::copy<BLAS3, alignment_blas3::a>(gB(0, cute::_, cute::_), ping_pong_sB_rm(0, cute::_, cute::_));
               #pragma unroll
               for (int pipe_stage_i = 1; pipe_stage_i < PIPE_STAGES; pipe_stage_i++) {
                 cublasdx::copy_wait();
-                cublasdx::copy<BLAS3, alignment_blas3::a>(gB(pipe_stage_i, cute::_, cute::_), ping_pong_sB_T(cute::_, cute::_,pp_B_flag));
+                cublasdx::copy<BLAS3, alignment_blas3::a>(gB(pipe_stage_i, cute::_, cute::_), ping_pong_sB_rm(pp_B_flag, cute::_, cute::_));
                 BLAS6().execute(1.0f, sC_grad_2, ping_pong_sB_T_i, 0.0f, tiled_sA_grad_i);
                 tiled_sA_grad_i = tiled_sA_grad(pipe_stage_i, cute::_, cute::_);
                 ping_pong_sB_T_i = ping_pong_sB_T(cute::_, cute::_,pp_B_flag);
@@ -789,7 +802,7 @@ tt_lookup_3d_backward_kernel(
               constexpr int32_t partial_b_size = 2*r1_p*q2*r2;
               auto gA = make_gA(tt_core_1_ptr, unique_I1_prev);
               grad_gmem_offset = grad_gmem_offset + tt_slice_1_dim;
-              cublasdx::copy<BLAS3, alignment_blas3::b>(gA, sA_T);
+              cublasdx::copy<BLAS3, alignment_blas3::b>(gA, tiled_sA_grad);
               cublasdx::copy_wait();
               #pragma unroll
               for (int pipe_stage_i = 0; pipe_stage_i < PIPE_STAGES/2; pipe_stage_i++) {
@@ -815,13 +828,13 @@ tt_lookup_3d_backward_kernel(
             auto ping_pong_sB_T_i = ping_pong_sB_T(cute::_, cute::_,0);
             auto c_t_frag = partitioner_3.make_accumulator_fragment();
             cublasdx::clear(c_t_frag);
-            cublasdx::copy<BLAS3, alignment_blas3::b>(gA, tiled_sA_T);
+            cublasdx::copy<BLAS3, alignment_blas3::b>(gA, tiled_sA_grad);
             cublasdx::copy_wait();
-            cublasdx::copy<BLAS3, alignment_blas3::a>(gB(0, cute::_, cute::_), ping_pong_sB_T_i);
+            cublasdx::copy<BLAS3, alignment_blas3::a>(gB(0, cute::_, cute::_), ping_pong_sB_rm(0, cute::_, cute::_));
             #pragma unroll
             for (int pipe_stage_i = 1; pipe_stage_i < PIPE_STAGES; pipe_stage_i++) {
               cublasdx::copy_wait();
-              cublasdx::copy<BLAS3, alignment_blas3::a>(gB(pipe_stage_i, cute::_, cute::_), ping_pong_sB_T(cute::_, cute::_,pp_B_flag));
+              cublasdx::copy<BLAS3, alignment_blas3::a>(gB(pipe_stage_i, cute::_, cute::_), ping_pong_sB_rm(pp_B_flag, cute::_, cute::_));
               BLAS3().execute(ping_pong_sB_T_i, tiled_sA_T_i, c_t_frag);
               tiled_sA_T_i = tiled_sA_T(cute::_, cute::_, pipe_stage_i);
               ping_pong_sB_T_i = ping_pong_sB_T(cute::_, cute::_,pp_B_flag);
@@ -837,12 +850,12 @@ tt_lookup_3d_backward_kernel(
           }
           if(e_gmem_idx == unique_idx){
             // aggregate E gradient
-            int32_t unique_prefix_bound = unique_chunk_end;
-            if (unique_bound < unique_chunk_end){
-              unique_prefix_bound = unique_bound;
-              prefix_idx++;
-              unique_bound = unique_offsets_ptr[prefix_idx];
-            }
+            // [FIX-2] the gE aggregation range must stop at the end of the prefix that contains e_gmem_idx.
+            // The old running (prefix_idx, unique_bound) bookkeeping missed the case where a prefix ends exactly
+            // at a sub-chunk boundary (unique_bound == unique_chunk_end): the next sub-chunk then aggregated an
+            // empty range and every unique in it saw a zero gE.  Derive the bound directly instead.
+            int32_t unique_prefix_bound = min(unique_chunk_end,
+                __ldg(unique_offsets_ptr + __ldg(prefix_inverse_ptr + e_gmem_idx) + 1));
             int32_t reduce_offset_start = __ldg(reduce_offsets_ptr + e_gmem_idx); // reduce_offset_end 계산 시 현재 청크 사이즈 반영
             int32_t reduce_offset_end = __ldg(reduce_offsets_ptr + unique_prefix_bound); // Reduce 루프도 current_chunk_size에 맞춰 동작
             for (int32_t i = threadIdx.x; i < bw_e_smem_vec_num * vector_dim; i += blockDim.x) { // 초기화 - 다음 Reduce를 위해 공유 메모리에 있는 그래디언트 초기화
@@ -865,7 +878,7 @@ tt_lookup_3d_backward_kernel(
           
           int32_t unique_I3 = __ldg(&unique_I3_ptr[unique_idx]);
           auto gD = make_gD(tt_core_3_ptr, unique_I3);
-          cublasdx::copy<BLAS4, alignment_blas4::b>(gD, sD_T);
+          cublasdx::copy<BLAS4, alignment_blas4::b>(gD, sD_T_rm);
           auto curr_sE_grad = sE_grad(unique_idx - e_gmem_start_offset, cute::_, cute::_);
           BLAS5().execute(1.0f, sC_T_2, curr_sE_grad, 0.0f, sD_grad);
           cublasdx::copy_wait();
@@ -888,11 +901,11 @@ tt_lookup_3d_backward_kernel(
       int pp_B_flag = 1;
       auto tiled_sA_grad_i = tiled_sA_grad(0,cute::_, cute::_);
       auto ping_pong_sB_T_i = ping_pong_sB_T(cute::_, cute::_,0);
-      cublasdx::copy<BLAS3, alignment_blas3::a>(gB(0, cute::_, cute::_), ping_pong_sB_T_i);
+      cublasdx::copy<BLAS3, alignment_blas3::a>(gB(0, cute::_, cute::_), ping_pong_sB_rm(0, cute::_, cute::_));
       #pragma unroll
       for (int pipe_stage_i = 1; pipe_stage_i < PIPE_STAGES; pipe_stage_i++) {
         cublasdx::copy_wait();
-        cublasdx::copy<BLAS3, alignment_blas3::a>(gB(pipe_stage_i, cute::_, cute::_), ping_pong_sB_T(cute::_, cute::_,pp_B_flag));
+        cublasdx::copy<BLAS3, alignment_blas3::a>(gB(pipe_stage_i, cute::_, cute::_), ping_pong_sB_rm(pp_B_flag, cute::_, cute::_));
         BLAS6().execute(1.0f, sC_grad_2, ping_pong_sB_T_i, 0.0f, tiled_sA_grad_i);
         tiled_sA_grad_i = tiled_sA_grad(pipe_stage_i, cute::_, cute::_);
         ping_pong_sB_T_i = ping_pong_sB_T(cute::_, cute::_,pp_B_flag);
@@ -912,7 +925,7 @@ tt_lookup_3d_backward_kernel(
       constexpr int32_t partial_b_size = 2*r1_p*q2*r2;
       auto gA = make_gA(tt_core_1_ptr, unique_I1_prev);
       grad_gmem_offset = grad_gmem_offset + tt_slice_1_dim;
-      cublasdx::copy<BLAS3, alignment_blas3::b>(gA, sA_T);
+      cublasdx::copy<BLAS3, alignment_blas3::b>(gA, tiled_sA_grad);
       cublasdx::copy_wait();
       #pragma unroll
       for (int pipe_stage_i = 0; pipe_stage_i < PIPE_STAGES/2; pipe_stage_i++) {

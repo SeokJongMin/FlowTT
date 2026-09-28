@@ -260,6 +260,10 @@ class TTEmbeddingBag_Function(Function):
     @staticmethod
     def backward(ctx, grad_output):
         nvtx.range_push("tt_lookup backward")
+        # [FIX] the CUDA kernel indexes batch_gradient with a fixed row stride (= embedding_dim);
+        # autograd hands us a non-contiguous view when the embedding output was torch.cat/stack-ed
+        # (DLRM feature interaction), which silently misaligns every gradient row.
+        grad_output = grad_output.contiguous()
         saved = ctx.saved_tensors
         I12, I3, unique_offsets, flag, reduce_offsets, reduce_unique_indices, sorted_batch_indices = saved[:7]
         I123 = [I12, I3]
