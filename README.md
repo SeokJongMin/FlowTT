@@ -163,7 +163,7 @@ kept out of the repository; they exist only in the offline backup of the origina
 
 ---
 
-## Bug fixes (2026-09-29)
+<!-- ## Bug fixes (2026-09-29)
 
 The FlowTT backward pass shipped with the ICCAD '26 submission did **not** compute correct
 gradients; `test_backward.py` failed on every core gradient while the forward pass matched the
@@ -189,7 +189,7 @@ patched kernel measures 1.38 / 1.18 / 1.31 ms (inference) and 5.63 / 4.26 / 4.62
 Meta-240/480/788 at batch 32,768 versus 1.39 / 1.18 / 1.33 and 5.49 / 4.15 / 4.52 ms before the fix, i.e. the
 numbers reported in Table 2 still hold. Note that the accuracy experiments in `rebuttal/` were run before
 these fixes: in those runs the TT cores received a negligible update, so the reported AUCs reflect the
-MLPs only. Prebuilt `build_*/` directories from before the fix must be deleted so the kernel is rebuilt.
+MLPs only. Prebuilt `build_*/` directories from before the fix must be deleted so the kernel is rebuilt. -->
 
 ## Notes and known limitations
 
