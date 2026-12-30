@@ -6,7 +6,7 @@ Code, benchmark harnesses, and raw experiment logs for
 > Tensor-Train Embedding.** IEEE/ACM International Conference on Computer-Aided Design (ICCAD '26),
 > San Jose, CA, USA. https://doi.org/10.1145/3831252.3834112
 
-The paper PDF is in [`paper/FlowTT_ICCAD2026.pdf`](paper/FlowTT_ICCAD2026.pdf).
+The paper PDF is in arXiv(https://arxiv.org/pdf/2609.03459).
 
 FlowTT is a flow-aware GPU execution framework for Tensor-Train (TT) embedding lookup in
 recommendation models (DLRM). It reformulates TT gather as a set of prefix-shared irregular
