@@ -1,5 +1,11 @@
 import argparse
 import os
+import sys
+from pathlib import Path
+
+_REPO_ROOT = str(Path(__file__).resolve().parent.parent)
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 from typing import Dict, List, Optional, Sequence, Tuple
 
 import torch
@@ -29,12 +35,12 @@ def parse_args():
     parser.add_argument(
         "--data-path",
         type=str,
-        default="/data/sjm/ecorec/datasets/kaggle",
+        default=os.environ.get("DATA_ROOT", "./data"),
         help="Path to the data directory",
     )
     parser.add_argument("--raw-data-file", type=str, default="train.txt", help="Raw data file name")
-    parser.add_argument("--day_count-file", type=str, default="train_day_count.npz", help="Day count file name")
-    parser.add_argument("--fea_count-file", type=str, default="train_fea_count.npz", help="Feature count file name")
+    parser.add_argument("--day-count-file", "--day_count-file", dest="day_count_file", type=str, default="train_day_count.npz", help="Day count file name")
+    parser.add_argument("--fea-count-file", "--fea_count-file", dest="fea_count_file", type=str, default="train_fea_count.npz", help="Feature count file name")
     parser.add_argument("--npzfile", type=str, default="train_day_{0}_reordered.npz", help="NPZ file name")
     parser.add_argument("--max-ind-range", type=int, default=0, help="Maximum index range for embeddings")
     parser.add_argument("--dataset-type", type=str, default="kaggle", choices=["kaggle", "meta", "terabyte", "avazu", "aliccp", "zipf"], help="Dataset type to use")
@@ -71,7 +77,7 @@ def parse_args():
     parser.add_argument("--backend", type=str, default="nccl", help="Distributed backend")
     parser.add_argument("--save-model-bool", action="store_true", help="Unused in embedding-only benchmark")
     parser.add_argument("--load-model-bool", action="store_true", help="Unused in embedding-only benchmark")
-    parser.add_argument("--save-path", type=str, default="/home/sjm/custom_dlrm/model_pt", help="Unused in embedding-only benchmark")
+    parser.add_argument("--save-path", type=str, default="./model_pt", help="Unused in embedding-only benchmark")
     parser.add_argument(
         "--embedding-type",
         type=str,
@@ -111,27 +117,31 @@ def get_device() -> torch.device:
 
 def load_embedding_cardinalities_and_loader(args, local_emb_list):
     if args.dataset_type == "kaggle":
-        args.data_path = "/data/sjm/ecorec/datasets/kaggle"
-        embedding_cardinalities = load_kaggle_fea_counts(os.path.join(args.data_path, args.fea_count_file))
+        fea_path = os.path.join(args.data_path, args.fea_count_file)
+        if not os.path.exists(fea_path):
+            raise FileNotFoundError(f"Kaggle feature count file not found: {fea_path}. Pass --data-path <kaggle_dir>.")
+        embedding_cardinalities = load_kaggle_fea_counts(fea_path)
         if args.inference_only:
             _, data_loader = test_criteo_data_and_loaders(local_emb_list, args)
         else:
             _, data_loader = train_criteo_data_and_loaders(local_emb_list, args)
         return embedding_cardinalities, data_loader
     elif args.dataset_type == "terabyte":
-        args.data_path = "/data/sjm/criteo_terabyte"
-        embedding_cardinalities = load_kaggle_fea_counts(os.path.join(args.data_path, args.fea_count_file))
+        fea_path = os.path.join(args.data_path, args.fea_count_file)
+        if not os.path.exists(fea_path):
+            raise FileNotFoundError(f"Terabyte feature count file not found: {fea_path}. Pass --data-path <terabyte_dir>.")
+        embedding_cardinalities = load_kaggle_fea_counts(fea_path)
         if args.inference_only:
             _, data_loader = test_criteo_data_and_loaders(local_emb_list, args)
         else:
             _, data_loader = train_criteo_data_and_loaders(local_emb_list, args)
         return embedding_cardinalities, data_loader
     elif args.dataset_type == "meta":
-        if not os.path.exists(os.path.join(args.data_path, "num_indices_per_key.pt")):
-            args.data_path = "/data/sjm/ecorec/dlrm_pt/2022/splits"
+        if args.iters < 0:
+            raise ValueError("--iters must be >= 0 for the Meta dataset.")
         indices_path = os.path.join(args.data_path, "num_indices_per_key.pt")
         if os.path.exists(indices_path):
-            cardinalities_dict = torch.load(indices_path, map_location="cpu")
+            cardinalities_dict = torch.load(indices_path, map_location="cpu", weights_only=False)
             embedding_cardinalities = [cardinalities_dict[f"f{i}"] for i in range(args.num_sparse_features)]
         else:
             embedding_cardinalities = [40000000] * args.num_sparse_features
@@ -507,6 +517,8 @@ def main():
     )
     r0_print(status.rstrip())
     if dlrm_dist.rank == 0:
+        log_dir = os.path.dirname(os.path.abspath(args.log_file))
+        os.makedirs(log_dir, exist_ok=True)
         with open(args.log_file, "a") as f:
             f.write(status)
 

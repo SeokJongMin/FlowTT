@@ -299,10 +299,10 @@ if __name__ == '__main__':
     # 실제 DDP 학습은 train 함수 내에서 이루어지므로, 여기서는 추론을 위해 미리 생성
     
 
-    parser = argparse.ArgumentParser(description='Process some integers.')
+    parser = argparse.ArgumentParser(description='Distributed PyTorch DLRM benchmark for FlowTT and TT-embedding baselines.')
 
     parser.add_argument('--processed-data-file', type=str, default='kaggleAdDisplayChallenge_processed.npz', help='Processed data file name')
-    parser.add_argument('--data-path', type=str, default='/data/sjm/ecorec/datasets/kaggle', help='Path to the data directory')
+    parser.add_argument('--data-path', type=str, default=os.environ.get('DATA_ROOT', './data'), help='Path to the data directory')
     parser.add_argument('--raw-data-file', type=str, default='train.txt', help='Raw data file name')
     parser.add_argument('--day-count-file', type=str, default='train_day_count.npz', help='Day count file name')
     parser.add_argument('--fea-count-file', type=str, default='train_fea_count.npz', help='Feature count file name')
@@ -330,7 +330,7 @@ if __name__ == '__main__':
     parser.add_argument('--backend', type=str, default="nccl", help='Distributed backend')
     parser.add_argument('--save-model-bool', action='store_true', help='Save model after training')
     parser.add_argument('--load-model-bool', action='store_true', help='Load model before training')
-    parser.add_argument('--save-path', type=str, default="/home/sjm/custom_dlrm/model_pt", help='Path to save and load the model')
+    parser.add_argument('--save-path', type=str, default='./model_pt', help='Path to save and load the model')
     parser.add_argument('--embedding-type', type=str, default="pytorch", choices=['pytorch', 'elrec', 'ecorec', "fbttrec", "flowtt", "flowtt_no_optim", "flowtt_pt_ws", "flowtt_no_dedup", "flowtt_unique_only"], help='Embedding table type')
     parser.add_argument('--pipeline-type', type=str, default='wo', choices=['wo', 'bw', 'tw'], help='Pipeline stage')
     parser.add_argument('--nvtx', action='store_true', help='Enable NVTX profiling')
@@ -364,12 +364,14 @@ if __name__ == '__main__':
     if args.dataset_type == 'kaggle' or args.dataset_type == 'terabyte':
         embedding_cardinalities = load_kaggle_fea_counts(os.path.join(args.data_path, args.fea_count_file))  
     elif args.dataset_type == 'meta':
+        if args.iters < 0:
+            raise ValueError('--iters must be >= 0 for the Meta dataset (pass the exact batch count, e.g. 256 for bs=8192).')
         # Provide some dummy or load actual cardinalities
         # In test.sh, the models use 788, etc. Meta datasets have up to 788 tables.
         # It's better to load real cardinalities here from indices_stats.pt if available
         indices_path = os.path.join(args.data_path, "num_indices_per_key.pt")
         if os.path.exists(indices_path):
-            cardinalities_dict = torch.load(indices_path, map_location='cpu')
+            cardinalities_dict = torch.load(indices_path, map_location='cpu', weights_only=False)
             embedding_cardinalities = [cardinalities_dict[f"f{i}"] for i in range(num_sparse_features)]
         else:
             embedding_cardinalities = [40000000] * num_sparse_features # Default fallback
@@ -514,6 +516,8 @@ if __name__ == '__main__':
     peak_reserved_max = reduce_max(measurement.peak_reserved_mb, device)
     peak_delta_max = reduce_max(peak_delta_mb, device)
     if rank == 0:
+        log_dir = os.path.dirname(os.path.abspath(args.log_file))
+        os.makedirs(log_dir, exist_ok=True)
         with open(args.log_file, "w") as f:
             f.write(
                 "Worst-Rank Peak Allocated Memory: "
