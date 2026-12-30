@@ -1,5 +1,13 @@
 import argparse
+import os
+import sys
+from pathlib import Path
+
 import torch
+
+_PAPER_BENCH_ROOT = str(Path(__file__).resolve().parent.parent)
+if _PAPER_BENCH_ROOT not in sys.path:
+    sys.path.insert(0, _PAPER_BENCH_ROOT)
 
 from ecorec.models import create_embedding_bag
 from ecorec.utils import DurationTimer
@@ -14,6 +22,12 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--log-file", type=str, default="results.txt"
+    )
+    parser.add_argument(
+        "--data-path",
+        type=str,
+        default=os.environ.get("META_DATA_PATH", os.path.join(os.environ.get("DATA_ROOT", "./data"), "ecorec/dlrm_pt/2022/splits")),
+        help="Path to Meta 2022 splits directory",
     )
     parser.add_argument(
         "--memory-scope",
@@ -34,7 +48,7 @@ if __name__ == "__main__":
     device = torch.device("cuda:0")
     torch.cuda.set_device(device)
 
-    sp_dir = "/data/sjm/ecorec/datasets/dlrm_pt/2022/splits"
+    sp_dir = args.data_path
     iter_num = 1
     batch_size = args.batch_size
     embedding_dim = 32
